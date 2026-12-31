@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://maisonnoirstudio.surge.sh/sitemap.xml
+Sitemap: https://rahhal-studio.github.io/sitemap.xml
