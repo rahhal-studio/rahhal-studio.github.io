@@ -43,15 +43,25 @@
  <input name="budget" placeholder="Budget (USD)" style="padding:12px;background:#0e0e10;border:1px solid #2b2b2f;color:inherit">
  <input name="email" type="email" required placeholder="Email" style="padding:12px;background:#0e0e10;border:1px solid #2b2b2f;color:inherit">
  <textarea name="details" rows="5" placeholder="What do you need?" style="padding:12px;background:#0e0e10;border:1px solid #2b2b2f;color:inherit"></textarea>
+ <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none!important" aria-hidden="true">
+ <input type="text" name="_hp_website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" aria-hidden="true">
  <button type="submit" style="padding:14px;background:transparent;border:1px solid #c8a86b;color:#c8a86b;font-size:16px;cursor:pointer">Send request</button>
  <p id="msg" style="min-height:22px;margin:0"></p>
 </form>
 <p style="margin:22px 0 0"><a href="https://wa.me/201119813308" style="display:inline-block;padding:12px 20px;border:1px solid #c8a86b;color:#c8a86b;text-decoration:none">WhatsApp 01119813308</a></p>
 </main>
 <script>
+document.getElementById('q').setAttribute('data-t0',String(Date.now()));
 document.getElementById('q').addEventListener('submit',async function(e){
  e.preventDefault();
  var f=e.target, m=document.getElementById('msg');
+ // spam guards: hidden fields + minimum fill time + one submission per 60s per browser
+ var hp=f.querySelector('[name=botcheck]'); var hp2=f.querySelector('[name=_hp_website]');
+ if((hp&&hp.checked)||(hp2&&hp2.value)){ m.textContent='Request sent. We reply within one working day.'; return; }
+ var t0=Number(f.getAttribute('data-t0')||0);
+ if(t0 && (Date.now()-t0) < 3000){ m.textContent='Please take a moment to fill the form.'; return; }
+ try{ var last=Number(localStorage.getItem('mnq_last')||0);
+   if(last && (Date.now()-last) < 60000){ m.textContent='You just sent a request. Please wait a minute before sending another.'; return; } }catch(err){}
  var d={}; new FormData(f).forEach(function(v,k){d[k]=v;});
  d.access_key='6b0d33b9-8ffe-4e14-9ba9-de98f8d22b69';
  d.subject='Quote request — Maison Noir Studio — '+(d.brand||d.name||'new');
@@ -60,7 +70,7 @@ document.getElementById('q').addEventListener('submit',async function(e){
  try{
   var r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)});
   var j=await r.json();
-  if(r.ok && j.success){m.textContent='Request sent. We reply within one working day.';f.reset();}
+  if(r.ok && j.success){m.textContent='Request sent. We reply within one working day.';f.reset();try{localStorage.setItem('mnq_last',String(Date.now()));}catch(err){}}
   else{m.textContent='Could not send: '+(j.message||r.status);}
  }catch(err){
   var b='Name: '+(d.name||'')+'\nBrand: '+(d.brand||'')+'\nType: '+(d.type||'')+'\nBudget: '+(d.budget||'')+'\nEmail: '+(d.email||'')+'\nDetails: '+(d.details||'');
