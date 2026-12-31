@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maisonnoirstudio.surge.sh/sitemap.xml

@@ -1,0 +1,70 @@
+<html lang="en"><head><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="favicon-180.png">
+<title>Request a quote — Maison Noir Studio</title>
+<meta name="description" content="Maison Noir Studio, by Mohamed Shaaban: a design studio specialising in miniature 3D advertising worlds, with lines in fragrance, fashion, beauty and commercial products.">
+<link rel="preload" as="image" href="/img/shard-1/img/realestate-world.webp">
+<link rel="canonical" href="https://maisonnoirstudio.surge.sh/advertising/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maison Noir Studio">
+<meta property="og:title" content="Maison Noir Studio &mdash; Miniature 3D Advertising Worlds">
+<meta property="og:description" content="Miniature 3D advertising worlds, empty stages and commercial product sets, shot as one collection of 1818 works. Single designs, category sets and ready packs.">
+<meta property="og:url" content="https://maisonnoirstudio.surge.sh/">
+<meta property="og:image" content="/img/shard-1/img/realestate-world.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mohamed Shaaban &mdash; Maison Noir Studio | Miniature 3D Advertising Worlds">
+<meta name="twitter:description" content="Miniature 3D advertising worlds, empty stages and commercial product sets: 1818 works, sold as single designs, category sets and ready packs.">
+<meta name="twitter:image" content="/img/shard-1/img/realestate-world.webp">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Maison Noir Studio","url":"https://maisonnoirstudio.surge.sh/advertising/","logo":"https://maisonnoirstudio.surge.sh/favicon-180.png","founder":{"@type":"Person","name":"Mohamed Shaaban"},"description":"A design studio building miniature 3D advertising worlds, empty stages and commercial product sets.","email":"boda2008.pod@gmail.com","makesOffer":{"@type":"Offer","priceCurrency":"USD","description":"Single design, category set, complete pack or full collection"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"Maison Noir Studio collection","url":"https://maisonnoirstudio.surge.sh/advertising/","about":"Miniature 3D advertising worlds, stages and commercial product photography","isPartOf":{"@type":"WebSite","name":"Maison Noir Studio","url":"https://maisonnoirstudio.surge.sh/advertising/"},"mainEntity":{"@type":"ItemList","numberOfItems":1818,"name":"Works in the collection"}}
+</script>
+<link rel="stylesheet" href="/assets/site-6cafa6eb.css">
+
+
+
+
+
+
+</head><body><main style="padding:24px;max-width:640px;margin:0 auto">
+<p style="margin:0 0 8px"><a href="/" style="color:#c8a86b;text-decoration:none">&larr; Maison Noir Studio</a></p>
+<h1 style="margin:0 0 18px">Request a quote</h1>
+<form id="q" style="display:grid;gap:12px" novalidate>
+ <input name="name" required placeholder="Your name" style="padding:12px;background:#0e0e10;border:1px solid #2b2b2f;color:inherit">
+ <input name="brand" placeholder="Brand / company" style="padding:12px;background:#0e0e10;border:1px solid #2b2b2f;color:inherit">
+ <select name="type" style="padding:12px;background:#0e0e10;border:1px solid #2b2b2f;color:inherit">
+  <option>Restaurant / café</option><option>Fashion / retail</option><option>Perfume / beauty</option><option>Electronics</option><option>Real estate</option><option>Other</option></select>
+ <input name="budget" placeholder="Budget (USD)" style="padding:12px;background:#0e0e10;border:1px solid #2b2b2f;color:inherit">
+ <input name="email" type="email" required placeholder="Email" style="padding:12px;background:#0e0e10;border:1px solid #2b2b2f;color:inherit">
+ <textarea name="details" rows="5" placeholder="What do you need?" style="padding:12px;background:#0e0e10;border:1px solid #2b2b2f;color:inherit"></textarea>
+ <button type="submit" style="padding:14px;background:transparent;border:1px solid #c8a86b;color:#c8a86b;font-size:16px;cursor:pointer">Send request</button>
+ <p id="msg" style="min-height:22px;margin:0"></p>
+</form>
+</main>
+<script>
+document.getElementById('q').addEventListener('submit',async function(e){
+ e.preventDefault();
+ var f=e.target, m=document.getElementById('msg');
+ var d={}; new FormData(f).forEach(function(v,k){d[k]=v;});
+ d.access_key='6b0d33b9-8ffe-4e14-9ba9-de98f8d22b69';
+ d.subject='Quote request — Maison Noir Studio — '+(d.brand||d.name||'new');
+ d.from_name='Maison Noir Studio website';
+ m.textContent='Sending…';
+ try{
+  var r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)});
+  var j=await r.json();
+  if(r.ok && j.success){m.textContent='Request sent. We reply within one working day.';f.reset();}
+  else{m.textContent='Could not send: '+(j.message||r.status);}
+ }catch(err){
+  var b='Name: '+(d.name||'')+'\nBrand: '+(d.brand||'')+'\nType: '+(d.type||'')+'\nBudget: '+(d.budget||'')+'\nEmail: '+(d.email||'')+'\nDetails: '+(d.details||'');
+  window.location.href='mailto:boda2008.pod@gmail.com?subject='+encodeURIComponent('Quote request — Maison Noir Studio')+'&body='+encodeURIComponent(b);
+  m.textContent='Opening your mail app with the request ready to send.';
+ }
+});
+</script></body></html>
