@@ -1,0 +1,31 @@
+{
+  "product": {
+    "slug": "jewellery-gold-band-on-travertine",
+    "title_en": "Jewellery — Gold Band on Travertine",
+    "title_ar": "مجوهرات — خاتم ذهبي على الترافرتين",
+    "sector_en": "Jewellery & Watches",
+    "sector_ar": "مجوهرات وساعات"
+  },
+  "versions": [
+    {
+      "key": "digital",
+      "en": "Digital Version",
+      "ar": "النسخة الرقمية"
+    },
+    {
+      "key": "commercial",
+      "en": "Commercial Version",
+      "ar": "النسخة التجارية"
+    },
+    {
+      "key": "advertising",
+      "en": "Advertising Version",
+      "ar": "النسخة الإعلانية"
+    },
+    {
+      "key": "campaign",
+      "en": "Campaign Version",
+      "ar": "نسخة الحملة"
+    }
+  ]
+}
