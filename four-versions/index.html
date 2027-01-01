@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>أربع نسخ — Jewellery — Silver &amp; Crystal Set — Maison Noir Studio</title>
+<title>النسخ الأربعة | Four Versions — Maison Noir Studio</title>
+<meta name="description" content="كل منتج بأربع نسخ منفصلة: رقمية، تجارية، إعلانية، وحملة. Every product in four separate versions.">
 <meta name="robots" content="index,follow">
 <style>
 @font-face{font-family:'Playfair Display';src:url('assets/fonts/playfair-display-latin.woff2') format('woff2');font-weight:400 900;font-display:swap}
@@ -42,7 +43,6 @@ h1 .ar{display:block;font-family:'Cairo',sans-serif;font-size:clamp(17px,2.6vw,2
 .slot .ph{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:18px;border:1px dashed #3a3a3f;border-radius:12px;color:var(--muted);font-size:13px}
 .slot.empty .ph{display:flex}
 .ph .k{color:var(--gold);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase}
-.ph .bi.en,.ph .bi.ar{max-width:32ch}
 .vbody{padding:16px 18px 20px;display:flex;flex-direction:column;gap:14px;flex:1}
 .purpose{margin:0}
 .purpose .bi.en{color:#d8d3c9;font-size:15px;margin:0 0 8px}
@@ -58,6 +58,19 @@ h1 .ar{display:block;font-family:'Cairo',sans-serif;font-size:clamp(17px,2.6vw,2
 .btn.ghost:hover,.btn.primary:hover{filter:brightness(1.06)}
 .btn[aria-disabled="true"]{opacity:.45;pointer-events:none}
 .foot{color:var(--muted);font-size:12.5px;margin:34px 0 30px;border-top:1px solid var(--line);padding-top:16px;line-height:1.9}
+/* product index */
+.products{display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:700px){.products{grid-template-columns:1fr 1fr}}
+@media(min-width:1060px){.products{grid-template-columns:1fr 1fr 1fr}}
+.pcard{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.pcard .shot{aspect-ratio:4/5;background:#14141a;overflow:hidden}
+.pcard .shot img{width:100%;height:100%;object-fit:cover;display:block}
+.pcard .pbody{padding:14px 16px 18px;display:flex;flex-direction:column;gap:10px}
+.pcard .ptitle{font-family:'Playfair Display',Georgia,serif;font-size:18px;line-height:1.3}
+.pcard .ptitle .ar{display:block;font-family:'Cairo',sans-serif;font-size:14px;color:var(--muted);margin-top:3px;direction:rtl;text-align:right}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:2px 9px;font-size:11px}
+.chip .ar{font-family:'Cairo',sans-serif}
 /* version page */
 .vpage{max-width:1000px;margin:0 auto;padding:22px 20px 40px}
 .vpage .frame{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);margin:20px 0}
@@ -66,85 +79,110 @@ h1 .ar{display:block;font-family:'Cairo',sans-serif;font-size:clamp(17px,2.6vw,2
 @media(min-width:900px){.vpage .slot.big{aspect-ratio:16/10}}
 .vpage .meta{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;color:var(--muted);font-size:13px}
 @media(max-width:600px){.wrap,.vpage{padding-left:16px;padding-right:16px}.vhead{padding:16px 16px 0}.slot{margin:14px 16px 0}.vbody{padding:14px 16px 22px}}
+
+.vcontent{border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.vcontent .clab{color:var(--gold);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase}
+.vcontent .cline{margin:0;color:var(--muted);font-size:13.5px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.vcontent .cline span:first-child{color:#8d8a83}
+.vcontent .cline bdi{color:var(--paper);font-weight:700}
 </style>
 </head>
 <body>
 <div class="wrap">
-  
-  <p class="crumb"><span dir="ltr">Maison Noir Studio</span><span class="sep">·</span><span dir="ltr">Jewellery &amp; Watches</span><span class="sep">·</span><span class="ar">مجوهرات وساعات</span></p>
-  <h1>Jewellery — Silver &amp; Crystal Set<span class="ar">مجوهرات — طقم فضة وكريستال</span></h1>
-  <div class="lede"><span class="bi en" lang="en">Four separate versions of the same work. Each one is its own image and its own page: digital, commercial, advertising and campaign.</span><span class="bi ar" lang="ar">أربع نسخ منفصلة لنفس العمل. كل نسخة صورة مستقلة وصفحة مستقلة: رقمية، تجارية، إعلانية، وحملة.</span></div>
-  <section class="versions">
-    <article class="vcard" id="digital">
-      <div class="vhead"><span class="vnum">01</span>
-        <h2 class="vtitle">Digital Version<span class="ar">النسخة الرقمية</span></h2></div>
-      <div class="slot empty" data-key="digital">
-        <img src="img/digital.png" alt="Digital Version — Jewellery — Silver &amp; Crystal Set" loading="lazy">
-        <div class="ph"><span class="k">Image slot · digital</span><span class="bi en" lang="en">Placeholder slot — the final image is not delivered yet.</span><span class="bi ar" lang="ar">خانة مؤقتة — الصورة النهائية لم تُسلَّم بعد.</span></div>
-      </div>
-      <div class="vbody">
-        <p class="purpose"><span class="bi en" lang="en">A ready product page for a store, shown inside a phone: the main photo, thumbnails, name, rating, price and an add-to-cart button, with a short list of what the page gives the shop.</span><span class="bi ar" lang="ar">صفحة منتج جاهزة للمتجر، معروضة داخل موبايل: الصورة الرئيسية والصور المصغّرة والاسم والتقييم والسعر وزرار «أضف إلى السلة»، ومعاها قائمة قصيرة بما تقدّمه الصفحة للمتجر.</span></p>
-        <div class="spec"><span class="tag">Specimen</span><span class="bi en" lang="en"><bdi dir="ltr">1080 × 1350 px</bdi> · PNG · phone mock-up</span><span class="bi ar" lang="ar"><bdi dir="ltr">1080 × 1350</bdi> بكسل · PNG · موك-أب موبايل</span></div>
-        <div class="actions">
-          <a class="btn primary" href="https://wa.me/201119813308?text=%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9%20/%20Digital%20Version%20%E2%80%94%20Jewellery%20%E2%80%94%20Silver%20%26%20Crystal%20Set" target="_blank" rel="noopener">اطلب الخدمة | Request</a>
-          <a class="btn ghost" href="img/digital.png" target="_blank" rel="noopener" data-full>فتح بالحجم الكامل | Open full size</a>
-          <a class="btn ghost" href="v/digital.html">صفحة النسخة | Version page</a>
+  <p class="crumb"><span dir="ltr">Maison Noir Studio</span><span class="sep">·</span><span class="ar">نظام النسخ الأربعة</span></p>
+  <h1>Four Versions<span class="ar">النسخ الأربعة</span></h1>
+  <div class="lede"><span class="bi en" lang="en">Every product in four separate versions: digital, commercial, advertising and campaign. Each version is its own image and its own purpose.</span><span class="bi ar" lang="ar">كل منتج بأربع نسخ منفصلة: رقمية، تجارية، إعلانية، وحملة. كل نسخة صورة مستقلة ولها غرضها.</span></div>
+  <section class="products">
+      <article class="pcard">
+        <a class="shot" href="jewellery/"><img src="jewellery/img/digital.png" alt="Jewellery — Silver &amp; Crystal Set — Digital Version" loading="lazy"></a>
+        <div class="pbody">
+          <a class="ptitle" href="jewellery/">Jewellery — Silver &amp; Crystal Set<span class="ar">مجوهرات — طقم فضة وكريستال</span></a>
+          <div class="chips"><span class="chip">Digital<span class="ar"> · النسخة الرقمية</span></span><span class="chip">Commercial<span class="ar"> · النسخة التجارية</span></span><span class="chip">Advertising<span class="ar"> · النسخة الإعلانية</span></span><span class="chip">Campaign<span class="ar"> · نسخة الحملة</span></span></div>
+          <div class="actions"><a class="btn ghost" href="jewellery/">شوف النسخ الأربعة | See the four versions</a></div>
         </div>
-      </div>
-    </article>
-    <article class="vcard" id="commercial">
-      <div class="vhead"><span class="vnum">02</span>
-        <h2 class="vtitle">Commercial Version<span class="ar">النسخة التجارية</span></h2></div>
-      <div class="slot empty" data-key="commercial">
-        <img src="img/commercial.png" alt="Commercial Version — Jewellery — Silver &amp; Crystal Set" loading="lazy">
-        <div class="ph"><span class="k">Image slot · commercial</span><span class="bi en" lang="en">Placeholder slot — the final image is not delivered yet.</span><span class="bi ar" lang="ar">خانة مؤقتة — الصورة النهائية لم تُسلَّم بعد.</span></div>
-      </div>
-      <div class="vbody">
-        <p class="purpose"><span class="bi en" lang="en">A catalogue page for distributors and retailers: the original product photo beside a specification table (925 silver, crystal, 48 g, adjustable), wholesale terms, a minimum order of 10 pieces and a catalogue price.</span><span class="bi ar" lang="ar">صفحة كتالوج للموزعين وتجار التجزئة: صورة المنتج الأصلية جانب جدول المواصفات (فضة عيار 925، كريستال، 48 غرام، مقاس قابل للتعديل)، وشروط الجملة، والحد الأدنى 10 قطع، وسعر الكتالوج.</span></p>
-        <div class="spec"><span class="tag">Specimen</span><span class="bi en" lang="en"><bdi dir="ltr">1080 × 1350 px</bdi> · PNG · catalogue layout</span><span class="bi ar" lang="ar"><bdi dir="ltr">1080 × 1350</bdi> بكسل · PNG · تخطيط كتالوج</span></div>
-        <div class="actions">
-          <a class="btn primary" href="https://wa.me/201119813308?text=%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%20/%20Commercial%20Version%20%E2%80%94%20Jewellery%20%E2%80%94%20Silver%20%26%20Crystal%20Set" target="_blank" rel="noopener">اطلب الخدمة | Request</a>
-          <a class="btn ghost" href="img/commercial.png" target="_blank" rel="noopener" data-full>فتح بالحجم الكامل | Open full size</a>
-          <a class="btn ghost" href="v/commercial.html">صفحة النسخة | Version page</a>
+      </article>
+      <article class="pcard">
+        <a class="shot" href="watch/"><img src="watch/img/digital.png" alt="Classic Leather Watch — Digital Version" loading="lazy"></a>
+        <div class="pbody">
+          <a class="ptitle" href="watch/">Classic Leather Watch<span class="ar">ساعة كلاسيك بسوار جلد</span></a>
+          <div class="chips"><span class="chip">Digital<span class="ar"> · النسخة الرقمية</span></span><span class="chip">Commercial<span class="ar"> · النسخة التجارية</span></span><span class="chip">Advertising<span class="ar"> · النسخة الإعلانية</span></span><span class="chip">Campaign<span class="ar"> · نسخة الحملة</span></span></div>
+          <div class="actions"><a class="btn ghost" href="watch/">شوف النسخ الأربعة | See the four versions</a></div>
         </div>
-      </div>
-    </article>
-    <article class="vcard" id="advertising">
-      <div class="vhead"><span class="vnum">03</span>
-        <h2 class="vtitle">Advertising Version<span class="ar">النسخة الإعلانية</span></h2></div>
-      <div class="slot empty" data-key="advertising">
-        <img src="img/advertising.png" alt="Advertising Version — Jewellery — Silver &amp; Crystal Set" loading="lazy">
-        <div class="ph"><span class="k">Image slot · advertising</span><span class="bi en" lang="en">Placeholder slot — the final image is not delivered yet.</span><span class="bi ar" lang="ar">خانة مؤقتة — الصورة النهائية لم تُسلَّم بعد.</span></div>
-      </div>
-      <div class="vbody">
-        <p class="purpose"><span class="bi en" lang="en">A full poster, not a small banner: a large headline, the product held in a circle, two close-up detail insets and three trust badges, ending with a «discover the collection» call.</span><span class="bi ar" lang="ar">بوستر كامل، مش بانر صغير: عنوان ضخم، والمنتج في دايرة، وتفصيلان مقرّبان (العقد والخاتم)، وثلاث شارات ثقة، وينتهي بدعوة «اكتشف المجموعة».</span></p>
-        <div class="spec"><span class="tag">Specimen</span><span class="bi en" lang="en"><bdi dir="ltr">1080 × 1350 px</bdi> · PNG · poster layout</span><span class="bi ar" lang="ar"><bdi dir="ltr">1080 × 1350</bdi> بكسل · PNG · تخطيط بوستر</span></div>
-        <div class="actions">
-          <a class="btn primary" href="https://wa.me/201119813308?text=%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%D8%A9%20/%20Advertising%20Version%20%E2%80%94%20Jewellery%20%E2%80%94%20Silver%20%26%20Crystal%20Set" target="_blank" rel="noopener">اطلب الخدمة | Request</a>
-          <a class="btn ghost" href="img/advertising.png" target="_blank" rel="noopener" data-full>فتح بالحجم الكامل | Open full size</a>
-          <a class="btn ghost" href="v/advertising.html">صفحة النسخة | Version page</a>
+      </article>
+      <article class="pcard">
+        <a class="shot" href="perfume/"><img src="perfume/img/digital.png" alt="Oriental Eau de Parfum — Digital Version" loading="lazy"></a>
+        <div class="pbody">
+          <a class="ptitle" href="perfume/">Oriental Eau de Parfum<span class="ar">عطر شرقي فاخر</span></a>
+          <div class="chips"><span class="chip">Digital<span class="ar"> · النسخة الرقمية</span></span><span class="chip">Commercial<span class="ar"> · النسخة التجارية</span></span><span class="chip">Advertising<span class="ar"> · النسخة الإعلانية</span></span><span class="chip">Campaign<span class="ar"> · نسخة الحملة</span></span></div>
+          <div class="actions"><a class="btn ghost" href="perfume/">شوف النسخ الأربعة | See the four versions</a></div>
         </div>
-      </div>
-    </article>
-    <article class="vcard" id="campaign">
-      <div class="vhead"><span class="vnum">04</span>
-        <h2 class="vtitle">Campaign Version<span class="ar">نسخة الحملة</span></h2></div>
-      <div class="slot empty" data-key="campaign">
-        <img src="img/campaign.png" alt="Campaign Version — Jewellery — Silver &amp; Crystal Set" loading="lazy">
-        <div class="ph"><span class="k">Image slot · campaign</span><span class="bi en" lang="en">Placeholder slot — the final image is not delivered yet.</span><span class="bi ar" lang="ar">خانة مؤقتة — الصورة النهائية لم تُسلَّم بعد.</span></div>
-      </div>
-      <div class="vbody">
-        <p class="purpose"><span class="bi en" lang="en">Three pieces of one campaign in a single frame: a 2027 cover with the full set, a 15% promo card with the ring detail, and an «order now» CTA banner, all in one identity.</span><span class="bi ar" lang="ar">تلات قطع من حملة واحدة في إطار واحد: غلاف 2027 بالمجموعة الكاملة، وكارت عرض بخصم 15% بصورة الخاتم، وبانر «اطلب مجموعتك الآن» — هوية واحدة في التلاتة.</span></p>
-        <div class="spec"><span class="tag">Specimen</span><span class="bi en" lang="en"><bdi dir="ltr">1080 × 1350 px</bdi> · PNG · campaign kit</span><span class="bi ar" lang="ar"><bdi dir="ltr">1080 × 1350</bdi> بكسل · PNG · حزمة حملة</span></div>
-        <div class="actions">
-          <a class="btn primary" href="https://wa.me/201119813308?text=%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%E2%80%94%20%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A7%D9%84%D8%AD%D9%85%D9%84%D8%A9%20/%20Campaign%20Version%20%E2%80%94%20Jewellery%20%E2%80%94%20Silver%20%26%20Crystal%20Set" target="_blank" rel="noopener">اطلب الخدمة | Request</a>
-          <a class="btn ghost" href="img/campaign.png" target="_blank" rel="noopener" data-full>فتح بالحجم الكامل | Open full size</a>
-          <a class="btn ghost" href="v/campaign.html">صفحة النسخة | Version page</a>
+      </article>
+      <article class="pcard">
+        <a class="shot" href="bag/"><img src="bag/img/digital.png" alt="Caramel Leather Tote — Digital Version" loading="lazy"></a>
+        <div class="pbody">
+          <a class="ptitle" href="bag/">Caramel Leather Tote<span class="ar">حقيبة يد جلد كراميل</span></a>
+          <div class="chips"><span class="chip">Digital<span class="ar"> · النسخة الرقمية</span></span><span class="chip">Commercial<span class="ar"> · النسخة التجارية</span></span><span class="chip">Advertising<span class="ar"> · النسخة الإعلانية</span></span><span class="chip">Campaign<span class="ar"> · نسخة الحملة</span></span></div>
+          <div class="actions"><a class="btn ghost" href="bag/">شوف النسخ الأربعة | See the four versions</a></div>
         </div>
-      </div>
-    </article>
+      </article>
+      <article class="pcard">
+        <a class="shot" href="shirt/"><img src="shirt/img/digital.png" alt="Cream Silk Shirt — Digital Version" loading="lazy"></a>
+        <div class="pbody">
+          <a class="ptitle" href="shirt/">Cream Silk Shirt<span class="ar">قميص حرير كريمي</span></a>
+          <div class="chips"><span class="chip">Digital<span class="ar"> · النسخة الرقمية</span></span><span class="chip">Commercial<span class="ar"> · النسخة التجارية</span></span><span class="chip">Advertising<span class="ar"> · النسخة الإعلانية</span></span><span class="chip">Campaign<span class="ar"> · نسخة الحملة</span></span></div>
+          <div class="actions"><a class="btn ghost" href="shirt/">شوف النسخ الأربعة | See the four versions</a></div>
+        </div>
+      </article>
+      <article class="pcard">
+        <a class="shot" href="shoe/"><img src="shoe/img/digital.png" alt="White Leather Sneaker — Digital Version" loading="lazy"></a>
+        <div class="pbody">
+          <a class="ptitle" href="shoe/">White Leather Sneaker<span class="ar">سنيكرز جلد أبيض</span></a>
+          <div class="chips"><span class="chip">Digital<span class="ar"> · النسخة الرقمية</span></span><span class="chip">Commercial<span class="ar"> · النسخة التجارية</span></span><span class="chip">Advertising<span class="ar"> · النسخة الإعلانية</span></span><span class="chip">Campaign<span class="ar"> · نسخة الحملة</span></span></div>
+          <div class="actions"><a class="btn ghost" href="shoe/">شوف النسخ الأربعة | See the four versions</a></div>
+        </div>
+      </article>
+      <article class="pcard">
+        <a class="shot" href="glasses/"><img src="glasses/img/digital.png" alt="Gold Aviator Sunglasses — Digital Version" loading="lazy"></a>
+        <div class="pbody">
+          <a class="ptitle" href="glasses/">Gold Aviator Sunglasses<span class="ar">نظارة شمس ذهبية</span></a>
+          <div class="chips"><span class="chip">Digital<span class="ar"> · النسخة الرقمية</span></span><span class="chip">Commercial<span class="ar"> · النسخة التجارية</span></span><span class="chip">Advertising<span class="ar"> · النسخة الإعلانية</span></span><span class="chip">Campaign<span class="ar"> · نسخة الحملة</span></span></div>
+          <div class="actions"><a class="btn ghost" href="glasses/">شوف النسخ الأربعة | See the four versions</a></div>
+        </div>
+      </article>
+      <article class="pcard">
+        <a class="shot" href="makeup/"><img src="makeup/img/digital.png" alt="Lip &amp; Compact Duo — Digital Version" loading="lazy"></a>
+        <div class="pbody">
+          <a class="ptitle" href="makeup/">Lip &amp; Compact Duo<span class="ar">طقم أحمر شفاه وكومباكت</span></a>
+          <div class="chips"><span class="chip">Digital<span class="ar"> · النسخة الرقمية</span></span><span class="chip">Commercial<span class="ar"> · النسخة التجارية</span></span><span class="chip">Advertising<span class="ar"> · النسخة الإعلانية</span></span><span class="chip">Campaign<span class="ar"> · نسخة الحملة</span></span></div>
+          <div class="actions"><a class="btn ghost" href="makeup/">شوف النسخ الأربعة | See the four versions</a></div>
+        </div>
+      </article>
+      <article class="pcard">
+        <a class="shot" href="belt/"><img src="belt/img/digital.png" alt="Brass Buckle Leather Belt — Digital Version" loading="lazy"></a>
+        <div class="pbody">
+          <a class="ptitle" href="belt/">Brass Buckle Leather Belt<span class="ar">حزام جلد بمشبك نحاسي</span></a>
+          <div class="chips"><span class="chip">Digital<span class="ar"> · النسخة الرقمية</span></span><span class="chip">Commercial<span class="ar"> · النسخة التجارية</span></span><span class="chip">Advertising<span class="ar"> · النسخة الإعلانية</span></span><span class="chip">Campaign<span class="ar"> · نسخة الحملة</span></span></div>
+          <div class="actions"><a class="btn ghost" href="belt/">شوف النسخ الأربعة | See the four versions</a></div>
+        </div>
+      </article>
+      <article class="pcard">
+        <a class="shot" href="abaya/"><img src="abaya/img/digital.png" alt="Embroidered Abaya — Digital Version" loading="lazy"></a>
+        <div class="pbody">
+          <a class="ptitle" href="abaya/">Embroidered Abaya<span class="ar">عباية مطرزة</span></a>
+          <div class="chips"><span class="chip">Digital<span class="ar"> · النسخة الرقمية</span></span><span class="chip">Commercial<span class="ar"> · النسخة التجارية</span></span><span class="chip">Advertising<span class="ar"> · النسخة الإعلانية</span></span><span class="chip">Campaign<span class="ar"> · نسخة الحملة</span></span></div>
+          <div class="actions"><a class="btn ghost" href="abaya/">شوف النسخ الأربعة | See the four versions</a></div>
+        </div>
+      </article>
+      <article class="pcard">
+        <a class="shot" href="audio/"><img src="audio/img/digital.png" alt="Wireless Headphones — Digital Version" loading="lazy"></a>
+        <div class="pbody">
+          <a class="ptitle" href="audio/">Wireless Headphones<span class="ar">سماعات رأس لاسلكية</span></a>
+          <div class="chips"><span class="chip">Digital<span class="ar"> · النسخة الرقمية</span></span><span class="chip">Commercial<span class="ar"> · النسخة التجارية</span></span><span class="chip">Advertising<span class="ar"> · النسخة الإعلانية</span></span><span class="chip">Campaign<span class="ar"> · نسخة الحملة</span></span></div>
+          <div class="actions"><a class="btn ghost" href="audio/">شوف النسخ الأربعة | See the four versions</a></div>
+        </div>
+      </article>
   </section>
-  <p class="foot">Maison Noir Studio · النسخ الأربع — Digital · Commercial · Advertising · Campaign</p>
+  <p class="foot">Maison Noir Studio · النسخ الأربع — Digital · Commercial · Advertising · Campaign · 11 منتج / products</p>
 </div>
 <script>
 document.querySelectorAll('.slot').forEach(function(s){
