@@ -57,3 +57,10 @@ h1,h2.serif{line-height:1.08}
 
 /* mobile: mockup images scale to the column, never cropped */
 img.mockup{display:block;width:100%;height:auto}
+
+/* self-hosted fonts */
+@font-face{font-family:'Playfair Display';src:url('/assets/fonts/playfair-display-latin.woff2') format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:'Cairo';src:url('/assets/fonts/cairo-arabic.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'Cairo';src:url('/assets/fonts/cairo-latin.woff2') format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+h1,h2,h3,h4,h5,.t,.display{font-family:'Playfair Display',Didot,Bodoni,Georgia,serif}
+[lang="ar"],[dir="rtl"],.ar{font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif}
