@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>محمد شعبان · بورتفوليو العطور</title>
-<meta name="description" content="بورتفوليو محمد شعبان لبراندات العطور والعود: صور زجاجات وتغليف هدايا، وبوستات وإعلانات وريل.">
+<meta name="description" content="بورتفوليو محمد شعبان لبراندات العطور والعود: صور زجاجات وتغليف، بوستات وإعلانات، وريل قصير.">
 <link rel="canonical" href="https://rahhal-studio.github.io/portfolio/perfume/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="محمد شعبان · بورتفوليو العطور">
-<meta property="og:description" content="بورتفوليو محمد شعبان لبراندات العطور والعود: صور زجاجات وتغليف هدايا، وبوستات وإعلانات وريل.">
-<meta property="og:image" content="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-gold-perfume-plain.webp">
+<meta property="og:description" content="بورتفوليو محمد شعبان لبراندات العطور والعود: صور زجاجات وتغليف، بوستات وإعلانات، وريل قصير.">
+<meta property="og:image" content="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-flacon-spotlight-plain.webp">
 <meta name="theme-color" content="#080808">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -57,6 +57,8 @@ figure img{width:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,
 .r45 img{aspect-ratio:4/5}
 .r1610 img{aspect-ratio:16/10}
 .r32 img{aspect-ratio:3/2}
+.r11 img{aspect-ratio:1/1}
+.r916 img{aspect-ratio:9/16}
 figure:hover img{transform:scale(1.02)}
 figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding-top:10px}
 figcaption .t{font-size:.88rem;color:#CFC9BE}
@@ -84,6 +86,11 @@ html.en .case h2{font-family:'Cormorant Garamond',serif;font-weight:400}
 .sectorcard .lbl{position:absolute;inset-inline:0;bottom:0;padding:18px 20px;background:linear-gradient(to top,rgba(6,6,6,.92),rgba(6,6,6,0));display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 .sectorcard .lbl b{font-weight:500;font-size:1.02rem;color:#EDEAE4}
 .sectorcard .lbl span{font-size:.74rem;color:var(--gold);letter-spacing:.08em}
+.tplgrid{grid-template-columns:1fr;max-width:640px;margin:0 auto}
+.tpl{margin:0}
+.tpl img{width:100%;border:1px solid var(--line)}
+.tpl figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 2px;font-size:.9rem;color:var(--muted)}
+.tpl figcaption span{color:#DCD7CD}
 .lines{border-top:1px solid var(--line)}
 .line{display:flex;align-items:baseline;justify-content:space-between;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
 .line .name{font-size:1rem;color:#DCD7CD}
@@ -99,11 +106,29 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;c
 @media (min-width:760px){
  .wrap{padding:0 34px}
  .grid.g2,.grid.g3{grid-template-columns:1fr 1fr;gap:clamp(24px,3.6vw,40px)}
+ .grid.g4{grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,22px)}
  .case-shots{grid-template-columns:repeat(3,1fr)}
  .sectors{grid-template-columns:1fr 1fr}
  .price .name{font-size:1.04rem}
 }
-@media (min-width:1000px){.hero{padding-top:132px}.grid.g3{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1000px){.hero{padding-top:132px}.grid.g3{grid-template-columns:repeat(3,1fr)}.grid.g4{grid-template-columns:repeat(4,1fr)}}
+@media print{
+  @page{size:A4;margin:0}
+  html,body{background:#080808 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .nav,.hero .cta,.contact button,.lang{display:none !important}
+  .wrap{max-width:none;padding:0 14mm}
+  .hero{padding:22mm 0 8mm;min-height:0}
+  .hero h1{font-size:44pt;line-height:1.05}
+  .hero .lead{font-size:13pt;margin-top:6mm}
+  .cover img{height:150mm !important;width:100%;object-fit:cover}
+  section{padding:10mm 0;page-break-inside:avoid}
+  .sec-head h2{font-size:20pt}
+  .sec-head p{font-size:10pt}
+  .grid.g2,.grid.g3,.grid.g4{grid-template-columns:1fr 1fr !important;gap:5mm !important}
+  .grid figure,.grid img{page-break-inside:avoid}
+  .lines .line{padding:3mm 0}
+  .contact{padding:14mm 0}
+}
 </style>
 </head>
 <body>
@@ -126,7 +151,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;c
     <div class="wrap">
       <p class="eyebrow" data-en="Portfolio · Fragrance and oud">بورتفوليو · العطور والعود</p>
       <h1 data-en="Fragrance and oud">العطور والعود</h1>
-      <p class="lead" data-en="Before anyone smells it, the bottle has to look expensive. I shoot the bottle, the oud and the gift packaging in controlled light, and prepare the posts and the reel that sell it.">الزجاجة قبل ما حد يشمّها لازم تبان غالية. أصوّر الزجاجة والعطر وتغليف الهدية بإضاءة مضبوطة، وأجهّز البوستات والريل اللي بتبيعها.</p>
+      <p class="lead" data-en="Bottles, oud and gift packaging, shot so the bottle looks expensive before anyone smells it.">زجاجات وعود وتغليف هدايا، بتصوير يخلّي الزجاجة تبان غالية قبل ما حد يشمّها.</p>
       <div class="hero-actions">
         <a class="btn" href="mailto:boda2008.pod@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B1%D8%B6" data-en="Start a project">ابدأ مشروعًا</a>
         <a class="btn ghost" href="#work" data-en="See the work">شاهد الأعمال</a>
@@ -134,7 +159,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;c
     </div>
   </section>
 
-  <div class="cover"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-gold-perfume-plain.webp" alt="زجاجة عطر ذهبية على خلفية داكنة"></div>
+  <div class="cover"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-flacon-spotlight-plain.webp" alt="زجاجة عطر تحت ضوء مباشر"></div>
 
   <div id="work"></div>
 
@@ -142,49 +167,226 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;c
     <div class="wrap">
       <div class="sec-head">
         <p class="idx">01</p>
-        <h2 data-en="Fragrance work">أعمال العطور</h2>
-        <p data-en="Eight pieces: bottles in different colours and materials, plus a perfume atelier.">ثمانية أعمال: زجاجات بألوان وخامات مختلفة، ومعمل عطور.</p>
+        <h2 data-en="Product shots">صور المنتج</h2>
+        <p data-en="Cinematic light and real materials: marble, glass, metal, silk.">إضاءة سينمائية وخامات حقيقية: رخام، زجاج، معدن، حرير.</p>
+      </div>
+      <div class="grid g3">
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-1/img/gold-flacon.webp" alt="زجاجة ذهبية على قرص ذهبي"></div>
+          <figcaption><span class="t" data-en="Gold on gold">ذهبي على ذهب</span><span class="k" data-en="PRODUCT">منتج</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-6/mock/fragrance-bazaar-counter-2.webp" alt="زجاجة سوداء أمام بحيرة وقت الغروب"></div>
+          <figcaption><span class="t" data-en="Black flacon">زجاجة سوداء</span><span class="k" data-en="PRODUCT">منتج</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/gold-flacon-commercial.webp" alt="زجاجة ذهبية على رخام أسود"></div>
+          <figcaption><span class="t" data-en="Black marble">رخام أسود</span><span class="k" data-en="PRODUCT">منتج</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-8/digital/fragrance-black-rose-digital.webp" alt="زجاجة وردة على ورد أسود"></div>
+          <figcaption><span class="t" data-en="Black rose">الوردة السوداء</span><span class="k" data-en="PRODUCT">منتج</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-3/img/fragrance-egyptian-obelisk.webp" alt="زجاجة داخل عالم مصغّر بمسلة ذهبية"></div>
+          <figcaption><span class="t" data-en="Obelisk">مسلة ذهبية</span><span class="k" data-en="WORLD">عالم مصغّر</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-perfume-lab-plain.webp" alt="زجاجة سوداء على رخام داخل معمل عطور"></div>
+          <figcaption><span class="t" data-en="The lab">المعمل</span><span class="k" data-en="PRODUCT">منتج</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-5/mock/fragrance-amber-rose-1.webp" alt="زجاجة عنبرية مع وردة حمراء وشريط ذهبي"></div>
+          <figcaption><span class="t" data-en="Amber and rose">عنبر ووردة</span><span class="k" data-en="PRODUCT">منتج</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-ai-black-flacon-silk.webp" alt="زجاجة سوداء على حرير داكن"></div>
+          <figcaption><span class="t" data-en="On silk">على الحرير</span><span class="k" data-en="PRODUCT">منتج</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-7/digital/fragrance-crystal-flacon-and-prism-digital.webp" alt="زجاجة كريستال مع انعكاس ضوء"></div>
+          <figcaption><span class="t" data-en="Crystal">كريستال</span><span class="k" data-en="PRODUCT">منتج</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-13/new/fragrance-oud-in-amber-glass.webp" alt="زجاجة عنبرية داخل تجويف حجري"></div>
+          <figcaption><span class="t" data-en="Stone niche">تجويف حجري</span><span class="k" data-en="WORLD">عالم مصغّر</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/fragrance-oud-flacon-commercial.webp" alt="زجاجة عود على طاولة ذهبية"></div>
+          <figcaption><span class="t" data-en="Oud">العود</span><span class="k" data-en="PRODUCT">منتج</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-gold-shelf-black-marble.webp" alt="رف ذهبي بزجاجات على رخام أسود"></div>
+          <figcaption><span class="t" data-en="Gold shelf">الرف الذهبي</span><span class="k" data-en="PRODUCT">منتج</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="worlds">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="idx">02</p>
+        <h2 data-en="Miniature worlds">عوالم مصغّرة</h2>
+        <p data-en="Scenes built around the bottle: arches, stairs, cities.">مشاهد مبنية حوالين الزجاجة: أقواس، سلالم، مدن.</p>
+      </div>
+      <div class="grid g3">
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-7/digital/fragrance-paris-digital.webp" alt="مدينة عطور مصغّرة ببرج"></div>
+          <figcaption><span class="t" data-en="Perfume city">مدينة العطور</span><span class="k" data-en="WORLD">عالم مصغّر</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-perfume-paris.webp" alt="برج من الزجاجات والورد"></div>
+          <figcaption><span class="t" data-en="Tower">برج العطور</span><span class="k" data-en="WORLD">عالم مصغّر</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-5/mock/fragrance-skincare-terrace-1.webp" alt="زجاجة وسط عالم مصغّر بسلالم"></div>
+          <figcaption><span class="t" data-en="Miniature stairs">سلالم مصغّرة</span><span class="k" data-en="WORLD">عالم مصغّر</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-8/digital/fragrance-carved-perfume-set-digital.webp" alt="زجاجات داخل قوس حجري"></div>
+          <figcaption><span class="t" data-en="Stone arch">قوس حجري</span><span class="k" data-en="WORLD">عالم مصغّر</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-4/img/fragrance-stone-arch.webp" alt="زجاجة داخل قوس ذهبي مع شرر"></div>
+          <figcaption><span class="t" data-en="Gold arch">قوس ذهبي</span><span class="k" data-en="WORLD">عالم مصغّر</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-navy-silver-flacon-set-plain.webp" alt="زجاجة كحلية مع علبة على قوس كحلي"></div>
+          <figcaption><span class="t" data-en="Navy arch">كحلي وقوس</span><span class="k" data-en="WORLD">عالم مصغّر</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="posts">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="idx">03</p>
+        <h2 data-en="Social posts">بوستات سوشيال</h2>
+        <p data-en="4:5 posts ready to publish, with no text on the image.">بوستات ٤:٥ جاهزة للنشر، من غير أي كتابة على الصورة.</p>
+      </div>
+      <div class="grid g4">
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-ai-crystal-flacon-prism-plain.webp" alt="بوست زجاجة كريستال"></div>
+          <figcaption><span class="t" data-en="Crystal post">كريستال</span><span class="k" data-en="POST">بوست</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-9/ads/fragrance-attar-bottle-on-marble-advertising.webp" alt="بوست زجاجة عطر تحت ضوء دافئ"></div>
+          <figcaption><span class="t" data-en="Under the lamp">تحت الضوء</span><span class="k" data-en="POST">بوست</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-13/new/fragrance-three-flacons-on-a-counter.webp" alt="بوست ثلاث زجاجات على رخام"></div>
+          <figcaption><span class="t" data-en="Three flacons">ثلاث زجاجات</span><span class="k" data-en="POST">بوست</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-perfume-roses.webp" alt="بوست زجاجة وورد أبيض"></div>
+          <figcaption><span class="t" data-en="White roses">ورد أبيض</span><span class="k" data-en="POST">بوست</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-gold-rose.webp" alt="بوست زجاجة ووردة ذهبية"></div>
+          <figcaption><span class="t" data-en="Gold rose">وردة ذهبية</span><span class="k" data-en="POST">بوست</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-5/mock/fragrance-collection-1.webp" alt="بوست مجموعة زجاجات على رخام"></div>
+          <figcaption><span class="t" data-en="The collection">المجموعة</span><span class="k" data-en="POST">بوست</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-5/mock/fragrance-perfume-balcony-1.webp" alt="بوست رفوف عطور مضاءة"></div>
+          <figcaption><span class="t" data-en="Balcony">الشرفة</span><span class="k" data-en="POST">بوست</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-attar-bottle-marble-slab-plain.webp" alt="بوست زجاجة عطر على رخام داكن"></div>
+          <figcaption><span class="t" data-en="Dark marble">رخام داكن</span><span class="k" data-en="POST">بوست</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="posters">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="idx">04</p>
+        <h2 data-en="Posters">بوسترات</h2>
+        <p data-en="Print-size posters for the store or online.">بوسترات بحجم الطباعة، للنشر في المحل أو أونلاين.</p>
+      </div>
+      <div class="grid g3">
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-flacon-spotlight.webp" alt="بوستر زجاجة تحت ضوء مباشر"></div>
+          <figcaption><span class="t" data-en="Spotlight">تحت الضوء</span><span class="k" data-en="POSTER">بوستر</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-13/new/fragrance-perfume-and-roses.webp" alt="بوستر زجاجة وورد"></div>
+          <figcaption><span class="t" data-en="Roses">ورد</span><span class="k" data-en="POSTER">بوستر</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-5/mock/fragrance-black-flacon-on-silk-1.webp" alt="بوستر زجاجة سوداء على حرير"></div>
+          <figcaption><span class="t" data-en="Silk">حرير</span><span class="k" data-en="POSTER">بوستر</span></figcaption>
+        </figure>
+
+        <figure class="r45">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-faceted-flacon-gold-cap.webp" alt="بوستر زجاجة بغطاء ذهبي"></div>
+          <figcaption><span class="t" data-en="Gold cap">غطاء ذهبي</span><span class="k" data-en="POSTER">بوستر</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="banners">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="idx">05</p>
+        <h2 data-en="Banners">بانرات</h2>
+        <p data-en="Wide banners for the catalogue and campaigns.">بانرات عريضة للكتالوج والحملات.</p>
       </div>
       <div class="grid g2">
 
-        <figure class="r45">
-          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-ai-silver-sculpt-flacon-plain.webp" alt="زجاجة عطر فضية منحوتة"></div>
-          <figcaption><span class="t" data-en="Silver flacon">زجاجة فضية</span><span class="k" data-en="FRAGRANCE">عطور</span></figcaption>
+        <figure class="r1610">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/digital-perfume-cap-macro.webp" alt="بانر ماكرو لغطاء زجاجة عنبرية"></div>
+          <figcaption><span class="t" data-en="Cap macro">ماكرو</span><span class="k" data-en="BANNER">بانر</span></figcaption>
         </figure>
 
-        <figure class="r45">
-          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-emerald-faceted-flacon-plain.webp" alt="زجاجة عطر زمردية مع علبة"></div>
-          <figcaption><span class="t" data-en="Emerald flacon">زجاجة زمردية</span><span class="k" data-en="FRAGRANCE">عطور</span></figcaption>
+        <figure class="r1610">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/board-65-fragrance-attar-bottle-marble-lamp.webp" alt="بانر حملة «SMALL DOSES»"></div>
+          <figcaption><span class="t" data-en="Small doses">حملة صغيرة</span><span class="k" data-en="BANNER">بانر</span></figcaption>
         </figure>
 
-        <figure class="r45">
-          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-amber-rose-plain.webp" alt="زجاجة عنبرية مع ورود حمراء"></div>
-          <figcaption><span class="t" data-en="Amber and rose">عنبر وورد</span><span class="k" data-en="FRAGRANCE">عطور</span></figcaption>
-        </figure>
-
-        <figure class="r45">
-          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-blush-flacon-plain.webp" alt="زجاجة وردية على رخام"></div>
-          <figcaption><span class="t" data-en="Blush flacon">زجاجة وردية</span><span class="k" data-en="FRAGRANCE">عطور</span></figcaption>
-        </figure>
-
-        <figure class="r45">
-          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-desert-niche-plain.webp" alt="زجاجة بيضاء داخل تجويف حجري"></div>
-          <figcaption><span class="t" data-en="White bottle">زجاجة بيضاء</span><span class="k" data-en="FRAGRANCE">عطور</span></figcaption>
-        </figure>
-
-        <figure class="r45">
-          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-black-flacon-lake-plain.webp" alt="زجاجة سوداء على بحيرة وقت الغروب"></div>
-          <figcaption><span class="t" data-en="Black flacon">زجاجة سوداء</span><span class="k" data-en="FRAGRANCE">عطور</span></figcaption>
-        </figure>
-
-        <figure class="r45">
-          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-world-perfume-atelier-plain.webp" alt="معمل عطور خشبي"></div>
-          <figcaption><span class="t" data-en="Perfume atelier">معمل العطور</span><span class="k" data-en="SPACE">مساحة</span></figcaption>
-        </figure>
-
-        <figure class="r45">
-          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/advertising-fragrance-blue-perfume-plain.webp" alt="زجاجة عطر زرقاء على حرير داكن"></div>
-          <figcaption><span class="t" data-en="Blue flacon">زجاجة زرقاء</span><span class="k" data-en="FRAGRANCE">عطور</span></figcaption>
+        <figure class="r1610">
+          <div class="frame"><img src="https://rahhal-studio.github.io/img/shard-12/new/board-51-fragrance-amber-flacon-dune.webp" alt="بانر حملة «DESERT AMBER»"></div>
+          <figcaption><span class="t" data-en="Desert amber">حملة الرمل</span><span class="k" data-en="BANNER">بانر</span></figcaption>
         </figure>
       </div>
     </div>
@@ -195,16 +397,33 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;c
     <div class="wrap">
       <div class="sec-head">
         <h2 data-en="What you get">اللي بتاخده</h2>
-        <p data-en="From the bottle shot to the reel, in one identity.">من صورة الزجاجة لحد الريل، بنفس الهوية.</p>
+        <p data-en=""></p>
       </div>
       <div class="lines">
-        <div class="line"><span class="name" data-en="Bottle and packaging images">صور زجاجات وتغليف</span><span class="note" data-en="A background and light that lift the bottle, the box and the gift.">خلفية وإضاءة تُبرز الزجاجة والعلبة والهدية.</span></div>
-        <div class="line"><span class="name" data-en="Posts and ads">بوستات وإعلانات</span><span class="note" data-en="Posts and ads in platform sizes, with space kept for the name and the price.">بوستات وإعلانات بمقاسات المنصات، بمساحة محفوظة للاسم والسعر.</span></div>
-        <div class="line"><span class="name" data-en="Short reel">ريل قصير</span><span class="note" data-en="A 9:16 reel made for Instagram and TikTok.">ريل عمودي 9:16 يصلح لإنستجرام وتيك توك.</span></div>
+        <div class="line"><span class="name" data-en="Bottles and packaging">صور زجاجات وتغليف</span><span class="note" data-en="Background and light that lift the bottle and the box.">خلفية وإضاءة تُبرز الزجاجة والعلبة.</span></div>
+        <div class="line"><span class="name" data-en="Posts and ads">بوستات وإعلانات</span><span class="note" data-en="Platform sizes, with space kept for the name.">بمقاسات المنصات، بمساحة محفوظة للاسم.</span></div>
+        <div class="line"><span class="name" data-en="Short reel">ريل قصير</span><span class="note" data-en="9:16 for Instagram and TikTok.">٩:١٦ لإنستجرام وتيك توك.</span></div>
       </div>
     </div>
   </section>
 
+
+
+  <section id="templates">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 data-en="Templates">قوالب</h2>
+        <p data-en="A ready empty frame where you drop the brand name, the copy and the price yourself.">إطار جاهز فاضي، بتحط فيه اسم البراند والنص والسعر بنفسك.</p>
+      </div>
+      <div class="grid tplgrid">
+
+        <figure class="tpl">
+          <img src="https://rahhal-studio.github.io/portfolio/perfume/img/template-01.jpg" alt="قالب إطار ذهبي مزخرف فاضي مع زجاجة عطر حمراء">
+          <figcaption><span data-en="Ornate gold frame">إطار ذهبي مزخرف</span><em data-en="Ready to use">قالب</em></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 
 
 
