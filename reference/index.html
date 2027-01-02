@@ -39,75 +39,96 @@ footer{border-top:1px solid #1e1e21;padding:18px 0;font-size:12px;color:#8d7746}
 @media(max-width:700px){.agrid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:560px){.agrid{grid-template-columns:repeat(2,1fr)}}
 </style>
-<link rel="preload" href="/assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin></head>
+<link rel="preload" href="/assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin><style>
+.secnav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px;padding:10px 0;border-bottom:1px solid #1e1e21;position:sticky;top:0;background:#0b0b0c;z-index:9}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border:1px solid #2a2a2e;background:#111113;color:#cfc8ba;font-size:13px;text-decoration:none;border-radius:999px;white-space:nowrap;line-height:1}
+.chip .cnum{font-size:11px;color:#8d7746;font-variant-numeric:tabular-nums}
+.chip.on{background:#1d1b17;border-color:#8d7746;color:#f3eee2}
+.chip:hover{border-color:#4a4438}
+.hidesec{display:none!important}
+#seccount{font-size:12px;color:#8d7746;margin:10px 0 0}
+</style>
+</head>
 <body><div class="wrap">
 <p class="nav"><a href="/">Maison Noir Studio</a> &middot; <a href="/index.html">المعرض</a> &middot; <a href="/type/">الأنواع</a> &middot; <a href="/sector/">القطاعات</a></p>
 <h1>مرجع · Reference</h1>
 <p class="lead">أعمال من إنتاج Maison Noir Studio، مجمّعة هنا كمرجع للجودة: تشكيلات ألوان، تغليف، عرض على مانيكان، وقطع صغيرة على أسطح عاكسة.</p>
 <p class="lead" style="direction:ltr;text-align:left">Work produced by Maison Noir Studio, collected here as a quality reference: colour ranges, packaging, mannequin display and small pieces on reflective surfaces.</p>
+<nav class="secnav" id="secnav" aria-label="أقسام المرجع">
+<a class="chip on" href="#sec-all" data-sec="all">الكل <span class="cnum">226</span></a>
+<a class="chip" href="#sec-commercial" data-sec="commercial">تجاري <span class="cnum">155</span></a>
+<a class="chip" href="#sec-digital" data-sec="digital">رقمي <span class="cnum">10</span></a>
+<a class="chip" href="#sec-advertising" data-sec="advertising">إعلاني <span class="cnum">40</span></a>
+<a class="chip" href="#sec-campaigns" data-sec="campaigns">حملات إعلانية <span class="cnum">1</span></a>
+<a class="chip" href="#sec-catalogs" data-sec="catalogs">كتالوجات <span class="cnum">0</span></a>
+<a class="chip" href="#sec-graphic" data-sec="graphic">جرافيك <span class="cnum">16</span></a>
+<a class="chip" href="#sec-packs" data-sec="packs">باقات <span class="cnum">4</span></a>
+</nav>
+<p id="seccount"></p>
+
 <div class="rgrid">
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-gold-watches-display.jpg" alt="Two gold watches on black display stands on a marble ledge, with silk fabric and dried gypsophila beside them." width="1408" height="1760" loading="lazy" decoding="async">
   <figcaption><span class="ren">Two gold watches on black display stands on a marble ledge, with silk fabric and dried gypsophila beside them.</span><span class="rar" dir="rtl" lang="ar">ساعتان ذهبيتان على حوامل عرض سوداء فوق رف رخام، وجنبهم حرير وورد جاف.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-white-plinths-gold-band.jpg" alt="Three white cylindrical plinths with gold bands, staggered on a white surface under soft diagonal shadows." width="1418" height="860" loading="lazy" decoding="async">
   <figcaption><span class="ren">Three white cylindrical plinths with gold bands, staggered on a white surface under soft diagonal shadows.</span><span class="rar" dir="rtl" lang="ar">ثلاث قواعد أسطوانية بيضاء بحزام ذهبي، متدرجة على سطح أبيض تحت ظلال قطرية ناعمة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-gift-packaging-black-kraft.jpg" alt="A kraft and a black carrier bag with two gift boxes, one tied with a black ribbon and one open with tissue paper." width="1290" height="860" loading="lazy" decoding="async">
   <figcaption><span class="ren">A kraft and a black carrier bag with two gift boxes, one tied with a black ribbon and one open with tissue paper.</span><span class="rar" dir="rtl" lang="ar">شنطة كرافت وشنطة سوداء مع علبتين هدايا، واحدة بشريطة سوداء وواحدة مفتوحة بورق حراري.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-gowns-three-mannequins.jpg" alt="Three dress forms in gold, champagne and white beaded gowns on a marble floor, with flower arrangements and a sandal beside them." width="1408" height="1760" loading="lazy" decoding="async">
   <figcaption><span class="ren">Three dress forms in gold, champagne and white beaded gowns on a marble floor, with flower arrangements and a sandal beside them.</span><span class="rar" dir="rtl" lang="ar">ثلاث مانيكانات بفساتين ذهبي وشامبانيا وأبيض مطرزة على أرضية رخام، مع تنسيق ورد وصندل.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-trousers-nine-colours.jpg" alt="Nine pairs of trousers laid out in a 3 x 3 grid on a plain backdrop, in white, black, beige, grey, light blue, navy, olive and brown." width="1408" height="1760" loading="lazy" decoding="async">
   <figcaption><span class="ren">Nine pairs of trousers laid out in a 3 x 3 grid on a plain backdrop, in white, black, beige, grey, light blue, navy, olive and brown.</span><span class="rar" dir="rtl" lang="ar">تسع بناطيل مرتبة شبكة ٣×٣ على خلفية سادة: أبيض وأسود وبيج ورمادي وأزرق فاتح وكحلي وزيتي وبني.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-trousers-graphic-fan.jpg" alt="Five folded pairs of trousers in beige, rust, blue, black and olive, fanned over a graphic backdrop of orange, blue and black shapes." width="1408" height="1760" loading="lazy" decoding="async">
   <figcaption><span class="ren">Five folded pairs of trousers in beige, rust, blue, black and olive, fanned over a graphic backdrop of orange, blue and black shapes.</span><span class="rar" dir="rtl" lang="ar">خمس بناطيل مطوية بدرجات بيج وصدئي وأزرق وأسود وزيتي، مفتوحة على خلفية جرافيك برتقالي وأزرق وأسود.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-gowns-eight-row.jpg" alt="Eight gowns on dress forms in two rows: white, black, gold and blush above; red, green, royal blue and teal below, against a dark grey curtain." width="1408" height="1760" loading="lazy" decoding="async">
   <figcaption><span class="ren">Eight gowns on dress forms in two rows: white, black, gold and blush above; red, green, royal blue and teal below, against a dark grey curtain.</span><span class="rar" dir="rtl" lang="ar">ثمانية فساتين على مانيكانات في صفين: أبيض وأسود وذهبي ووردي فوق، وأحمر وأخضر وأزرق ملكي وتركوازي تحت، على خلفية ستارة رمادية غامقة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-mint-gown-single.jpg" alt="A single mint gown with a long tulle train on a stand, with a bouquet, a silver clutch and a necklace on the floor beside it." width="1408" height="1760" loading="lazy" decoding="async">
   <figcaption><span class="ren">A single mint gown with a long tulle train on a stand, with a bouquet, a silver clutch and a necklace on the floor beside it.</span><span class="rar" dir="rtl" lang="ar">فستان نعناعي واحد بذيل طويل على ستاند، وجنبه بوكيه ورد وكلاتش فضي وعقد على الأرض.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-gowns-ten-off-shoulder.jpg" alt="Ten off-shoulder gowns with a front slit: five above in white, black, beige, gold and blue, five below in navy, olive, burgundy, pink and turquoise." width="1408" height="1760" loading="lazy" decoding="async">
   <figcaption><span class="ren">Ten off-shoulder gowns with a front slit: five above in white, black, beige, gold and blue, five below in navy, olive, burgundy, pink and turquoise.</span><span class="rar" dir="rtl" lang="ar">عشرة فساتين مكشوفة الكتف بفتحة قدام، خمسة فوق بأبيض وأسود وبيج وذهبي وأزرق، وخمسة تحت بكحلي وزيتي ونبيتي ووردي وتركوازي.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-shirts-eleven-hangers.jpg" alt="Eleven shirts on wooden hangers in two rows: white, black, beige, light blue, navy, olive, burgundy, pink, mustard, grey and brown." width="1408" height="1760" loading="lazy" decoding="async">
   <figcaption><span class="ren">Eleven shirts on wooden hangers in two rows: white, black, beige, light blue, navy, olive, burgundy, pink, mustard, grey and brown.</span><span class="rar" dir="rtl" lang="ar">إحدى عشر قميص على علاقات خشبية في صفين: أبيض وأسود وبيج وأزرق فاتح وكحلي وزيتي ونبيتي ووردي وخردلي ورمادي وبني.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-shirts-four-rail.jpg" alt="Four shirts on wooden hangers along a rail, in white, beige, light blue and black, against a plain beige wall." width="1408" height="1760" loading="lazy" decoding="async">
   <figcaption><span class="ren">Four shirts on wooden hangers along a rail, in white, beige, light blue and black, against a plain beige wall.</span><span class="rar" dir="rtl" lang="ar">أربع قمصان على علاقات خشبية على سكة: أبيض وبيج وأزرق فاتح وأسود، على حيطة بيج سادة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-perfume-six-bottles.jpg" alt="Six perfume bottles in gold, black, pink, blue, green and red on a marble slab, with gold swirls, rose petals and sparkle behind." width="1408" height="1760" loading="lazy" decoding="async">
   <figcaption><span class="ren">Six perfume bottles in gold, black, pink, blue, green and red on a marble slab, with gold swirls, rose petals and sparkle behind.</span><span class="rar" dir="rtl" lang="ar">ست زجاجات برفان بذهبي وأسود ووردي وأزرق وأخضر وأحمر على بلاطة رخام، وخلفهم لفات ذهبية وبتلات ورد ولمعة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-rings-three-chrome.jpg" alt="Three diamond rings in yellow, rose and white gold on a polished dark chrome surface, each mirrored below it." width="800" height="800" loading="lazy" decoding="async">
   <figcaption><span class="ren">Three diamond rings in yellow, rose and white gold on a polished dark chrome surface, each mirrored below it.</span><span class="rar" dir="rtl" lang="ar">ثلاث خواتم ألماس بذهب أصفر وروزي وأبيض على سطح كروم داكن لامع، وكل خاتم منعكس تحته.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-own-tech-beauty-marble-set.jpg" alt="Phones, perfume bottles, a watch box with a watch and sunglasses arranged on black marble plinths, with a gold tray and white lilies behind." width="1125" height="1500" loading="lazy" decoding="async">
   <figcaption><span class="ren">Phones, perfume bottles, a watch box with a watch and sunglasses arranged on black marble plinths, with a gold tray and white lilies behind.</span><span class="rar" dir="rtl" lang="ar">موبايلات وزجاجات عطر وعلبة ساعة بداخلها ساعة ونظارة شمس مرتبة على قواعد رخام أسود، مع صينية ذهبية وزهور ليلك بيضاء في الخلف.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-own-desk-laptop-headphones.jpg" alt="A wooden desk with an open laptop, a tablet, a phone, headphones, a pen cup and a plant in front of a bright window." width="1125" height="1500" loading="lazy" decoding="async">
   <figcaption><span class="ren">A wooden desk with an open laptop, a tablet, a phone, headphones, a pen cup and a plant in front of a bright window.</span><span class="rar" dir="rtl" lang="ar">مكتب خشب بلابتوب مفتوح وتابلت وموبايل وهيدفون وكوب أقلام ونبتة أمام شباك مضيء.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-own-kids-room-toys.jpg" alt="A teddy bear with a red bow, stacking rings, wooden blocks, toy cars and a rainbow puzzle on a low wooden table in a bright kids' room." width="1125" height="1500" loading="lazy" decoding="async">
   <figcaption><span class="ren">A teddy bear with a red bow, stacking rings, wooden blocks, toy cars and a rainbow puzzle on a low wooden table in a bright kids' room.</span><span class="rar" dir="rtl" lang="ar">دبدوب بفيونكة حمراء وحلقات تراكب ومكعبات خشب وعربيات لعب وبازل قوس قزح على طاولة خشب منخفضة في أوضة أطفال مضيئة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-own-workshop-tools-bench.jpg" alt="A workshop bench with a cordless drill, a wrench set in its case, pliers and spanners on a pegboard, work gloves and safety glasses." width="1125" height="1500" loading="lazy" decoding="async">
   <figcaption><span class="ren">A workshop bench with a cordless drill, a wrench set in its case, pliers and spanners on a pegboard, work gloves and safety glasses.</span><span class="rar" dir="rtl" lang="ar">طاولة ورشة بشنيور لاسلكي وطقم مفاتيح في علبته وزراجين ومفاتيح إنجليزية على لوح تعليق، مع جوانتي شغل ونظارة حماية.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-own-candles-reed-diffuser.jpg" alt="Lit pillar candles on a gold tray and a reed diffuser in a dark glass bottle with white flowers on a marble table in warm light." width="1125" height="1500" loading="lazy" decoding="async">
   <figcaption><span class="ren">Lit pillar candles on a gold tray and a reed diffuser in a dark glass bottle with white flowers on a marble table in warm light.</span><span class="rar" dir="rtl" lang="ar">شموع أسطوانية مشتعلة على صينية ذهبية وموزع عطر بأعواد في زجاجة زجاج داكنة مع زهور بيضاء على طاولة رخام في إضاءة دافئة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-own-dinnerware-teal-white.jpg" alt="Teal and white dinnerware, plates, bowls and mugs stacked on a marble table beside a vase of flowers." width="1125" height="1500" loading="lazy" decoding="async">
   <figcaption><span class="ren">Teal and white dinnerware, plates, bowls and mugs stacked on a marble table beside a vase of flowers.</span><span class="rar" dir="rtl" lang="ar">طقم سفرة أزرق مخضر وأبيض من أطباق وسلطانيات وأكواب مرصوص على طاولة رخام بجانب فازة زهور.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-own-garden-table-flowers.jpg" alt="Potted pink and blue flowers with a galvanised metal watering can and terracotta pots on a weathered wooden garden table." width="1125" height="1500" loading="lazy" decoding="async">
   <figcaption><span class="ren">Potted pink and blue flowers with a galvanised metal watering can and terracotta pots on a weathered wooden garden table.</span><span class="rar" dir="rtl" lang="ar">زهور وردية وزرقاء في أُصص مع مرش مياه معدني مجلفن وأصص تيراكوتا على طاولة خشب قديمة في جنينة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/ref-own-perfume-gold-tray-roses.jpg" alt="Perfume bottles in amber, pink, green and purple on a gold tray with red roses, against a black backdrop with gold light trails." width="1408" height="1760" loading="lazy" decoding="async">
   <figcaption><span class="ren">Perfume bottles in amber, pink, green and purple on a gold tray with red roses, against a black backdrop with gold light trails.</span><span class="rar" dir="rtl" lang="ar">زجاجات عطر عنبرية ووردية وخضراء وبنفسجية على صينية ذهبية مع ورد أحمر، على خلفية سوداء بخطوط ضوء ذهبية.</span></figcaption>
 </figure></div>
@@ -117,172 +138,172 @@ footer{border-top:1px solid #1e1e21;padding:18px 0;font-size:12px;color:#8d7746}
 <p class="lead" style="direction:ltr;text-align:left">Everything generated on Jan 1 before midnight and accepted: feed ads and pack covers, stages, products and works, plus samples.</p>
 <h3 class="th3">إعلانات وأغلفة · Feed ads &amp; pack covers</h3>
 <div class="rgrid">
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/jan1-01.png" alt="Feed ad frame: a dark stoneware mug with coffee splashing up, lettered “The Coffee Cup”." loading="lazy" decoding="async">
   <figcaption><span class="ren">Feed ad frame: a dark stoneware mug with coffee splashing up, lettered “The Coffee Cup”.</span><span class="rar" dir="rtl" lang="ar">فريم إعلان فيد: مج خزفي داكن مع رشة قهوة لأعلى ومكتوب عليه The Coffee Cup.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="advertising">
   <img src="/reference/img/jan1-02.png" alt="Feed ad frame: a concrete library facade with glass walls and book-filled shelves inside." loading="lazy" decoding="async">
   <figcaption><span class="ren">Feed ad frame: a concrete library facade with glass walls and book-filled shelves inside.</span><span class="rar" dir="rtl" lang="ar">فريم إعلان فيد: واجهة مكتبة خرسانية بجدران زجاجية ورفوف كتب من الداخل.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="advertising">
   <img src="/reference/img/jan1-03.png" alt="Feed ad frame: a pair of brown leather derby shoes on a dark backdrop." loading="lazy" decoding="async">
   <figcaption><span class="ren">Feed ad frame: a pair of brown leather derby shoes on a dark backdrop.</span><span class="rar" dir="rtl" lang="ar">فريم إعلان فيد: جوز حذا ديربي جلد بني على خلفية داكنة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="advertising">
   <img src="/reference/img/jan1-04.png" alt="Feed ad frame: watch parts floating in a vertical column in rose pink." loading="lazy" decoding="async">
   <figcaption><span class="ren">Feed ad frame: watch parts floating in a vertical column in rose pink.</span><span class="rar" dir="rtl" lang="ar">فريم إعلان فيد: أجزاء ساعة معلقة في عمود رأسي بلون وردي.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="advertising">
   <img src="/reference/img/jan1-05.png" alt="Feed ad frame: a black and gold fountain pen on a leather case." loading="lazy" decoding="async">
   <figcaption><span class="ren">Feed ad frame: a black and gold fountain pen on a leather case.</span><span class="rar" dir="rtl" lang="ar">فريم إعلان فيد: قلم حبر أسود وذهبي على علبة جلد.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="advertising">
   <img src="/reference/img/jan1-06.png" alt="Feed ad frame: a dark green gift box tied with a wide gold ribbon." loading="lazy" decoding="async">
   <figcaption><span class="ren">Feed ad frame: a dark green gift box tied with a wide gold ribbon.</span><span class="rar" dir="rtl" lang="ar">فريم إعلان فيد: علبة هدايا خضراء غامقة بشريطة ذهبية عريضة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="advertising">
   <img src="/reference/img/jan1-07.png" alt="Feed ad frame: an open lipstick beside a single rose petal on dark green." loading="lazy" decoding="async">
   <figcaption><span class="ren">Feed ad frame: an open lipstick beside a single rose petal on dark green.</span><span class="rar" dir="rtl" lang="ar">فريم إعلان فيد: أنبوبة روج مفتوحة وجنبها ورقة ورد واحدة على أخضر غامق.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="advertising">
   <img src="/reference/img/jan1-08.png" alt="Feed ad frame: a seaside restaurant terrace set with tables, sea and hills behind at dusk." loading="lazy" decoding="async">
   <figcaption><span class="ren">Feed ad frame: a seaside restaurant terrace set with tables, sea and hills behind at dusk.</span><span class="rar" dir="rtl" lang="ar">فريم إعلان فيد: تراس مطعم على البحر بطاولات وخلفه البحر والتلال وقت الغروب.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="advertising">
   <img src="/reference/img/jan1-09.png" alt="Feed ad frame: a white cosmetic jar on wet stone with steam drifting behind." loading="lazy" decoding="async">
   <figcaption><span class="ren">Feed ad frame: a white cosmetic jar on wet stone with steam drifting behind.</span><span class="rar" dir="rtl" lang="ar">فريم إعلان فيد: برطمان تجميل أبيض على حجر مبلل ودخان خفيف خلفه.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="advertising">
   <img src="/reference/img/jan1-10.png" alt="Feed ad frame: a steel watch with a brown dial on a dark surface." loading="lazy" decoding="async">
   <figcaption><span class="ren">Feed ad frame: a steel watch with a brown dial on a dark surface.</span><span class="rar" dir="rtl" lang="ar">فريم إعلان فيد: ساعة ستيل بمينا بني على سطح داكن.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="advertising">
   <img src="/reference/img/jan1-11.png" alt="Feed ad frame: black sunglasses resting on a dark stone surface." loading="lazy" decoding="async">
   <figcaption><span class="ren">Feed ad frame: black sunglasses resting on a dark stone surface.</span><span class="rar" dir="rtl" lang="ar">فريم إعلان فيد: نظارة شمس سوداء على سطح حجري داكن.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="advertising">
   <img src="/reference/img/jan1-12.png" alt="Feed ad frame: three leather wallets inside a thin gold frame with plants behind." loading="lazy" decoding="async">
   <figcaption><span class="ren">Feed ad frame: three leather wallets inside a thin gold frame with plants behind.</span><span class="rar" dir="rtl" lang="ar">فريم إعلان فيد: ثلاث محافظ جلد داخل إطار ذهبي رفيع وخلفها نباتات.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="advertising">
   <img src="/reference/img/jan1-13.png" alt="Feed ad frame: watch parts floating in a column in pink on black." loading="lazy" decoding="async">
   <figcaption><span class="ren">Feed ad frame: watch parts floating in a column in pink on black.</span><span class="rar" dir="rtl" lang="ar">فريم إعلان فيد: أجزاء ساعة معلقة في عمود وردي على أسود.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="packs">
   <img src="/reference/img/jan1-14.png" alt="Pack cover: three ad frames side by side, a derby shoe, a skincare jar and a fountain pen." loading="lazy" decoding="async">
   <figcaption><span class="ren">Pack cover: three ad frames side by side, a derby shoe, a skincare jar and a fountain pen.</span><span class="rar" dir="rtl" lang="ar">غلاف باك: ثلاثة فريمات إعلانية جنب بعض: حذا ديربي وبرطمان تجميل وقلم حبر.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="packs">
   <img src="/reference/img/jan1-15.png" alt="Pack cover: three objects side by side, sunglasses, a leather wallet and a coffee cup." loading="lazy" decoding="async">
   <figcaption><span class="ren">Pack cover: three objects side by side, sunglasses, a leather wallet and a coffee cup.</span><span class="rar" dir="rtl" lang="ar">غلاف باك: ثلاثة عناصر جنب بعض: نظارة شمس ومحفظة جلد ومج قهوة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="packs">
   <img src="/reference/img/jan1-16.png" alt="Pack cover: three scenes side by side, a city at night, a steel watch and a gold ribbon." loading="lazy" decoding="async">
   <figcaption><span class="ren">Pack cover: three scenes side by side, a city at night, a steel watch and a gold ribbon.</span><span class="rar" dir="rtl" lang="ar">غلاف باك: ثلاثة مشاهد جنب بعض: مدينة بالليل وساعة ستيل وشريطة ذهبية.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="packs">
   <img src="/reference/img/jan1-17.png" alt="Pack cover: three scenes side by side, a steel watch, a gold bow and a caramel bag." loading="lazy" decoding="async">
   <figcaption><span class="ren">Pack cover: three scenes side by side, a steel watch, a gold bow and a caramel bag.</span><span class="rar" dir="rtl" lang="ar">غلاف باك: ثلاثة مشاهد جنب بعض: ساعة ستيل وفيونكة ذهبية وشنطة كراميل.</span></figcaption>
 </figure></div>
 <h3 class="th3">مسارح · Stages</h3>
 <div class="rgrid">
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-18.webp" alt="Three round black tiers with gold rims standing on a plain grey floor." loading="lazy" decoding="async">
   <figcaption><span class="ren">Three round black tiers with gold rims standing on a plain grey floor.</span><span class="rar" dir="rtl" lang="ar">ثلاث درجات سوداء دائرية بحواف ذهبية على أرض رمادية سادة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-19.webp" alt="Layered white and grey concentric arches with a round white podium in front." loading="lazy" decoding="async">
   <figcaption><span class="ren">Layered white and grey concentric arches with a round white podium in front.</span><span class="rar" dir="rtl" lang="ar">أقواس بيضاء ورمادية متداخلة مع بوديوم أبيض دائري أمامها.</span></figcaption>
 </figure></div>
 <h3 class="th3">منتجات وأعمال · Products &amp; works</h3>
 <div class="rgrid">
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-20.jpg" alt="A caramel leather tote standing on a warm rust-brown backdrop." loading="lazy" decoding="async">
   <figcaption><span class="ren">A caramel leather tote standing on a warm rust-brown backdrop.</span><span class="rar" dir="rtl" lang="ar">شنطة توت جلد كراميل واقفة على خلفية بني صدئي دافئ.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-21.jpg" alt="A kraft gift box beside a white cosmetic jar on a cream ledge with olive branches." loading="lazy" decoding="async">
   <figcaption><span class="ren">A kraft gift box beside a white cosmetic jar on a cream ledge with olive branches.</span><span class="rar" dir="rtl" lang="ar">علبة كرافت وجنبها برطمان تجميل أبيض على رف كريمي مع أغصان زيتون.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-22.jpg" alt="Cream, navy and olive knitwear folded in a stack on a wooden table." loading="lazy" decoding="async">
   <figcaption><span class="ren">Cream, navy and olive knitwear folded in a stack on a wooden table.</span><span class="rar" dir="rtl" lang="ar">تريكو كريمي وكحلي وزيتي مطوي في رصة على طاولة خشب.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-23.jpg" alt="An espresso cup on a marble cafe table by a window, with a glass of water and flowers." loading="lazy" decoding="async">
   <figcaption><span class="ren">An espresso cup on a marble cafe table by a window, with a glass of water and flowers.</span><span class="rar" dir="rtl" lang="ar">فنجان إسبريسو على طاولة رخام في كافيه بجوار شباك مع كوباية مياه وورد.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-24.jpg" alt="A walnut and cane lounge chair in a sunlit room beside a window." loading="lazy" decoding="async">
   <figcaption><span class="ren">A walnut and cane lounge chair in a sunlit room beside a window.</span><span class="rar" dir="rtl" lang="ar">كرسي استرخاء خشب جوز وقش في غرفة مشمسة بجوار شباك.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-25.jpg" alt="An emerald teardrop pendant on a gold chain hanging over a black bust." loading="lazy" decoding="async">
   <figcaption><span class="ren">An emerald teardrop pendant on a gold chain hanging over a black bust.</span><span class="rar" dir="rtl" lang="ar">دلاية زمرد بشكل قطرة على سلسلة ذهبية معلقة على بست أسود.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-26.jpg" alt="A black fabric speaker standing on a concrete block beside a window." loading="lazy" decoding="async">
   <figcaption><span class="ren">A black fabric speaker standing on a concrete block beside a window.</span><span class="rar" dir="rtl" lang="ar">سبيكر أسود بقماش واقف على بلوكة خرسانة بجوار شباك.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-27.jpg" alt="A steel dive watch with a brown leather strap on dark slate, a spring-bar tool beside it." loading="lazy" decoding="async">
   <figcaption><span class="ren">A steel dive watch with a brown leather strap on dark slate, a spring-bar tool beside it.</span><span class="rar" dir="rtl" lang="ar">ساعة غوص ستيل بحزام جلد بني على حجر داكن وجنبها أداة تغيير الحزام.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-28.webp" alt="A sportswear store display: mannequins in a hoodie and tracksuit, trainers, a ball and a bottle." loading="lazy" decoding="async">
   <figcaption><span class="ren">A sportswear store display: mannequins in a hoodie and tracksuit, trainers, a ball and a bottle.</span><span class="rar" dir="rtl" lang="ar">عرض متجر ملابس رياضية: مانيكانات بهودي وتراكسوت وحذا وكورة وزجاجة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-29.webp" alt="Black leather wallets on a black podium edged in gold, with plants and gold cylinders behind." loading="lazy" decoding="async">
   <figcaption><span class="ren">Black leather wallets on a black podium edged in gold, with plants and gold cylinders behind.</span><span class="rar" dir="rtl" lang="ar">محافظ جلد سوداء على بوديوم أسود بحافة ذهبية وخلفها نباتات وأسطوانات ذهبية.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-30.webp" alt="A steel watch with a brown dial on a reflective black surface." loading="lazy" decoding="async">
   <figcaption><span class="ren">A steel watch with a brown dial on a reflective black surface.</span><span class="rar" dir="rtl" lang="ar">ساعة ستيل بمينا بني على سطح أسود عاكس.</span></figcaption>
 </figure></div>
 <h3 class="th3">عينات · Samples</h3>
 <div class="rgrid">
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-31.jpg" alt="An exploded gold watch with its parts floating on a swirl of gold light." loading="lazy" decoding="async">
   <figcaption><span class="ren">An exploded gold watch with its parts floating on a swirl of gold light.</span><span class="rar" dir="rtl" lang="ar">ساعة ذهبية مفككة وأجزاؤها معلقة على لفة ضوء ذهبية.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-32.jpg" alt="A gold mesh watch floating with a swirl of light around it." loading="lazy" decoding="async">
   <figcaption><span class="ren">A gold mesh watch floating with a swirl of light around it.</span><span class="rar" dir="rtl" lang="ar">ساعة ذهبية بحزام مش ذهبي معلقة حولها لفة ضوء.</span></figcaption>
 </figure></div>
 <h3 class="th3">عينات جيمناي · Gemini samples</h3>
 <div class="rgrid">
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g01.webp" alt="Black earbuds case open with the buds inside, standing on rough grey stone against a deep blue background." loading="lazy" decoding="async">
   <figcaption><span class="ren">Black earbuds case open with the buds inside, standing on rough grey stone against a deep blue background.</span><span class="rar" dir="rtl" lang="ar">علبة إيربودز سوداء مفتوحة والسماعات جواها، واقفة على حجر رمادي خشن على خلفية أزرق غامق.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g02.webp" alt="A white cup of coffee on a saucer with a linen cloth, wheat stems and palm shadows on a plaster wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">A white cup of coffee on a saucer with a linen cloth, wheat stems and palm shadows on a plaster wall.</span><span class="rar" dir="rtl" lang="ar">فنجان قهوة أبيض على طبق مع قماش كتان وسنابل قمح وظلال نخل على حائط جبس.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g03.webp" alt="Tortoiseshell sunglasses resting on a travertine block with sand and a palm shadow behind." loading="lazy" decoding="async">
   <figcaption><span class="ren">Tortoiseshell sunglasses resting on a travertine block with sand and a palm shadow behind.</span><span class="rar" dir="rtl" lang="ar">نظارة شمس تورتواز على بلوكة ترافرتين ورمل وظل نخل خلفها.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g04.webp" alt="A blush ribbed silk scarf knotted on a cream surface with dried flowers around it." loading="lazy" decoding="async">
   <figcaption><span class="ren">A blush ribbed silk scarf knotted on a cream surface with dried flowers around it.</span><span class="rar" dir="rtl" lang="ar">سكارف حرير مضلع بلون البلاش معقود على سطح كريمي وحوله ورد مجفف.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g05.webp" alt="A stack of cream cable-knit sweaters on a wooden table with cotton branches beside it." loading="lazy" decoding="async">
   <figcaption><span class="ren">A stack of cream cable-knit sweaters on a wooden table with cotton branches beside it.</span><span class="rar" dir="rtl" lang="ar">رصة سويتشيرتات كريمي بجدلة على طاولة خشب وجنبها أغصان قطن.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g06.webp" alt="A blush silk scarf tied in a knot on marble, with a rose and dried flowers around it." loading="lazy" decoding="async">
   <figcaption><span class="ren">A blush silk scarf tied in a knot on marble, with a rose and dried flowers around it.</span><span class="rar" dir="rtl" lang="ar">سكارف حرير بلاش معقود على رخام وحوله وردة وورد مجفف.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g07.webp" alt="An emerald abaya with gold trim on a mannequin in a bright fitting room, mirror and plant behind." loading="lazy" decoding="async">
   <figcaption><span class="ren">An emerald abaya with gold trim on a mannequin in a bright fitting room, mirror and plant behind.</span><span class="rar" dir="rtl" lang="ar">عباية زمردي بحاشية ذهبية على مانيكان في غرفة قياس مضيئة وخلفها مراية ونبات.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g08.webp" alt="An olive overshirt worn over a white tee, with sunglasses, a wooden disc and a pen on a grey surface." loading="lazy" decoding="async">
   <figcaption><span class="ren">An olive overshirt worn over a white tee, with sunglasses, a wooden disc and a pen on a grey surface.</span><span class="rar" dir="rtl" lang="ar">قميص زيتي فوق تيشيرت أبيض، ومعه نظارة شمس وقرص خشب وقلم على سطح رمادي.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g09.webp" alt="A double cheeseburger on a wooden board against a deep red backdrop." loading="lazy" decoding="async">
   <figcaption><span class="ren">A double cheeseburger on a wooden board against a deep red backdrop.</span><span class="rar" dir="rtl" lang="ar">دبل تشيز برجر على لوح خشب على خلفية حمراء غامقة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g10.webp" alt="A blue faceted perfume bottle with a gold cap and a water splash, on dark wet ground." loading="lazy" decoding="async">
   <figcaption><span class="ren">A blue faceted perfume bottle with a gold cap and a water splash, on dark wet ground.</span><span class="rar" dir="rtl" lang="ar">زجاجة برفان زرقاء مضلعة بغطاء ذهبي مع رشة مياه على أرض داكنة مبللة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g11.webp" alt="An architectural scale model of a coastal town with towers and a bay, on a dark plinth." loading="lazy" decoding="async">
   <figcaption><span class="ren">An architectural scale model of a coastal town with towers and a bay, on a dark plinth.</span><span class="rar" dir="rtl" lang="ar">ماكيت معماري لمدينة ساحلية بأبراج وخليج على قاعدة داكنة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g12.webp" alt="A cream boucle armchair with a throw, a side table with a vase and a plant, in a bright room." loading="lazy" decoding="async">
   <figcaption><span class="ren">A cream boucle armchair with a throw, a side table with a vase and a plant, in a bright room.</span><span class="rar" dir="rtl" lang="ar">كرسي بوكليه كريمي وعليه بطانية، وجنبيه ترابيزة بفازة ونبات في غرفة مضيئة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g13.webp" alt="A hammered gold cuff resting on deep red velvet steps." loading="lazy" decoding="async">
   <figcaption><span class="ren">A hammered gold cuff resting on deep red velvet steps.</span><span class="rar" dir="rtl" lang="ar">إسورة دهب مطروقة على درجات مخمل أحمر غامق.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g14.webp" alt="A blush perfume bottle with a blank label standing in a niche cut into a cream wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">A blush perfume bottle with a blank label standing in a niche cut into a cream wall.</span><span class="rar" dir="rtl" lang="ar">زجاجة برفان بلاش بلابل فاضي واقفة في تجويف في حائط كريمي.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g15.webp" alt="An amber faceted perfume bottle with a gold cap on a warm mauve gradient, mirrored below." loading="lazy" decoding="async">
   <figcaption><span class="ren">An amber faceted perfume bottle with a gold cap on a warm mauve gradient, mirrored below.</span><span class="rar" dir="rtl" lang="ar">زجاجة برفان عنبري مضلعة بغطاء ذهبي على تدرج موف دافئ ومنعكسة تحتها.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g16.webp" alt="A rust shirt and trousers on a mannequin with an olive shirt on a hanger beside it." loading="lazy" decoding="async">
   <figcaption><span class="ren">A rust shirt and trousers on a mannequin with an olive shirt on a hanger beside it.</span><span class="rar" dir="rtl" lang="ar">قميص وبنطلون صدئي على مانيكان وجنبه قميص زيتي على علاقة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g17.webp" alt="Stacked pieces of pistachio baklava on a hammered brass tray." loading="lazy" decoding="async">
   <figcaption><span class="ren">Stacked pieces of pistachio baklava on a hammered brass tray.</span><span class="rar" dir="rtl" lang="ar">قطع بقلاوة بالفستق مرصوصة على صينية نحاس مطروق.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g18.webp" alt="A frosted white skincare jar with its lid on dark stone slabs against a dark background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A frosted white skincare jar with its lid on dark stone slabs against a dark background.</span><span class="rar" dir="rtl" lang="ar">برطمان عناية أبيض مطفي بغطاه على بلاطات حجر داكنة على خلفية غامقة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g19.webp" alt="White leather sneakers standing on a marble disc in a stone hall with shafts of light." loading="lazy" decoding="async">
   <figcaption><span class="ren">White leather sneakers standing on a marble disc in a stone hall with shafts of light.</span><span class="rar" dir="rtl" lang="ar">سنيكرز جلد أبيض واقف على قرص رخام في صالة حجرية وأعمدة ضوء.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/jan1-g20.webp" alt="A gold band ring standing on a travertine plinth with silk ribbon and small jewels beside it." loading="lazy" decoding="async">
   <figcaption><span class="ren">A gold band ring standing on a travertine plinth with silk ribbon and small jewels beside it.</span><span class="rar" dir="rtl" lang="ar">خاتم دهب واقف على قاعدة ترافرتين وجنبه شريطة حرير وقطع صغيرة.</span></figcaption>
 </figure></div>
@@ -293,141 +314,141 @@ footer{border-top:1px solid #1e1e21;padding:18px 0;font-size:12px;color:#8d7746}
 <p class="lead" style="direction:ltr;text-align:left">Everything produced today, collected here for reference: stages, dynamic samples and product shots.</p>
 <h3 class="th3">مسارح · Stages</h3>
 <div class="rgrid">
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-01-stage-ivory-marble-arch-niche-product-17.jpg" alt="An arched niche cut into ivory marble with eight skincare pieces lined along its ledge." loading="lazy" decoding="async">
   <figcaption><span class="ren">An arched niche cut into ivory marble with eight skincare pieces lined along its ledge.</span><span class="rar" dir="rtl" lang="ar">تجويف مقوس في رخام عاجي وثمانية منتجات عناية مصفوفة على حافته.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-02-stage-walnut-wood-step-plinths-product-1.jpg" alt="Walnut step plinths stacked in warm amber light holding leather wallets, a zipped pouch and a dark watch." loading="lazy" decoding="async">
   <figcaption><span class="ren">Walnut step plinths stacked in warm amber light holding leather wallets, a zipped pouch and a dark watch.</span><span class="rar" dir="rtl" lang="ar">قواعد خشب جوز متدرجة في إضاءة عنبرية دافئة تحمل محافظ جلد وكيس بسحاب وساعة داكنة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-03-stage-travertine-terrace-steps-03a3f12f.jpg" alt="Pale travertine terrace steps in full sun with five skincare pieces on the bottom step." loading="lazy" decoding="async">
   <figcaption><span class="ren">Pale travertine terrace steps in full sun with five skincare pieces on the bottom step.</span><span class="rar" dir="rtl" lang="ar">درجات ترافرتين فاتحة تحت شمس كاملة وخمس منتجات عناية على الدرجة الأخيرة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-04-stage-water-edge-float-slab-c3bf6b1e.jpg" alt="A clear glass slab resting on rippling turquoise water with five bottles in amber, green, teal and pink on top." loading="lazy" decoding="async">
   <figcaption><span class="ren">A clear glass slab resting on rippling turquoise water with five bottles in amber, green, teal and pink on top.</span><span class="rar" dir="rtl" lang="ar">بلاطة زجاج شفافة على مياه تركوازية متموجة وعليها خمس زجاجات عنبرية وخضراء وتركوازية ووردية.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-05-stage-concrete-suspended-shelves-9217552.jpg" alt="A thick concrete slab cantilevered from a concrete wall holding a speaker, earbuds and a coiled green cable." loading="lazy" decoding="async">
   <figcaption><span class="ren">A thick concrete slab cantilevered from a concrete wall holding a speaker, earbuds and a coiled green cable.</span><span class="rar" dir="rtl" lang="ar">بلاطة خرسانية سميكة خارجة من حائط خرساني تحمل سبيكر وسماعات وكابل أخضر ملفوف.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-06-stage-garden-water-steps-7b041721.jpg" alt="Stone steps with water running down them into a dark pool, ferns and white flowering shrubs at the sides." loading="lazy" decoding="async">
   <figcaption><span class="ren">Stone steps with water running down them into a dark pool, ferns and white flowering shrubs at the sides.</span><span class="rar" dir="rtl" lang="ar">درجات حجرية يجري عليها الماء إلى بركة داكنة، وعلى الجانبين سرخس وشجيرات بيضاء مزهرة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-07-stage-glasshouse-marble-cube-9da268c1.jpg" alt="A tall cube faced in pale veined marble on a black base inside a glasshouse, palms and ferns around it." loading="lazy" decoding="async">
   <figcaption><span class="ren">A tall cube faced in pale veined marble on a black base inside a glasshouse, palms and ferns around it.</span><span class="rar" dir="rtl" lang="ar">مكعب طويل بوجه رخام فاتح بعروق على قاعدة سوداء داخل صوبة زجاجية، وحوله نخل وسرخس.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-08-stage-travertine-block-wall-186c0d79.jpg" alt="A wall of pitted beige travertine blocks with three white cubes of different sizes on a white ledge." loading="lazy" decoding="async">
   <figcaption><span class="ren">A wall of pitted beige travertine blocks with three white cubes of different sizes on a white ledge.</span><span class="rar" dir="rtl" lang="ar">حائط من بلوك ترافرتين بيج مثقّب وثلاث مكعبات بيضاء بأحجام مختلفة على رف أبيض.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-09-stage-gold-edge-blocks-73e9843e.jpg" alt="A large circle drawn on a dark grey wall with black blocks stepping up in front, their tops edged in gold." loading="lazy" decoding="async">
   <figcaption><span class="ren">A large circle drawn on a dark grey wall with black blocks stepping up in front, their tops edged in gold.</span><span class="rar" dir="rtl" lang="ar">دائرة كبيرة مرسومة على حائط رمادي داكن وأمامها بلوكات سوداء متدرجة بحواف ذهبية.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-10-stage-concrete-rotunda-disc-81f5a972.jpg" alt="A wide round skylight in a concrete dome casting light onto a low round plinth at the centre." loading="lazy" decoding="async">
   <figcaption><span class="ren">A wide round skylight in a concrete dome casting light onto a low round plinth at the centre.</span><span class="rar" dir="rtl" lang="ar">فتحة سماوية دائرية واسعة في قبة خرسانية تلقي الضوء على قاعدة دائرية منخفضة في المنتصف.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-11-stage-fluted-arch-podium-set-cc8d081d.jpg" alt="Rough speckled stone drums and flat discs in front of a half-round screen of vertical slats." loading="lazy" decoding="async">
   <figcaption><span class="ren">Rough speckled stone drums and flat discs in front of a half-round screen of vertical slats.</span><span class="rar" dir="rtl" lang="ar">أسطوانات حجرية منقّطة خشنة وأقراص مسطحة أمام حاجز نصف دائري من شرائح رأسية.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-12-stage-white-platform-garden-path-b1fe9c0.jpg" alt="A white platform standing on a garden path between clipped hedges and trees." loading="lazy" decoding="async">
   <figcaption><span class="ren">A white platform standing on a garden path between clipped hedges and trees.</span><span class="rar" dir="rtl" lang="ar">منصة بيضاء على ممر حديقة بين شجيرات مشذبة وأشجار.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-13-stage-grid-shelves-9d94db3e.jpg" alt="A bronze-framed shelving unit with dark shelves holding rows of sneakers in white, sage and black." loading="lazy" decoding="async">
   <figcaption><span class="ren">A bronze-framed shelving unit with dark shelves holding rows of sneakers in white, sage and black.</span><span class="rar" dir="rtl" lang="ar">وحدة رفوف بإطار برونزي ورفوف داكنة تحمل صفوف سنيكرز أبيض وسيج وأسود.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-14-stage-stone-arch-niche-c7cc40f4.jpg" alt="Twin arches cut into a grey stone wall behind a tiered marble podium set with candles and reed diffusers." loading="lazy" decoding="async">
   <figcaption><span class="ren">Twin arches cut into a grey stone wall behind a tiered marble podium set with candles and reed diffusers.</span><span class="rar" dir="rtl" lang="ar">قوسان في حائط حجري رمادي خلف قاعدة رخام متدرجة عليها شموع وموزعات عطر.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-15-stage-terracotta-arch-steps-b2458deb.jpg" alt="A terracotta arch and fluted panel behind stepped plinths holding brown derbies, white loafers and black shoes." loading="lazy" decoding="async">
   <figcaption><span class="ren">A terracotta arch and fluted panel behind stepped plinths holding brown derbies, white loafers and black shoes.</span><span class="rar" dir="rtl" lang="ar">قوس تيراكوتا ولوح مخدد خلف قواعد متدرجة تحمل حذا بني ولوفر أبيض وحذا أسود.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-16-stage-violet-neon-ring-f74dc16f.jpg" alt="An orange neon ring glowing on a purple wall above violet cylinders, sunglasses arranged in front." loading="lazy" decoding="async">
   <figcaption><span class="ren">An orange neon ring glowing on a purple wall above violet cylinders, sunglasses arranged in front.</span><span class="rar" dir="rtl" lang="ar">حلقة نيون برتقالية على حائط بنفسجي فوق أسطوانات بنفسجية، وأمامها نظارات شمس.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-17-stage-deep-green-arches-746f9fe8.jpg" alt="Layered green arches and a gold-lit panel behind a round green plinth edged in gold, with palettes and lipsticks." loading="lazy" decoding="async">
   <figcaption><span class="ren">Layered green arches and a gold-lit panel behind a round green plinth edged in gold, with palettes and lipsticks.</span><span class="rar" dir="rtl" lang="ar">أقواس خضراء متداخلة ولوح مضاء بالذهبي خلف قاعدة خضراء دائرية بحافة ذهبية، مع باليتات وأحمر شفاه.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-18-stage-white-marble-arch-gold-46fe7320.jpg" alt="A white marble arch edged in gold between gold fluted columns on a black wall, heels arranged in front." loading="lazy" decoding="async">
   <figcaption><span class="ren">A white marble arch edged in gold between gold fluted columns on a black wall, heels arranged in front.</span><span class="rar" dir="rtl" lang="ar">قوس رخام أبيض بحافة ذهبية بين أعمدة ذهبية مخددة على حائط أسود، وأمامه كعوب.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-19-stage-white-plinths-eae9ed06.jpg" alt="White round plinths stepping up a pale grey studio with leather shoes arranged on them." loading="lazy" decoding="async">
   <figcaption><span class="ren">White round plinths stepping up a pale grey studio with leather shoes arranged on them.</span><span class="rar" dir="rtl" lang="ar">قواعد بيضاء دائرية متدرجة في استوديو رمادي فاتح وعليها حذا جلد.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-20-stage-black-marble-ring-ce2802f4.jpg" alt="A glowing gold ring in a black marble wall above round black marble plinths holding sneakers." loading="lazy" decoding="async">
   <figcaption><span class="ren">A glowing gold ring in a black marble wall above round black marble plinths holding sneakers.</span><span class="rar" dir="rtl" lang="ar">حلقة ذهبية مضيئة في حائط رخام أسود فوق قواعد رخام أسود دائرية تحمل سنيكرز.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-21-stage-black-concrete-tiers-ceaa2bc4.jpg" alt="Rough dark concrete blocks rising in tiers under a single shaft of light, jewellery busts wearing pearl and emerald pieces." loading="lazy" decoding="async">
   <figcaption><span class="ren">Rough dark concrete blocks rising in tiers under a single shaft of light, jewellery busts wearing pearl and emerald pieces.</span><span class="rar" dir="rtl" lang="ar">بلوكات خرسانة داكنة خشنة متدرجة تحت شعاع ضوء واحد، وبستات مجوهرات بلؤلؤ وزمرّد.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-22-stage-white-float-shelves-ce58b4fa.jpg" alt="Floating white shelves stepping across a white wall holding sunglasses in black, tortoiseshell, cream and smoke frames." loading="lazy" decoding="async">
   <figcaption><span class="ren">Floating white shelves stepping across a white wall holding sunglasses in black, tortoiseshell, cream and smoke frames.</span><span class="rar" dir="rtl" lang="ar">رفوف بيضاء معلقة متدرجة على حائط أبيض تحمل نظارات سوداء وتورتواز وكريمي ودخاني.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-23-stage-lit-niche-wall-23d2cdd7.jpg" alt="A single glowing niche with rounded corners in a cream panelled wall, set with emerald earrings and a pearl bracelet." loading="lazy" decoding="async">
   <figcaption><span class="ren">A single glowing niche with rounded corners in a cream panelled wall, set with emerald earrings and a pearl bracelet.</span><span class="rar" dir="rtl" lang="ar">تجويف مضيء واحد بحواف دائرية في حائط كريمي مقسم، فيه حلق زمرّد وسوار لؤلؤ.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-24-stage-white-exhibition-booth-73ff49aa.jpg" alt="A white booth with a wide portal frame in a dark exhibition hall, watch displays lit inside." loading="lazy" decoding="async">
   <figcaption><span class="ren">A white booth with a wide portal frame in a dark exhibition hall, watch displays lit inside.</span><span class="rar" dir="rtl" lang="ar">كشك أبيض بإطار بوابة واسع في صالة معارض داكنة، وداخله فترينات ساعات مضاءة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-25-stage-peach-boutique-190c3f03.jpg" alt="A curved fluted counter in white holding a cream hobo bag and a blush top-handle bag, a stepped fluted podium behind." loading="lazy" decoding="async">
   <figcaption><span class="ren">A curved fluted counter in white holding a cream hobo bag and a blush top-handle bag, a stepped fluted podium behind.</span><span class="rar" dir="rtl" lang="ar">كاونتر أبيض مخدد منحني يحمل شنطة كريمي وشنطة بلاش، وخلفه قاعدة مخددة متدرجة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-26-stage-mountain-ridge-slab-db6bed5a.jpg" alt="A rough stone slab outdoors loaded with a tan duffel, a brown backpack and a black canvas bag." loading="lazy" decoding="async">
   <figcaption><span class="ren">A rough stone slab outdoors loaded with a tan duffel, a brown backpack and a black canvas bag.</span><span class="rar" dir="rtl" lang="ar">بلاطة حجرية خشنة في الهواء الطلق عليها شنطة سفر جلد بني وظهر بني وشنطة قماش سوداء.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-27-stage-sage-triangles-374f83a7.jpg" alt="Deep green walls with a shadowed arch behind stacks of folded knitwear in cream, sage, camel and navy." loading="lazy" decoding="async">
   <figcaption><span class="ren">Deep green walls with a shadowed arch behind stacks of folded knitwear in cream, sage, camel and navy.</span><span class="rar" dir="rtl" lang="ar">حيطان خضراء غامقة بقوس مظلل خلف رصّات تريكو مطوي بكريمي وسيج وكامل وكحلي.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-28-stage-scarlet-arch-a7fcfcc6.jpg" alt="A cream arch curving over a scarlet room between ribbed red columns, leather shoes in black, burgundy, tan and cream." loading="lazy" decoding="async">
   <figcaption><span class="ren">A cream arch curving over a scarlet room between ribbed red columns, leather shoes in black, burgundy, tan and cream.</span><span class="rar" dir="rtl" lang="ar">قوس كريمي فوق غرفة قرمزية بين أعمدة حمراء مضلعة، وحذا جلد أسود ونبيتي وبني وكريمي.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-29-stage-fluted-display-wall-15859378.jpg" alt="Two pale stone ledges crossing a fluted oak wall, lined with perfume bottles in amber, green and rose glass." loading="lazy" decoding="async">
   <figcaption><span class="ren">Two pale stone ledges crossing a fluted oak wall, lined with perfume bottles in amber, green and rose glass.</span><span class="rar" dir="rtl" lang="ar">رفّان حجريان فاتحان على حائط بلوط مخدد، وعليهما زجاجات برفان عنبرية وخضراء ووردية.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-30-stage-navy-ring-sphere-ca6feed0.jpg" alt="A gold ring and a gold sphere among blue stepped blocks with leather bags on the steps." loading="lazy" decoding="async">
   <figcaption><span class="ren">A gold ring and a gold sphere among blue stepped blocks with leather bags on the steps.</span><span class="rar" dir="rtl" lang="ar">حلقة ذهبية وكرة ذهبية بين بلوكات زرقاء متدرجة وشنط جلد على الدرجات.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-31-stage-moss-arch-stone-steps-4d1f338b.jpg" alt="A moss-covered brick wall opening into a dark round arch above stone steps, four rough stone cylinders holding lit candles." loading="lazy" decoding="async">
   <figcaption><span class="ren">A moss-covered brick wall opening into a dark round arch above stone steps, four rough stone cylinders holding lit candles.</span><span class="rar" dir="rtl" lang="ar">حائط طوب مغطى بالطحالب يفتح على قوس داكن فوق درجات حجرية، وأربع أسطوانات حجرية عليها شموع.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-32-stage-brass-frames-plants-4c288a24.jpg" alt="Brass rectangular frames overlapping against a black wall behind a black round podium holding perfume bottles." loading="lazy" decoding="async">
   <figcaption><span class="ren">Brass rectangular frames overlapping against a black wall behind a black round podium holding perfume bottles.</span><span class="rar" dir="rtl" lang="ar">إطارات نحاسية مستطيلة متداخلة على حائط أسود خلف قاعدة سوداء دائرية تحمل زجاجات برفان.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-33-stage-sage-terrazzo-arch-eabe1ecf.jpg" alt="A terrazzo arch on a sage wall behind round terrazzo tiers where heels in white, black, burgundy, gold and nude stand." loading="lazy" decoding="async">
   <figcaption><span class="ren">A terrazzo arch on a sage wall behind round terrazzo tiers where heels in white, black, burgundy, gold and nude stand.</span><span class="rar" dir="rtl" lang="ar">قوس تيرازو على حائط سيج خلف مدرجات تيرازو دائرية عليها كعوب أبيض وأسود ونبيتي وذهبي ونود.</span></figcaption>
 </figure>
 </div>
 <h3 class="th3">عينات ديناميكية · Dynamic samples</h3>
 <div class="rgrid">
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-34-01-watch-1080x1350-ba4fe814.jpg" alt="An exploded gold watch movement: bridges, gears, springs, hands and crown laid out on black." loading="lazy" decoding="async">
   <figcaption><span class="ren">An exploded gold watch movement: bridges, gears, springs, hands and crown laid out on black.</span><span class="rar" dir="rtl" lang="ar">حركة ساعة ذهبية مفككة: جسور وتروس وسوست وعقارب وتاج موزعة على خلفية سوداء.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-35-02-perfume-1080x1350-44829a32.jpg" alt="A gold-capped perfume bottle with a gold liquid splash and droplets frozen mid-air on black." loading="lazy" decoding="async">
   <figcaption><span class="ren">A gold-capped perfume bottle with a gold liquid splash and droplets frozen mid-air on black.</span><span class="rar" dir="rtl" lang="ar">زجاجة برفان بغطاء ذهبي مع رشة سائل ذهبي وقطرات متجمدة في الهواء على خلفية سوداء.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-36-03-car-1080x1350-11a65bab.jpg" alt="A black car shown exploded: shell, doors, chassis, wheels and engine separated on black." loading="lazy" decoding="async">
   <figcaption><span class="ren">A black car shown exploded: shell, doors, chassis, wheels and engine separated on black.</span><span class="rar" dir="rtl" lang="ar">سيارة سوداء مفككة: الهيكل والأبواب والشاسيه والعجلات والموتور منفصلة على خلفية سوداء.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-37-04-accessory-1080x1350-0c1456a2.jpg" alt="Gold watch bracelet links and a clasp separated on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">Gold watch bracelet links and a clasp separated on a black background.</span><span class="rar" dir="rtl" lang="ar">وصلات سوار ساعة ذهبية ومشبك منفصلة على خلفية سوداء.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-38-05-collection-1080x1350-038b799a.jpg" alt="Five perfume bottles in blue, green, purple, pink and amber on a white marble ledge." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five perfume bottles in blue, green, purple, pink and amber on a white marble ledge.</span><span class="rar" dir="rtl" lang="ar">خمس زجاجات برفان بأزرق وأخضر وبنفسجي ووردي وعنبري على رف رخام أبيض.</span></figcaption>
 </figure>
 </div>
 <h3 class="th3">صور منتجات · Product shots</h3>
 <div class="rgrid">
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-39-product-handbag-counter-df746f1d.webp" alt="Three top-handle bags in burgundy, black and green on cream stone steps, with black pumps below." loading="lazy" decoding="async">
   <figcaption><span class="ren">Three top-handle bags in burgundy, black and green on cream stone steps, with black pumps below.</span><span class="rar" dir="rtl" lang="ar">ثلاث شنط بمقبض علوي بنبيتي وأسود وأخضر على درجات حجرية كريمية، وتحتها كعب أسود.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-40-product-handbags-plinths-fa285df6.webp" alt="A brown suede hiking boot on a fluted stone column against a deep green wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">A brown suede hiking boot on a fluted stone column against a deep green wall.</span><span class="rar" dir="rtl" lang="ar">بوت هايكنج شامواه بني على عمود حجري مخدد أمام حائط أخضر غامق.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-41-product-hiking-boot-2bc29368.webp" alt="Four quilted bags with gold chains in burgundy, green, tan and black on dark marble blocks." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four quilted bags with gold chains in burgundy, green, tan and black on dark marble blocks.</span><span class="rar" dir="rtl" lang="ar">أربع شنط مبططة بسلاسل ذهبية بنبيتي وأخضر وتان وأسود على بلوكات رخام داكنة.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="digital">
   <img src="/reference/img/today-42-061-electronics-digital-neutral-silver-l.webp" alt="A silver laptop on a dark marble slab with a brass pen and a crystal cluster beside it." loading="lazy" decoding="async">
   <figcaption><span class="ren">A silver laptop on a dark marble slab with a brass pen and a crystal cluster beside it.</span><span class="rar" dir="rtl" lang="ar">لابتوب فضي على بلاطة رخام داكنة وجنبه قلم نحاسي وبلورة كريستال.</span></figcaption>
-</figure><figure class="rfig">
+</figure><figure class="rfig" data-sec="digital">
   <img src="/reference/img/today-43-081-food-digital-coffee-pour-over-on-bra.webp" alt="A black ceramic pour-over cone on a brass stand dripping into a glass carafe of coffee, beans and a brass spoon on dark marble." loading="lazy" decoding="async">
   <figcaption><span class="ren">A black ceramic pour-over cone on a brass stand dripping into a glass carafe of coffee, beans and a brass spoon on dark marble.</span><span class="rar" dir="rtl" lang="ar">فلتر سيراميك أسود على ستاند نحاسي يقطر في إبريق زجاج قهوة، وجنبه حبوب وملعقة نحاسية على رخام داكن.</span></figcaption>
 </figure>
@@ -435,409 +456,445 @@ footer{border-top:1px solid #1e1e21;padding:18px 0;font-size:12px;color:#8d7746}
 
 <h3 class="th3">دفعات جديدة · New arrivals</h3>
 <div class="rgrid">
-<figure class="rfig">
+<figure class="rfig" data-sec="campaigns">
   <img src="/reference/img/today-44-campaign-variety-perfume-flacons.jpg" alt="Four tall clear glass flacons standing upright in a row, filled with green, amber, cream and blue liquid, on a pale reflective surface against a dark charcoal backdrop." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four tall clear glass flacons standing upright in a row, filled with green, amber, cream and blue liquid, on a pale reflective surface against a dark charcoal backdrop.</span><span class="rar" dir="rtl" lang="ar">أربع فلاسكون زجاج شفاف طويلين واقفين في صف، مليانين سوائل أخضر وعنبري وكريمي وأزرق، على سطح فاتح عاكس وخلفية فحمية داكنة.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-45-flux-steel-watch-green-dial.jpg" alt="A steel bracelet watch with a deep green dial and baton markers, standing upright on a dark textured stone slab against a plain grey backdrop." loading="lazy" decoding="async">
   <figcaption><span class="ren">A steel bracelet watch with a deep green dial and baton markers, standing upright on a dark textured stone slab against a plain grey backdrop.</span><span class="rar" dir="rtl" lang="ar">ساعة بسوار ستانلس بمينا أخضر غامق ومؤشرات مستقيمة، واقفة على بلاطة حجر داكنة الملمس بخلفية رمادية سادة.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-46-flux-amber-perfume-bottle.jpg" alt="A rounded amber glass perfume bottle with a brushed gold cap standing upright on a pale surface against a white to grey gradient backdrop." loading="lazy" decoding="async">
   <figcaption><span class="ren">A rounded amber glass perfume bottle with a brushed gold cap standing upright on a pale surface against a white to grey gradient backdrop.</span><span class="rar" dir="rtl" lang="ar">زجاجة عطر زجاج عنبري مستديرة بغطاء ذهبي مطفي واقفة على سطح فاتح بخلفية متدرجة من الأبيض للرمادي.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-47-flux-steel-watch-green-stone.jpg" alt="A steel watch with a dark green dial and slim baton hands, standing upright on a rough black stone plinth against a pale grey wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">A steel watch with a dark green dial and slim baton hands, standing upright on a rough black stone plinth against a pale grey wall.</span><span class="rar" dir="rtl" lang="ar">ساعة ستانلس بمينا أخضر غامق وعقارب نحيفة، واقفة على قاعدة حجر أسود خشن بخلفية حائط رمادي فاتح.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-48-flux-red-amber-perfume.jpg" alt="A squat amber-red glass perfume bottle with a gold cap standing upright on a warm yellow backdrop, lit from behind so the glass glows." loading="lazy" decoding="async">
   <figcaption><span class="ren">A squat amber-red glass perfume bottle with a gold cap standing upright on a warm yellow backdrop, lit from behind so the glass glows.</span><span class="rar" dir="rtl" lang="ar">زجاجة عطر زجاج عنبري محمر قصيرة بغطاء ذهبي واقفة بخلفية صفراء دافئة، مضاءة من الخلف فيتوهج الزجاج.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-49-leo-frosted-bottle-gold-colonnade.jpg" alt="A frosted amber bottle with a gold cap standing upright on travertine steps between fluted gold columns." loading="lazy" decoding="async">
   <figcaption><span class="ren">A frosted amber bottle with a gold cap standing upright on travertine steps between fluted gold columns.</span><span class="rar" dir="rtl" lang="ar">زجاجة عنبرية مصنفرة بغطاء ذهبي واقفة على درجات ترافرتين بين أعمدة ذهبية مخددة.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-50-leo-cream-jar-pastel-sky-arch.jpg" alt="A cream jar with a brushed gold lid resting upright on a pale blue arch plinth, in front of a large sky blue arch and rough travertine rocks." loading="lazy" decoding="async">
   <figcaption><span class="ren">A cream jar with a brushed gold lid resting upright on a pale blue arch plinth, in front of a large sky blue arch and rough travertine rocks.</span><span class="rar" dir="rtl" lang="ar">برطمان كريمي بغطاء ذهبي مطفي واقف على قاعدة مقوسة أزرق فاتح، أمام قوس أزرق سماوي كبير وصخور ترافرتين خشنة.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="digital">
   <img src="/reference/img/today-51-exploded-watch-movement-gold.jpg" alt="An exploded view of a watch movement: gold gears, silver bridges, hands and two glass crystals arranged in a symmetrical column on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">An exploded view of a watch movement: gold gears, silver bridges, hands and two glass crystals arranged in a symmetrical column on a black background.</span><span class="rar" dir="rtl" lang="ar">تفكيك لحركة ساعة: تروس ذهبية وجسور فضية وعقارب وعدستين زجاجيتين مرصوفين في عمود متماثل على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-52-perfume-bottle-gold-splash.jpg" alt="A squared clear glass perfume bottle with a gold cap above a crown-shaped splash of golden liquid, on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A squared clear glass perfume bottle with a gold cap above a crown-shaped splash of golden liquid, on a black background.</span><span class="rar" dir="rtl" lang="ar">زجاجة عطر زجاج شفاف مربعة بغطاء ذهبي فوق رشة سائل ذهبي على شكل تاج، على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="digital">
   <img src="/reference/img/today-53-exploded-black-car.jpg" alt="A black car taken apart into its body panels, interior shell, chassis rails and engine, floating on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A black car taken apart into its body panels, interior shell, chassis rails and engine, floating on a black background.</span><span class="rar" dir="rtl" lang="ar">سيارة سوداء مفككة إلى ألواح هيكلها وقمرة داخلية وشاسيه ومحرك، معلقة على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-54-gold-cuff-and-bands.jpg" alt="A polished gold ear cuff and two gold band rings floating against a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A polished gold ear cuff and two gold band rings floating against a black background.</span><span class="rar" dir="rtl" lang="ar">حلقة أذن ذهبية مصقولة وخاتمين ذهبيين معلقين على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-55-five-square-perfume-bottles.jpg" alt="Five square glass perfume bottles in blue, green, pale pink, purple and amber standing in a row on a white marble slab against a white background." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five square glass perfume bottles in blue, green, pale pink, purple and amber standing in a row on a white marble slab against a white background.</span><span class="rar" dir="rtl" lang="ar">خمس زجاجات عطر زجاج مربعة بأزرق وأخضر ووردي فاتح وبنفسجي وعنبري واقفة في صف على بلاطة رخام أبيض بخلفية بيضاء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-56-gold-sunglasses-dark-lenses.jpg" alt="A pair of gold-framed sunglasses with dark lenses floating above a black surface, its arms opened out." loading="lazy" decoding="async">
   <figcaption><span class="ren">A pair of gold-framed sunglasses with dark lenses floating above a black surface, its arms opened out.</span><span class="rar" dir="rtl" lang="ar">نظارة شمس ذهبية الإطار بعدسات داكنة معلقة فوق سطح أسود وأذرعها مفتوحة.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="digital">
   <img src="/reference/img/today-57-brown-leather-bag-exploded.jpg" alt="A brown leather handbag with a gold clasp shown with its strap arching above it and a matching leather wallet below, on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A brown leather handbag with a gold clasp shown with its strap arching above it and a matching leather wallet below, on a black background.</span><span class="rar" dir="rtl" lang="ar">حقيبة يد جلد بني بإبزيم ذهبي، حزامها مقوس فوقها ومحفظة جلد مطابقة تحتها، على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="digital">
   <img src="/reference/img/today-58-sneaker-sole-layers-separated.jpg" alt="A grey knit sneaker floating above its white midsole and its black rubber outsole, on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A grey knit sneaker floating above its white midsole and its black rubber outsole, on a black background.</span><span class="rar" dir="rtl" lang="ar">حذاء رياضي شبكي رمادي معلق فوق نعله الأوسط الأبيض ونعله الخارجي المطاطي الأسود، على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-59-gold-watch-and-gears.jpg" alt="A gold watch face, two gold bracelet rings and a scatter of gold gears floating on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A gold watch face, two gold bracelet rings and a scatter of gold gears floating on a black background.</span><span class="rar" dir="rtl" lang="ar">مينا ساعة ذهبية وحلقتين من سوير ذهبي وتروس ذهبية متناثرة معلقة على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-60-dark-glass-perfume-smoke.jpg" alt="A dark glass perfume bottle with a gold collar standing against a black background with pale smoke curling around it." loading="lazy" decoding="async">
   <figcaption><span class="ren">A dark glass perfume bottle with a gold collar standing against a black background with pale smoke curling around it.</span><span class="rar" dir="rtl" lang="ar">زجاجة عطر زجاج داكن بطوق ذهبي واقفة على خلفية سوداء ودخان فاتح يتلوى حولها.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-61-lipstick-bullet-and-cases.jpg" alt="A red lipstick bullet with its black case opened into three separate black caps and tubes, on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A red lipstick bullet with its black case opened into three separate black caps and tubes, on a black background.</span><span class="rar" dir="rtl" lang="ar">أحمر شفاه أحمر مع علبته السوداء مفتوحة إلى ثلاث قطع سوداء منفصلة، على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="digital">
   <img src="/reference/img/today-62-headphones-taken-apart.jpg" alt="Over-ear headphones taken apart into ear cups, headband, driver and small parts, arranged on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">Over-ear headphones taken apart into ear cups, headband, driver and small parts, arranged on a black background.</span><span class="rar" dir="rtl" lang="ar">هيدفون فوق الأذن مفكك إلى سماعات وطوق ودرايفر وقطع صغيرة، مرتبة على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="digital">
   <img src="/reference/img/today-63-rangefinder-camera-exploded.jpg" alt="A vintage rangefinder camera taken apart into its top plate, lens, body, gears and springs on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A vintage rangefinder camera taken apart into its top plate, lens, body, gears and springs on a black background.</span><span class="rar" dir="rtl" lang="ar">كاميرا رينج فايندر قديمة مفككة إلى لوحها العلوي وعدسة وجسم وتروس وسوستات على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-64-silver-ring-large-diamond.jpg" alt="A silver band ring set with a large round diamond, with small water droplets bursting around the stone on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A silver band ring set with a large round diamond, with small water droplets bursting around the stone on a black background.</span><span class="rar" dir="rtl" lang="ar">خاتم فضي بحجر ألماس دائري كبير، مع قطرات ماء صغيرة متناثرة حول الحجر على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-65-fountain-pen-gold-nib.jpg" alt="A black fountain pen with a gold nib standing upright with its cap below it on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A black fountain pen with a gold nib standing upright with its cap below it on a black background.</span><span class="rar" dir="rtl" lang="ar">قلم حبر أسود بسن ذهبي واقف عموديًا وغطاؤه تحته على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-66-three-perfume-bottles-marble.jpg" alt="Three perfume bottles in amber, green and lilac standing on a black marble ledge with their reflections, against a black background with thin smoke." loading="lazy" decoding="async">
   <figcaption><span class="ren">Three perfume bottles in amber, green and lilac standing on a black marble ledge with their reflections, against a black background with thin smoke.</span><span class="rar" dir="rtl" lang="ar">ثلاث زجاجات عطر عنبرية وخضراء وليلكية واقفة على حافة رخام أسود مع انعكاسها، على خلفية سوداء ودخان رفيع.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="digital">
   <img src="/reference/img/today-67-watch-movement-circular-explosion.jpg" alt="A watch movement exploded into a circular arrangement of silver and gold gears, bridges, screws and a jewel, on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A watch movement exploded into a circular arrangement of silver and gold gears, bridges, screws and a jewel, on a black background.</span><span class="rar" dir="rtl" lang="ar">حركة ساعة متفككة في ترتيب دائري من تروس فضية وذهبية وجسور ومسامير وحجر، على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-68-alloy-wheel-and-tyre.jpg" alt="A silver multi-spoke alloy car wheel with its brake disc, and a separate black tyre standing behind it, on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A silver multi-spoke alloy car wheel with its brake disc, and a separate black tyre standing behind it, on a black background.</span><span class="rar" dir="rtl" lang="ar">جنط سيارة فضي متعدد الأذرع مع قرص فرامل، وإطار أسود منفصل خلفه، على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-69-gold-chain-links.jpg" alt="Thick polished gold chain links looping in a curve against a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">Thick polished gold chain links looping in a curve against a black background.</span><span class="rar" dir="rtl" lang="ar">حلقات سلسلة ذهبية سميكة مصقولة تتقوس على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-70-small-perfume-bottle-droplets.jpg" alt="A small round-shouldered perfume bottle filled with golden liquid, with droplets floating around it on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A small round-shouldered perfume bottle filled with golden liquid, with droplets floating around it on a black background.</span><span class="rar" dir="rtl" lang="ar">زجاجة عطر صغيرة بأكتاف مستديرة مليانة سائل ذهبي، وقطرات معلقة حولها على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="digital">
   <img src="/reference/img/today-71-aviators-disassembled.jpg" alt="A pair of gold-rimmed aviator sunglasses taken apart, with lenses, temples and screws floating separately on a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A pair of gold-rimmed aviator sunglasses taken apart, with lenses, temples and screws floating separately on a black background.</span><span class="rar" dir="rtl" lang="ar">نظارة أفييتور بإطار ذهبي مفككة، بعدسات وأذرع ومسامير معلقة منفصلة على خلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-72-black-skincare-jars-gold-lids.jpg" alt="Black glass skincare bottles with gold pumps and two black jars with brushed gold lids standing on a dark stone slab against a black background." loading="lazy" decoding="async">
   <figcaption><span class="ren">Black glass skincare bottles with gold pumps and two black jars with brushed gold lids standing on a dark stone slab against a black background.</span><span class="rar" dir="rtl" lang="ar">زجاجات عناية زجاج أسود بمضخات ذهبية وبرطمانين سوداوين بأغطية ذهبية مطفية واقفين على بلاطة حجر داكنة بخلفية سوداء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-73-five-perfume-bottles-travertine.jpg" alt="Five glass perfume bottles in amber and green with a cream ceramic bottle among them, standing on a travertine block against a warm beige wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five glass perfume bottles in amber and green with a cream ceramic bottle among them, standing on a travertine block against a warm beige wall.</span><span class="rar" dir="rtl" lang="ar">خمس زجاجات عطر زجاجية عنبرية وخضراء بينها زجاجة سيراميك كريمي، واقفة على بلوك ترافرتين بخلفية حائط بيج دافئ.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-74-six-ceramic-vases.jpg" alt="Six glazed ceramic vases in rust, cream and cobalt blue standing at different heights on a pale grey plinth against a beige wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">Six glazed ceramic vases in rust, cream and cobalt blue standing at different heights on a pale grey plinth against a beige wall.</span><span class="rar" dir="rtl" lang="ar">ست فازات سيراميك مزججة بلون الصدأ والكريمي والأزرق الكوبالت واقفة بارتفاعات مختلفة على قاعدة رمادية فاتحة بخلفية حائط بيج.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-75-four-leather-tote-bags.jpg" alt="Four leather tote bags in black, tan, olive and cream standing in a row on a travertine ledge against a warm beige wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four leather tote bags in black, tan, olive and cream standing in a row on a travertine ledge against a warm beige wall.</span><span class="rar" dir="rtl" lang="ar">أربع شنط جلد بأيدي في الأسود والبني الفاتح والزيتي والكريمي واقفة في صف على حافة ترافرتين بخلفية حائط بيج دافئ.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-76-five-glass-carafes.jpg" alt="Five glass carafes and decanters in clear, smoke grey and amber standing on a wooden table against a warm brown background." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five glass carafes and decanters in clear, smoke grey and amber standing on a wooden table against a warm brown background.</span><span class="rar" dir="rtl" lang="ar">خمس دورقيات وزجاجات زجاج شفافة ورمادية دخانية وعنبرية واقفة على طاولة خشب بخلفية بنية دافئة.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-77-five-glass-bottles-wooden-shelf.jpg" alt="Five faceted glass bottles in cream, teal, champagne and deep teal standing in a row on a wooden shelf, with a pale wall behind and wooden shelf frames on both sides." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five faceted glass bottles in cream, teal, champagne and deep teal standing in a row on a wooden shelf, with a pale wall behind and wooden shelf frames on both sides.</span><span class="rar" dir="rtl" lang="ar">خمس زجاجات زجاج مضلعة بالكريمي والأزرق المخضر والشامبانيا والأزرق الغامق واقفة في صف على رف خشب، بحائط فاتح خلفها وإطارات رفوف خشب على الجانبين.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-78-skincare-jars-blush-sage.jpg" alt="Blush pink and sage green skincare jars with a tall blush pump bottle standing on a pale travertine block against a warm beige wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">Blush pink and sage green skincare jars with a tall blush pump bottle standing on a pale travertine block against a warm beige wall.</span><span class="rar" dir="rtl" lang="ar">برطمانات عناية وردي فاتح وأخضر سايج مع زجاجة مضخة وردية طويلة واقفين على بلوك ترافرتين فاتح بخلفية حائط بيج دافئ.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-79-four-table-lamps-linen-shades.jpg" alt="Four table lamps with cream linen shades standing in a row on a dark stone console, their bases in glossy black ceramic, pale stone, terracotta and dark ceramic, against a beige wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four table lamps with cream linen shades standing in a row on a dark stone console, their bases in glossy black ceramic, pale stone, terracotta and dark ceramic, against a beige wall.</span><span class="rar" dir="rtl" lang="ar">أربع أباجورات طاولة بقماش كتان كريمي واقفة في صف على كونسول حجر داكن، قواعدها سيراميك أسود لامع وحجر فاتح وتيراكوتا وسيراميك داكن، بخلفية حائط بيج.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-80-five-insulated-water-bottles.jpg" alt="Five insulated water bottles in matte black, copper and sage green standing in a row on a pale wood surface." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five insulated water bottles in matte black, copper and sage green standing in a row on a pale wood surface.</span><span class="rar" dir="rtl" lang="ar">خمس زجاجات مياه حافظة حرارية بالأسود المطفي والنحاسي والأخضر السايج واقفة في صف على سطح خشب فاتح.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-81-metal-storage-tins-green-brass.jpg" alt="Metal storage tins in deep green, brass gold and cream, in stacked heights on a dark stone surface against a beige wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">Metal storage tins in deep green, brass gold and cream, in stacked heights on a dark stone surface against a beige wall.</span><span class="rar" dir="rtl" lang="ar">علب تخزين معدنية بالأخضر الغامق والذهبي النحاسي والكريمي بارتفاعات متدرجة على سطح حجر داكن بخلفية حائط بيج.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-82-four-wood-and-lacquer-boxes.jpg" alt="Four storage boxes in walnut wood, glossy black lacquer and cream standing at different heights on a travertine ledge." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four storage boxes in walnut wood, glossy black lacquer and cream standing at different heights on a travertine ledge.</span><span class="rar" dir="rtl" lang="ar">أربع علب تخزين من خشب الجوز واللاكيه الأسود اللامع والكريمي بارتفاعات مختلفة على حافة ترافرتين.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-83-five-woven-storage-baskets.jpg" alt="Five woven storage baskets in natural seagrass, black and white rope, at different heights on a travertine ledge against a beige wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five woven storage baskets in natural seagrass, black and white rope, at different heights on a travertine ledge against a beige wall.</span><span class="rar" dir="rtl" lang="ar">خمس سلال تخزين منسوجة من السيفجراس الطبيعي والحبل الأسود والأبيض بارتفاعات مختلفة على حافة ترافرتين بخلفية حائط بيج.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-84-ceramic-vases-and-bowls.jpg" alt="Ceramic vases and bowls in white, deep green and sand standing together on a travertine plinth against a beige wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">Ceramic vases and bowls in white, deep green and sand standing together on a travertine plinth against a beige wall.</span><span class="rar" dir="rtl" lang="ar">فازات وسلطانيات سيراميك بالأبيض والأخضر الغامق والرملي مجموعة مع بعض على قاعدة ترافرتين بخلفية حائط بيج.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-85-three-cocktail-shakers.jpg" alt="Three cocktail shakers in brushed steel, hammered copper and matte black standing with a steel strainer on a dark marble counter that reflects them." loading="lazy" decoding="async">
   <figcaption><span class="ren">Three cocktail shakers in brushed steel, hammered copper and matte black standing with a steel strainer on a dark marble counter that reflects them.</span><span class="rar" dir="rtl" lang="ar">ثلاث شيكرات كوكتيل من الستانلس المصنفر والنحاس المطروق والأسود المطفي واقفين مع مصفاة ستانلس على رخام داكن يعكسهم.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-86-sculptural-vases-white-terracotta.jpg" alt="Five sculptural ceramic vases with twisted and pierced forms in white, charcoal and terracotta standing on a travertine plinth against a warm beige wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five sculptural ceramic vases with twisted and pierced forms in white, charcoal and terracotta standing on a travertine plinth against a warm beige wall.</span><span class="rar" dir="rtl" lang="ar">خمس فازات سيراميك نحتية بأشكال ملتوية ومثقوبة بالأبيض والفحمي والتيراكوتا واقفة على قاعدة ترافرتين بخلفية حائط بيج دافئ.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-87-four-marble-bookends.jpg" alt="Four stone bookends in white marble, black marble, green marble and travertine standing in a row on a travertine shelf against a beige wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four stone bookends in white marble, black marble, green marble and travertine standing in a row on a travertine shelf against a beige wall.</span><span class="rar" dir="rtl" lang="ar">أربع مساند كتب حجرية من الرخام الأبيض والأسود والأخضر والترافرتين واقفة في صف على رف ترافرتين بخلفية حائط بيج.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-88-five-haircare-bottles-amber-green.jpg" alt="Five haircare bottles in amber glass and matte cream and green standing at different heights on a travertine block, one of them with a pump." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five haircare bottles in amber glass and matte cream and green standing at different heights on a travertine block, one of them with a pump.</span><span class="rar" dir="rtl" lang="ar">خمس زجاجات عناية بالشعر من الزجاج العنبري والمطفي الكريمي والأخضر بارتفاعات مختلفة على بلوك ترافرتين، واحدة منهم بمضخة.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-89-five-matte-phone-cases.jpg" alt="Five matte phone cases in black, sand, olive, terracotta and cream standing upright in a row on a travertine block against a beige wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five matte phone cases in black, sand, olive, terracotta and cream standing upright in a row on a travertine block against a beige wall.</span><span class="rar" dir="rtl" lang="ar">خمس جرابات موبايل مطفية بالأسود والرملي والزيتي والتيراكوتا والكريمي واقفة في صف على بلوك ترافرتين بخلفية حائط بيج.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-90-four-ceramic-pet-bowls.jpg" alt="Four glazed ceramic pet bowls in charcoal, cream, sage green and terracotta in different sizes on a pale travertine surface." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four glazed ceramic pet bowls in charcoal, cream, sage green and terracotta in different sizes on a pale travertine surface.</span><span class="rar" dir="rtl" lang="ar">أربع سلطانيات سيراميك مزججة للحيوانات بالفحمي والكريمي والأخضر السايج والتيراكوتا بأحجام مختلفة على سطح ترافرتين فاتح.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-91-five-stone-sculptural-vases.jpg" alt="Five sculptural stone vases in white marble, black marble, green marble, travertine and terracotta standing on a travertine shelf against a beige wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five sculptural stone vases in white marble, black marble, green marble, travertine and terracotta standing on a travertine shelf against a beige wall.</span><span class="rar" dir="rtl" lang="ar">خمس فازات حجرية نحتية من الرخام الأبيض والأسود والأخضر والترافرتين والتيراكوتا واقفة على رف ترافرتين بخلفية حائط بيج.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-92-five-pump-dispensers.jpg" alt="Five pump dispensers with black pumps in frosted clear, matte black and amber glass, standing at different heights on a pale stone counter." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five pump dispensers with black pumps in frosted clear, matte black and amber glass, standing at different heights on a pale stone counter.</span><span class="rar" dir="rtl" lang="ar">خمس موزعات بمضخات سوداء من الزجاج المطفي الشفاف والأسود المطفي والعنبري بارتفاعات مختلفة على سطح حجر فاتح.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-93-five-brush-cups-makeup-brushes.jpg" alt="Five cylindrical brush cups in black, white and brass, each filled with makeup brushes, standing in a row on a white marble surface." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five cylindrical brush cups in black, white and brass, each filled with makeup brushes, standing in a row on a white marble surface.</span><span class="rar" dir="rtl" lang="ar">خمس أكواب فرش أسطوانية بالأسود والأبيض والنحاسي، كل واحد مليان فرش مكياج، واقفين في صف على سطح رخام أبيض.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-94-four-phone-charging-stands.jpg" alt="Four folding phone charging stands in matte black, cream, walnut wood and brushed steel, arranged on white display blocks against a white background." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four folding phone charging stands in matte black, cream, walnut wood and brushed steel, arranged on white display blocks against a white background.</span><span class="rar" dir="rtl" lang="ar">أربع حوامل شحن موبايل قابلة للطي بالأسود المطفي والكريمي وخشب الجوز والستانلس المصنفر، مرتبة على بلوكات عرض بيضاء بخلفية بيضاء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-95-five-bar-soaps-stacked.jpg" alt="Five bar soaps in terracotta, olive green, speckled oatmeal, cream and charcoal, four stacked and one standing upright on a dark wood table." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five bar soaps in terracotta, olive green, speckled oatmeal, cream and charcoal, four stacked and one standing upright on a dark wood table.</span><span class="rar" dir="rtl" lang="ar">خمس قطع صابون بلون التيراكوتا والأخضر الزيتي والشوفان المنقط والكريمي والفحمي، أربعة مركومة وواحدة واقفة على طاولة خشب داكنة.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-96-five-dropper-serum-bottles.jpg" alt="Five dropper serum bottles in frosted glass, amber glass, matte black and white standing in a row on a deep red surface." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five dropper serum bottles in frosted glass, amber glass, matte black and white standing in a row on a deep red surface.</span><span class="rar" dir="rtl" lang="ar">خمس زجاجات سيروم بقطارة من الزجاج المصنفر والعنبري والأسود المطفي والأبيض واقفة في صف على سطح أحمر غامق.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-97-four-espresso-cups-saucers.jpg" alt="Four espresso cups with saucers in cream, terracotta, charcoal and sand on a dark wood table." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four espresso cups with saucers in cream, terracotta, charcoal and sand on a dark wood table.</span><span class="rar" dir="rtl" lang="ar">أربع فناجين إسبريسو مع أطباقها بالكريمي والتيراكوتا والفحمي والرملي على طاولة خشب داكنة.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-98-six-highball-glasses.jpg" alt="Six tall highball glasses, some clear and some tinted amber, standing on a sage green cloth." loading="lazy" decoding="async">
   <figcaption><span class="ren">Six tall highball glasses, some clear and some tinted amber, standing on a sage green cloth.</span><span class="rar" dir="rtl" lang="ar">ست كاسات هايبول طويلة، بعضها شفاف وبعضها عنبري، واقفة على قماش أخضر سايج.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-99-three-marble-mortars.jpg" alt="Three marble mortars with pestles in white, black and green marble on a dark slate surface." loading="lazy" decoding="async">
   <figcaption><span class="ren">Three marble mortars with pestles in white, black and green marble on a dark slate surface.</span><span class="rar" dir="rtl" lang="ar">ثلاث هاونات رخام بمدقاتها من الرخام الأبيض والأسود والأخضر على سطح حجري داكن.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-100-five-skincare-tubes.jpg" alt="Five squeeze tubes in silver, black, white and bronze standing in a row on a bright orange surface." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five squeeze tubes in silver, black, white and bronze standing in a row on a bright orange surface.</span><span class="rar" dir="rtl" lang="ar">خمس أنابيب كريم بالفضي والأسود والأبيض والبرونزي واقفة في صف على سطح برتقالي فاتح.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-101-four-bottle-pourers.jpg" alt="Four metal bottle pourers in steel, gold, matte black and polished steel standing in a row on a deep purple surface." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four metal bottle pourers in steel, gold, matte black and polished steel standing in a row on a deep purple surface.</span><span class="rar" dir="rtl" lang="ar">أربع صبات معدنية للزجاجات بالستانلس والذهبي والأسود المطفي والستانلس المصقول واقفة في صف على سطح بنفسجي غامق.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-102-five-stone-blocks.jpg" alt="Five stone blocks in white marble, travertine, black marble, green marble and terracotta at different heights on a dark blue surface." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five stone blocks in white marble, travertine, black marble, green marble and terracotta at different heights on a dark blue surface.</span><span class="rar" dir="rtl" lang="ar">خمس بلوكات حجرية من الرخام الأبيض والترافرتين والأسود والأخضر والتيراكوتا بارتفاعات مختلفة على سطح أزرق داكن.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-103-three-glass-decanters.jpg" alt="Three glass decanters, two clear and one amber, standing together on a cream surface." loading="lazy" decoding="async">
   <figcaption><span class="ren">Three glass decanters, two clear and one amber, standing together on a cream surface.</span><span class="rar" dir="rtl" lang="ar">ثلاث دورقيات زجاج، اثنتان شفافتان وواحدة عنبرية، واقفين مع بعض على سطح كريمي.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-104-ad-skincare-marble-staircase.jpg" alt="Frosted glass skincare bottles standing on stepped marble blocks among ferns, with green light and water pooling below." loading="lazy" decoding="async">
   <figcaption><span class="ren">Frosted glass skincare bottles standing on stepped marble blocks among ferns, with green light and water pooling below.</span><span class="rar" dir="rtl" lang="ar">زجاجات عناية من الزجاج المصنفر واقفة على بلوكات رخام متدرجة بين سرخس، بإضاءة خضراء وماء متجمع تحتها.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-105-ad-safety-razors-wooden-stage.jpg" alt="Four metal safety razors standing on a wooden stage with a small ladder, under red light and smoke." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four metal safety razors standing on a wooden stage with a small ladder, under red light and smoke.</span><span class="rar" dir="rtl" lang="ar">أربع ماكينات حلاقة معدنية واقفة على مسرح خشب بسلم صغير، تحت إضاءة حمراء ودخان.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-106-ad-coffee-grinders-street-night.jpg" alt="Wooden hand coffee grinders standing on a cobbled street at night beside a lit lamp post." loading="lazy" decoding="async">
   <figcaption><span class="ren">Wooden hand coffee grinders standing on a cobbled street at night beside a lit lamp post.</span><span class="rar" dir="rtl" lang="ar">مطاحن قهوة خشب يدوية واقفة في شارع مرصوف بالحجر ليلًا بجانب عمود نور مضيء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-107-ad-cocktail-shakers-black-marble.jpg" alt="Four cocktail shakers in steel, copper and black standing on black marble blocks with water splashing around them under blue light." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four cocktail shakers in steel, copper and black standing on black marble blocks with water splashing around them under blue light.</span><span class="rar" dir="rtl" lang="ar">أربع شيكرات كوكتيل من الستانلس والنحاس والأسود واقفة على بلوكات رخام أسود وماء يتناثر حولها تحت إضاءة زرقاء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-108-ad-stemless-glasses-sunset-terrace.jpg" alt="Stemless glasses in clear and amber standing on a stone terrace at sunset, with the sea and hills behind them." loading="lazy" decoding="async">
   <figcaption><span class="ren">Stemless glasses in clear and amber standing on a stone terrace at sunset, with the sea and hills behind them.</span><span class="rar" dir="rtl" lang="ar">كاسات بدون أرجل شفافة وعنبرية واقفة على تراس حجري وقت الغروب، والبحر والتلال في الخلف.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-109-ad-stone-vases-misty-rocks.jpg" alt="Four stone vases in white marble, black marble, travertine and cream standing on mossy rocks in mountain fog." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four stone vases in white marble, black marble, travertine and cream standing on mossy rocks in mountain fog.</span><span class="rar" dir="rtl" lang="ar">أربع فازات حجرية من الرخام الأبيض والأسود والترافرتين والكريمي واقفة على صخور عليها طحالب في ضباب جبلي.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-110-ad-phone-stands-purple-stage.jpg" alt="Four folding phone stands in white, pink, black and white standing on a dark plinth with a small ladder under purple light and smoke." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four folding phone stands in white, pink, black and white standing on a dark plinth with a small ladder under purple light and smoke.</span><span class="rar" dir="rtl" lang="ar">أربع حوامل موبايل قابلة للطي بالأبيض والوردي والأسود والأبيض واقفة على قاعدة داكنة بسلم صغير تحت إضاءة بنفسجية ودخان.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-111-ad-pet-bowls-warm-room.jpg" alt="Four glazed ceramic pet bowls in cream, charcoal, terracotta and green on a wooden floor in a dim room lit by a warm lamp." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four glazed ceramic pet bowls in cream, charcoal, terracotta and green on a wooden floor in a dim room lit by a warm lamp.</span><span class="rar" dir="rtl" lang="ar">أربع سلطانيات سيراميك مزججة بالكريمي والفحمي والتيراكوتا والأخضر على أرضية خشب في أوضة معتمة بإضاءة دافئة.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-112-ad-skincare-stone-bridge.jpg" alt="Five frosted glass skincare bottles standing in a row on a mossy stone bridge over a river, with misty hills behind." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five frosted glass skincare bottles standing in a row on a mossy stone bridge over a river, with misty hills behind.</span><span class="rar" dir="rtl" lang="ar">خمس زجاجات عناية من الزجاج المصنفر واقفة في صف على كوبري حجر عليه طحالب فوق نهر، وتلال في ضباب في الخلف.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-113-ad-pourers-rooftop-night.jpg" alt="Five metal bottle pourers standing on a stone parapet at night, with a lit city skyline behind them." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five metal bottle pourers standing on a stone parapet at night, with a lit city skyline behind them.</span><span class="rar" dir="rtl" lang="ar">خمس صبات معدنية للزجاجات واقفة على سور حجري بالليل، وخلفها أفق مدينة مضيء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-114-ad-carafes-desert-sunset.jpg" alt="Four glass bottles in clear, amber, olive and smoke standing on a flat rock in a desert at sunset." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four glass bottles in clear, amber, olive and smoke standing on a flat rock in a desert at sunset.</span><span class="rar" dir="rtl" lang="ar">أربع زجاجات زجاج شفافة وعنبرية وزيتونية ودخانية واقفة على صخرة في صحراء وقت الغروب.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-115-ad-bookends-library-desk.jpg" alt="Marble bookends holding leather-bound books on a wooden desk in a dark library, with a lit candle beside them." loading="lazy" decoding="async">
   <figcaption><span class="ren">Marble bookends holding leather-bound books on a wooden desk in a dark library, with a lit candle beside them.</span><span class="rar" dir="rtl" lang="ar">مساند كتب رخام ماسكة كتب جلد على مكتب خشب في مكتبة معتمة، وبجانبها شمعة مشتعلة.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-116-ad-phone-cases-neon-city.jpg" alt="Five phone cases in black, cream, green, terracotta and pink standing on a wet stone ledge with neon city lights behind." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five phone cases in black, cream, green, terracotta and pink standing on a wet stone ledge with neon city lights behind.</span><span class="rar" dir="rtl" lang="ar">خمس جرابات موبايل بالأسود والكريمي والأخضر والتيراكوتا والوردي واقفة على حافة حجر مبلولة وخلفها أضواء نيون.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-117-ad-pet-bowls-garden-lawn.jpg" alt="Five glazed ceramic pet bowls on wooden stands at different heights on a green lawn in sunlight." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five glazed ceramic pet bowls on wooden stands at different heights on a green lawn in sunlight.</span><span class="rar" dir="rtl" lang="ar">خمس سلطانيات سيراميك مزججة على حوامل خشب بارتفاعات مختلفة على نجيلة خضراء في الشمس.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-118-ad-skincare-theatre-curtains.jpg" alt="Five frosted and amber pump bottles standing on a stone plinth between red theatre curtains under a single spotlight, reflected on the dark floor." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five frosted and amber pump bottles standing on a stone plinth between red theatre curtains under a single spotlight, reflected on the dark floor.</span><span class="rar" dir="rtl" lang="ar">خمس زجاجات بمضخات من الزجاج المصنفر والعنبري واقفة على قاعدة حجرية بين ستائر مسرح حمراء تحت شعاع ضوء واحد، منعكسة على الأرضية الداكنة.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-119-ad-jiggers-ice-cave.jpg" alt="Three jiggers in steel, matte black and copper with two strainers standing on a rock inside a blue ice cave." loading="lazy" decoding="async">
   <figcaption><span class="ren">Three jiggers in steel, matte black and copper with two strainers standing on a rock inside a blue ice cave.</span><span class="rar" dir="rtl" lang="ar">ثلاث مجات بار من الستانلس والأسود المطفي والنحاس مع مصفاتين واقفين على صخرة داخل كهف تلج أزرق.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-120-ad-highballs-night-pier.jpg" alt="Five tall glasses in clear, smoke and amber standing on a wet wooden pier at night, lit by lanterns beside a misty lake." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five tall glasses in clear, smoke and amber standing on a wet wooden pier at night, lit by lanterns beside a misty lake.</span><span class="rar" dir="rtl" lang="ar">خمس كاسات طويلة شفافة ودخانية وعنبرية واقفة على رصيف خشب مبلول بالليل، مضاءة بفوانيس بجانب بحيرة في ضباب.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-121-ad-pet-bowls-night-campsite.jpg" alt="Four glazed ceramic pet bowls in charcoal, cream, terracotta and green on the ground at a night campsite, with a lit tent and lantern behind." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four glazed ceramic pet bowls in charcoal, cream, terracotta and green on the ground at a night campsite, with a lit tent and lantern behind.</span><span class="rar" dir="rtl" lang="ar">أربع سلطانيات سيراميك مزججة بالفحمي والكريمي والتيراكوتا والأخضر على الأرض في مخيم بالليل، وخلفها خيمة وفانوس مضاءين.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-122-ad-skincare-rain-window.jpg" alt="Five pump bottles in frosted white, clear glass and smoky black standing on a wet marble ledge in front of a rain-streaked window." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five pump bottles in frosted white, clear glass and smoky black standing on a wet marble ledge in front of a rain-streaked window.</span><span class="rar" dir="rtl" lang="ar">خمس زجاجات بمضخات من الزجاج الأبيض المصنفر والشفاف والأسود الدخاني واقفة على حافة رخام مبلولة أمام شباك عليه قطرات مطر.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-123-ad-pourers-turquoise-tiles.jpg" alt="Five bottle pourers in black, chrome and gold standing upright on turquoise tiled ground, with palm leaves and a bowl of citrus blurred behind." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five bottle pourers in black, chrome and gold standing upright on turquoise tiled ground, with palm leaves and a bowl of citrus blurred behind.</span><span class="rar" dir="rtl" lang="ar">خمس قطع تقطير للزجاجات بالأسود والكروم والذهبي واقفة على أرضية بلاط فيروزي، وخلفها أوراق نخيل وطبق موالح في ضباب.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-124-ad-milk-pitchers-train.jpg" alt="Four stainless steel pitchers of different sizes on a folded towel on a wooden table inside a train carriage, with a burgundy velvet seat and a window onto hills and water." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four stainless steel pitchers of different sizes on a folded towel on a wooden table inside a train carriage, with a burgundy velvet seat and a window onto hills and water.</span><span class="rar" dir="rtl" lang="ar">أربع أباريق ستانلس بمقاسات مختلفة على فوطة مطوية فوق طربيزة خشب داخل عربية قطار، مع كرسي مخمل نبيتي وشباك يطل على تلال ومياه.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-125-ad-stemless-glasses-pool.jpg" alt="Five stemless glasses in clear, pale blue, grey and amber standing on a white tiled pool edge, with the sea and whitewashed hillside beyond." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five stemless glasses in clear, pale blue, grey and amber standing on a white tiled pool edge, with the sea and whitewashed hillside beyond.</span><span class="rar" dir="rtl" lang="ar">خمس كاسات بدون أرجل شفافة وأزرق فاتح ورمادي وعنبري واقفة على حافة حمام سباحة بلاط أبيض، وخلفها البحر وتلال مباني بيضاء.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-126-ad-bookends-arch-stone.jpg" alt="Four pairs of arch-shaped stone bookends in black marble, white marble, travertine and dark green marble standing on a wooden chest, with a brass lantern and patterned rugs behind." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four pairs of arch-shaped stone bookends in black marble, white marble, travertine and dark green marble standing on a wooden chest, with a brass lantern and patterned rugs behind.</span><span class="rar" dir="rtl" lang="ar">أربع أزواج من مساند الكتب على شكل قوس من رخام أسود وأبيض وحجر تيرافرتين ورخام أخضر غامق واقفة على صندوق خشب، وخلفها فانوس نحاسي وسجاد منقوش.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-127-ad-phone-cases-records.jpg" alt="Four phone cases in black, cream, sage green and terracotta standing in a row beside a crate of vinyl records, with a turntable and record shelves lit behind." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four phone cases in black, cream, sage green and terracotta standing in a row beside a crate of vinyl records, with a turntable and record shelves lit behind.</span><span class="rar" dir="rtl" lang="ar">أربع جرابات موبايل بالأسود والكريمي والأخضر المريمي والتيراكوتا واقفة في صف جانب صندوق أسطوانات فينيل، وخلفها جرام أفون ورفوف أسطوانات مضاءة.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-128-ad-pet-bowls-wood-stands.jpg" alt="Four pet bowls in cream, charcoal and terracotta raised on wooden stands of different heights, on a wooden floor in an entryway with boots, a bench and a coat." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four pet bowls in cream, charcoal and terracotta raised on wooden stands of different heights, on a wooden floor in an entryway with boots, a bench and a coat.</span><span class="rar" dir="rtl" lang="ar">أربع سلطانيات حيوانات بالكريمي والفحمي والتيراكوتا على حوامل خشب بارتفاعات مختلفة، على أرضية خشب في مدخل فيه جزمة مطاطية ودكة ومعطف.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-129-ad-razors-train-basin.jpg" alt="Five double-edge safety razors in chrome, black, rose gold, gunmetal and gold standing upright along a marble basin rim, with brass taps, folded towels and a snowy window behind." loading="lazy" decoding="async">
   <figcaption><span class="ren">Five double-edge safety razors in chrome, black, rose gold, gunmetal and gold standing upright along a marble basin rim, with brass taps, folded towels and a snowy window behind.</span><span class="rar" dir="rtl" lang="ar">خمس ماكينات حلاقة أمان بحدين بالكروم والأسود والذهبي الوردي والرصاصي والذهبي واقفة على حافة حوض رخام، وخلفها خلاطات نحاسية وفوط مطوية وشباك على ثلج.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-130-mn-perfume-fluted-bottles.jpg" alt="Four fluted glass perfume bottles in turquoise, emerald green, amber and clear with gold caps, standing on black marble." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four fluted glass perfume bottles in turquoise, emerald green, amber and clear with gold caps, standing on black marble.</span><span class="rar" dir="rtl" lang="ar">أربع زجاجات عطر من الزجاج المضلع بالفيروزي والأخضر الزمردي والعنبري والشفاف بأغطية ذهبية، واقفة على رخام أسود.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-131-mn-pillar-candles.jpg" alt="Four pillar candles in cream, black, dark brown and orange standing on a grey linen cloth against a teal wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four pillar candles in cream, black, dark brown and orange standing on a grey linen cloth against a teal wall.</span><span class="rar" dir="rtl" lang="ar">أربع شمعات أسطوانية بالكريمي والأسود والبني الغامق والبرتقالي واقفة على قماش كتان رمادي أمام حيطة زرقاء مخضرة.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-132-mn-cups-saucers.jpg" alt="Four cups on saucers, two in cobalt blue and two in cream with a brown rim, standing on a black tray against a mustard yellow wall." loading="lazy" decoding="async">
   <figcaption><span class="ren">Four cups on saucers, two in cobalt blue and two in cream with a brown rim, standing on a black tray against a mustard yellow wall.</span><span class="rar" dir="rtl" lang="ar">أربع فناجين على صحون، اتنين أزرق كوبالت واتنين كريمي بحرف بني، واقفين على صينية سودا أمام حيطة أصفر خردلي.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="graphic">
   <img src="/reference/img/today-133-nexa-card-perfume.jpg" alt="Template card: an amber glass perfume bottle with a gold cap and a black marble reflection inside an arch window, on a cream page with empty placeholder lines." loading="lazy" decoding="async">
   <figcaption><span class="ren">Template card: an amber glass perfume bottle with a gold cap and a black marble reflection inside an arch window, on a cream page with empty placeholder lines.</span><span class="rar" dir="rtl" lang="ar">كارت قالب: زجاجة عطر عنبرية بغطاء ذهبي وانعكاس على رخام أسود داخل نافذة على شكل قوس، على صفحة كريمي فيها خطوط مكان للنص فاضية.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="graphic">
   <img src="/reference/img/today-134-nexa-card-leather-tote.jpg" alt="Template card: a tan leather tote bag standing on a dark stone ledge inside an arch window, on a cream page with empty placeholder lines." loading="lazy" decoding="async">
   <figcaption><span class="ren">Template card: a tan leather tote bag standing on a dark stone ledge inside an arch window, on a cream page with empty placeholder lines.</span><span class="rar" dir="rtl" lang="ar">كارت قالب: شنطة توت جلد بني فاتح واقفة على حافة حجر غامق داخل نافذة قوس، على صفحة كريمي فيها خطوط مكان للنص فاضية.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="graphic">
   <img src="/reference/img/today-135-nexa-card-sunglasses.jpg" alt="Template card: black acetate sunglasses lying on rough dark ground in black and white, inside an arch window on a cream page with empty placeholder lines." loading="lazy" decoding="async">
   <figcaption><span class="ren">Template card: black acetate sunglasses lying on rough dark ground in black and white, inside an arch window on a cream page with empty placeholder lines.</span><span class="rar" dir="rtl" lang="ar">كارت قالب: نظارة شمس سوداء أسيتات نايمة على أرض خشنة غامقة بالأبيض والأسود، داخل نافذة قوس على صفحة كريمي فيها خطوط مكان للنص فاضية.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="graphic">
   <img src="/reference/img/today-136-nexa-card-steel-watch.jpg" alt="Template card: a steel bracelet watch with a brown dial standing on a polished metal surface with its reflection, inside an arch window on a cream page." loading="lazy" decoding="async">
   <figcaption><span class="ren">Template card: a steel bracelet watch with a brown dial standing on a polished metal surface with its reflection, inside an arch window on a cream page.</span><span class="rar" dir="rtl" lang="ar">كارت قالب: ساعة بسوار ستانلس بمينا بني واقفة على سطح معدن مصقول مع انعكاسها، داخل نافذة قوس على صفحة كريمي.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="graphic">
   <img src="/reference/img/today-137-nexa-card-candle.jpg" alt="Template card: a lit candle in a glass vessel on a travertine block in a dark room, inside an arch window on a cream page with empty placeholder lines." loading="lazy" decoding="async">
   <figcaption><span class="ren">Template card: a lit candle in a glass vessel on a travertine block in a dark room, inside an arch window on a cream page with empty placeholder lines.</span><span class="rar" dir="rtl" lang="ar">كارت قالب: شمعة مضاءة في كوب زجاج على بلوك ترافرتين في أوضة ضلمة، داخل نافذة قوس على صفحة كريمي فيها خطوط مكان للنص فاضية.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="graphic">
   <img src="/reference/img/today-138-nexa-card-derby-shoes.jpg" alt="Template card: a pair of brown leather derby shoes floating in dusty dark light, inside an arch window on a cream page with empty placeholder lines." loading="lazy" decoding="async">
   <figcaption><span class="ren">Template card: a pair of brown leather derby shoes floating in dusty dark light, inside an arch window on a cream page with empty placeholder lines.</span><span class="rar" dir="rtl" lang="ar">كارت قالب: جزمة دربي جلد بني طايرة في إضاءة غامقة فيها تراب، داخل نافذة قوس على صفحة كريمي فيها خطوط مكان للنص فاضية.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="graphic">
   <img src="/reference/img/today-139-nexa-card-signet-ring.jpg" alt="Template card: a gold signet ring with a flat round face on dark stone, inside an arch window on a cream page with empty placeholder lines." loading="lazy" decoding="async">
   <figcaption><span class="ren">Template card: a gold signet ring with a flat round face on dark stone, inside an arch window on a cream page with empty placeholder lines.</span><span class="rar" dir="rtl" lang="ar">كارت قالب: خاتم سيجنت ذهبي بوش مسطح مدور على حجر غامق، داخل نافذة قوس على صفحة كريمي فيها خطوط مكان للنص فاضية.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="graphic">
   <img src="/reference/img/today-140-nexa-card-skincare-jar.jpg" alt="Template card: a frosted glass jar with a white lid standing on water in front of a dark rock, inside an arch window on a cream page." loading="lazy" decoding="async">
   <figcaption><span class="ren">Template card: a frosted glass jar with a white lid standing on water in front of a dark rock, inside an arch window on a cream page.</span><span class="rar" dir="rtl" lang="ar">كارت قالب: برطمان زجاج مصنفر بغطاء أبيض واقف على مياه أمام صخرة غامقة، داخل نافذة قوس على صفحة كريمي.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="graphic">
   <img src="/reference/img/today-141-nexa-card-coffee-cup.jpg" alt="Template card: a dark ceramic mug with coffee splashing out, coffee beans scattered on dark stone, inside an arch window on a cream page." loading="lazy" decoding="async">
   <figcaption><span class="ren">Template card: a dark ceramic mug with coffee splashing out, coffee beans scattered on dark stone, inside an arch window on a cream page.</span><span class="rar" dir="rtl" lang="ar">كارت قالب: مج خزفي غامق والقهوة بتترشش منه وحبوب بن متناثرة على حجر غامق، داخل نافذة قوس على صفحة كريمي.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="graphic">
   <img src="/reference/img/today-142-nexa-card-fountain-pen.jpg" alt="Template card: a black fountain pen with a gold nib and its cap lying on dark leather, inside an arch window on a cream page with empty placeholder lines." loading="lazy" decoding="async">
   <figcaption><span class="ren">Template card: a black fountain pen with a gold nib and its cap lying on dark leather, inside an arch window on a cream page with empty placeholder lines.</span><span class="rar" dir="rtl" lang="ar">كارت قالب: قلم حبر أسود بسن ذهبي وغطاه نايمين على جلد غامق، داخل نافذة قوس على صفحة كريمي فيها خطوط مكان للنص فاضية.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="commercial">
   <img src="/reference/img/today-143-tan-leather-tote-marble-plinth.jpg" alt="A tan leather tote bag with two handles standing on a white marble plinth against a dark teal background." loading="lazy" decoding="async">
   <figcaption><span class="ren">A tan leather tote bag with two handles standing on a white marble plinth against a dark teal background.</span><span class="rar" dir="rtl" lang="ar">شنطة توت جلد لون بني فاتح بمسكتين واقفة على قاعدة رخام أبيض على خلفية أخضر مزرق غامق.</span></figcaption>
 </figure>
-<figure class="rfig">
+<figure class="rfig" data-sec="advertising">
   <img src="/reference/img/today-144-ad-stoneware-dinner-plates.jpg" alt="Six stoneware plates with speckled glaze and mustard rims propped in two groups on a wet dark surface, with smoke and blue light behind and reflections below." loading="lazy" decoding="async">
   <figcaption><span class="ren">Six stoneware plates with speckled glaze and mustard rims propped in two groups on a wet dark surface, with smoke and blue light behind and reflections below.</span><span class="rar" dir="rtl" lang="ar">ست أطباق ستونوير بجليس مبقع وحواف خردلية مسنودة في مجموعتين على سطح غامق مبلول، وخلفها دخان وإضاءة زرقا وانعكاسات تحت.</span></figcaption>
+</figure>
+<figure class="rfig" data-sec="commercial">
+  <img src="/reference/img/today-145-mn-jewellery-black-velvet.jpg" alt="A gold chain on a black velvet necklace bust, pearl studs on a gold T-stand and two diamond rings on gold cone stands, on black marble with white veining against a dark green wall." width="816" height="1024" loading="lazy" decoding="async">
+  <figcaption><span class="ren">A gold chain on a black velvet necklace bust, pearl studs on a gold T-stand and two diamond rings on gold cone stands, on black marble with white veining against a dark green wall.</span><span class="rar" dir="rtl" lang="ar">سلسلة ذهب على بست قطيفة سوداء، وحلقين لؤلؤ على ستاند ذهبي، وخاتمين ألماس على قاعدتين ذهبيتين مخروطيتين، فوق رخام أسود بعروق بيضاء وخلفية خضراء غامقة.</span></figcaption>
+</figure>
+<figure class="rfig" data-sec="commercial">
+  <img src="/reference/img/today-146-mn-spice-jars-gold-lids.jpg" alt="Four clear glass spice jars with gold lids in a row on a pale wood surface, holding turmeric, paprika, black pepper and ground cumin, against a blue wall with a diagonal band of sunlight." width="816" height="1024" loading="lazy" decoding="async">
+  <figcaption><span class="ren">Four clear glass spice jars with gold lids in a row on a pale wood surface, holding turmeric, paprika, black pepper and ground cumin, against a blue wall with a diagonal band of sunlight.</span><span class="rar" dir="rtl" lang="ar">أربع برطمانات توابل زجاج بأغطية ذهبية على سطح خشب فاتح، فيها كركم وبابريكا وفلفل أسود وكمون مطحون، على حيطة زرقاء بشريط شمس مايل.</span></figcaption>
+</figure>
+<figure class="rfig" data-sec="commercial">
+  <img src="/reference/img/today-147-mn-cutlery-black-jug.jpg" alt="Gold and silver forks, a knife and spoons standing in a black ceramic jug on a dark speckled stone surface, against a burnt orange wall." width="816" height="1024" loading="lazy" decoding="async">
+  <figcaption><span class="ren">Gold and silver forks, a knife and spoons standing in a black ceramic jug on a dark speckled stone surface, against a burnt orange wall.</span><span class="rar" dir="rtl" lang="ar">شوك وسكينة وملاعق بذهبي وفضة واقفة في كوب سيراميك أسود على سطح حجر داكن منقط، على حيطة برتقالي محروق.</span></figcaption>
+</figure>
+<figure class="rfig" data-sec="graphic">
+  <img src="/reference/img/today-148-canva-social-leather-bag.jpg" alt="Social template: a gold ornamental rule across a deep green band above a photo of a tan leather top-handle bag on black marble." width="900" height="1042" loading="lazy" decoding="async">
+  <figcaption><span class="ren">Social template: a gold ornamental rule across a deep green band above a photo of a tan leather top-handle bag on black marble.</span><span class="rar" dir="rtl" lang="ar">قالب سوشيال: خط زخرفي ذهبي على شريط أخضر غامق فوق صورة شنطة جلد بني بمقبض يد على رخام أسود.</span></figcaption>
+</figure>
+<figure class="rfig" data-sec="graphic">
+  <img src="/reference/img/today-149-canva-social-chocolate.jpg" alt="Social template: a gold rule across a navy band above a photo of broken dark chocolate pieces in a kraft paper cup on black marble." width="900" height="1042" loading="lazy" decoding="async">
+  <figcaption><span class="ren">Social template: a gold rule across a navy band above a photo of broken dark chocolate pieces in a kraft paper cup on black marble.</span><span class="rar" dir="rtl" lang="ar">قالب سوشيال: خط ذهبي على شريط كحلي فوق صورة قطع شوكولاتة داكنة مكسورة في كوب ورق كرافت على رخام أسود.</span></figcaption>
+</figure>
+<figure class="rfig" data-sec="graphic">
+  <img src="/reference/img/today-150-canva-social-coffee-cup.jpg" alt="Social template: a gold rule with a diamond motif across a black band above a photo of a matte black cup and saucer with gold rims." width="900" height="1042" loading="lazy" decoding="async">
+  <figcaption><span class="ren">Social template: a gold rule with a diamond motif across a black band above a photo of a matte black cup and saucer with gold rims.</span><span class="rar" dir="rtl" lang="ar">قالب سوشيال: خط ذهبي بزخرفة معيّن على شريط أسود فوق صورة فنجان وصحن أسود مطفي بحواف ذهبية.</span></figcaption>
+</figure>
+<figure class="rfig" data-sec="graphic">
+  <img src="/reference/img/today-151-canva-social-brass-lamp.jpg" alt="Social template: a gold curved rule across a black band above a photo of a brass table lamp with a perforated shade on a dark wall." width="900" height="1042" loading="lazy" decoding="async">
+  <figcaption><span class="ren">Social template: a gold curved rule across a black band above a photo of a brass table lamp with a perforated shade on a dark wall.</span><span class="rar" dir="rtl" lang="ar">قالب سوشيال: خط ذهبي منحني على شريط أسود فوق صورة أباجورة نحاسية بغطاء مثقّب على حيطة داكنة.</span></figcaption>
+</figure>
+<figure class="rfig" data-sec="graphic">
+  <img src="/reference/img/today-152-canva-social-perfume-bottle.jpg" alt="Social template: a gold rule on a cream band above a soft-focus photo of a small glass perfume bottle with a gold cap on marble." width="900" height="1042" loading="lazy" decoding="async">
+  <figcaption><span class="ren">Social template: a gold rule on a cream band above a soft-focus photo of a small glass perfume bottle with a gold cap on marble.</span><span class="rar" dir="rtl" lang="ar">قالب سوشيال: خط ذهبي على شريط كريمي فوق صورة بؤرة ناعمة لزجاجة برفان زجاج صغيرة بغطاء ذهبي على رخام.</span></figcaption>
+</figure>
+<figure class="rfig" data-sec="graphic">
+  <img src="/reference/img/today-153-canva-social-derby-shoes.jpg" alt="Social template: a gold rule across a dark maroon band above a photo of black leather derby shoes on a black and gold plinth." width="900" height="1042" loading="lazy" decoding="async">
+  <figcaption><span class="ren">Social template: a gold rule across a dark maroon band above a photo of black leather derby shoes on a black and gold plinth.</span><span class="rar" dir="rtl" lang="ar">قالب سوشيال: خط ذهبي على شريط نبيتي غامق فوق صورة جزمة دربي جلد أسود على قاعدة سوداء بحافة ذهبية.</span></figcaption>
 </figure>
 </div>
 </section>
@@ -849,4 +906,45 @@ footer{border-top:1px solid #1e1e21;padding:18px 0;font-size:12px;color:#8d7746}
 <a class="ait" href="/reference/img/archive/leo-gold-colonnade-steps.jpg" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-gold-colonnade-steps.jpg" alt="Amber perfume bottle on travertine steps between gold columns." loading="lazy" decoding="async"><span class="badge ok">مقبولة</span><span class="acap">Amber perfume bottle on travertine steps between gold columns.</span><span class="acap ar" dir="rtl" lang="ar">زجاجة برفان عنبرية على درجات ترافرتين بين أعمدة ذهبية.</span></a><a class="ait" href="/reference/img/archive/leo-pastel-sky-arch.jpg" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-pastel-sky-arch.jpg" alt="White jar with a gold lid on a pale blue arch plinth." loading="lazy" decoding="async"><span class="badge ok">مقبولة</span><span class="acap">White jar with a gold lid on a pale blue arch plinth.</span><span class="acap ar" dir="rtl" lang="ar">برطمان أبيض بغطاء ذهبي على قاعدة زرقاء على شكل قوس.</span></a><a class="ait" href="/reference/img/archive/leo-officialprompt-rejected.jpg" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-officialprompt-rejected.jpg" alt="Turntable and speakers in a living room, not a stage." loading="lazy" decoding="async"><span class="badge rej">مرفوضة</span><span class="acap">Turntable and speakers in a living room, not a stage.</span><span class="acap ar" dir="rtl" lang="ar">تيرن تيبل وسبيكرات في غرفة معيشة، مش مسرح.</span></a><a class="ait" href="/reference/img/archive/leo-test-serum.png" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-test-serum.jpg" alt="Frosted serum bottle with a black dropper on a round plinth." loading="lazy" decoding="async"><span class="badge ok">مقبولة</span><span class="acap">Frosted serum bottle with a black dropper on a round plinth.</span><span class="acap ar" dir="rtl" lang="ar">زجاجة سيروم مطفية بقطارة سوداء على قاعدة دائرية.</span></a><a class="ait" href="/reference/img/archive/leo-test-sneaker.png" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-test-sneaker.jpg" alt="White leather sneaker on concrete blocks against dark blue." loading="lazy" decoding="async"><span class="badge ok">مقبولة</span><span class="acap">White leather sneaker on concrete blocks against dark blue.</span><span class="acap ar" dir="rtl" lang="ar">سنيكر جلد أبيض على بلوكات خرسانة على خلفية أزرق غامق.</span></a><a class="ait" href="/reference/img/archive/leo-test-vase.png" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-test-vase.jpg" alt="Terracotta vase on a cream block against deep red." loading="lazy" decoding="async"><span class="badge ok">مقبولة</span><span class="acap">Terracotta vase on a cream block against deep red.</span><span class="acap ar" dir="rtl" lang="ar">فازة تيراكوتا على بلوكة كريمية على خلفية حمراء غامقة.</span></a></div>
 </section>
 <footer>© 2026 Maison Noir Studio · <a href="/index.html" style="color:#8d7746;text-decoration:none">Back to the gallery</a></footer>
-</div></body></html>
+</div><script>
+(function(){
+  var chips=[].slice.call(document.querySelectorAll('.secnav .chip'));
+  var note=document.getElementById('seccount');
+  function blocks(){return [].slice.call(document.querySelectorAll('.rgrid,.agrid'));}
+  function apply(sec,scroll){
+    blocks().forEach(function(g){
+      var vis=0;
+      [].slice.call(g.querySelectorAll('.rfig,.ait')).forEach(function(f){
+        var m=(sec==='all')||(f.getAttribute('data-sec')===sec);
+        f.classList.toggle('hidesec',!m); if(m)vis++;
+      });
+      g.classList.toggle('hidesec',vis===0);
+    });
+    [].slice.call(document.querySelectorAll('h2.th2,h3.th3')).forEach(function(h){
+      var el=h.nextElementSibling,ok=false;
+      while(el&&!el.classList.contains('rgrid')&&!el.classList.contains('agrid')&&
+            !el.matches('h2.th2,h3.th3')){el=el.nextElementSibling;}
+      if(el&&(el.classList.contains('rgrid')||el.classList.contains('agrid'))&&!el.classList.contains('hidesec'))ok=true;
+      h.classList.toggle('hidesec',!ok);
+    });
+    chips.forEach(function(c){c.classList.toggle('on',c.getAttribute('data-sec')===sec);});
+    if(note){
+      var n=(sec==='all')?document.querySelectorAll('.rfig:not(.hidesec)').length
+                          :document.querySelectorAll('.rfig[data-sec="'+sec+'"]:not(.hidesec)').length;
+      var t=document.querySelector('.secnav .chip[data-sec="'+sec+'"]');
+      note.textContent=(sec==='all')?'كل الأعمال · all work: '+n+' عمل':'قسم '+t.textContent.replace(/[0-9]+$/,'').trim()+': '+n+' عمل';
+    }
+    if(sec==='all'){document.body.removeAttribute('data-filter');}
+    else{document.body.setAttribute('data-filter',sec);}
+    if(scroll){var top=document.getElementById('secnav').getBoundingClientRect().top+window.scrollY;window.scrollTo({top:top,behavior:'smooth'});}
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(e){
+    var s=c.getAttribute('data-sec');
+    if(history.replaceState){history.replaceState(null,'','#sec-'+s);}
+    apply(s,true);e.preventDefault();
+  });});
+  var h=(location.hash||'').match(/^#sec-([a-z]+)$/);
+  apply(h?h[1]:'all',false);
+})();
+</script>
+</body></html>
