@@ -28,7 +28,18 @@ h1{font-size:26px;margin:6px 0 4px}
 .empty{padding:30px 0;opacity:.7}
 .nav{font-size:13px;opacity:.8;margin-bottom:10px}
 </style>
-<link rel="preload" href="/assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin></head><body><div class="wrap">
+<link rel="preload" href="/assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin><style>/* equal-height cards + clean line clamping */
+figure.card{display:flex;flex-direction:column}
+figure.card .shot img{width:100%!important;height:auto!important;aspect-ratio:4/5!important;object-fit:cover!important;display:block}
+figure.card figcaption{display:flex!important;flex-direction:column;flex:1 1 auto}
+figure.card .t{display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;overflow:hidden!important;line-height:1.35!important;height:2.7em!important;margin-bottom:8px}
+figure.card .u{display:block!important;overflow:visible!important}
+figure.card .u .en{display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:3!important;overflow:hidden!important;line-height:1.45!important;height:4.35em!important}
+figure.card .u .ar{display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;overflow:hidden!important;line-height:1.7!important;height:3.4em!important;margin-top:6px}
+figure.card .s{display:block!important;line-height:1.5!important;height:1.5em!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;margin-bottom:11px}
+figure.card .p{height:2.6em!important;margin-top:auto!important}
+</style>
+</head><body><div class="wrap">
 <p class="nav"><a href="/">Maison Noir Studio</a> &middot; <a href="/commercial/">Commercial</a> &middot; <a href="/advertising/">Advertising</a> &middot; <a href="/digital/">Digital</a> &middot; <a href="/type/">Types</a></p>
 <h1>قوالب كانفا قابلة للتعديل · Editable Canva template</h1>
 <p class="lead">5 work(s) · <a href="/type/">كل الأنواع</a></p>
