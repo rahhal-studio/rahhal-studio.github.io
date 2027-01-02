@@ -55,9 +55,9 @@ footer{border-top:1px solid #1e1e21;padding:18px 0;font-size:12px;color:#8d7746}
 <p class="lead">أعمال من إنتاج Maison Noir Studio، مجمّعة هنا كمرجع للجودة: تشكيلات ألوان، تغليف، عرض على مانيكان، وقطع صغيرة على أسطح عاكسة.</p>
 <p class="lead" style="direction:ltr;text-align:left">Work produced by Maison Noir Studio, collected here as a quality reference: colour ranges, packaging, mannequin display and small pieces on reflective surfaces.</p>
 <nav class="secnav" id="secnav" aria-label="أقسام المرجع">
-<a class="chip on" href="#sec-all" data-sec="all">الكل <span class="cnum">229</span></a>
-<a class="chip" href="#sec-commercial" data-sec="commercial">تجاري <span class="cnum">156</span></a>
-<a class="chip" href="#sec-digital" data-sec="digital">رقمي <span class="cnum">12</span></a>
+<a class="chip on" href="#sec-all" data-sec="all">الكل <span class="cnum">231</span></a>
+<a class="chip" href="#sec-commercial" data-sec="commercial">تجاري <span class="cnum">157</span></a>
+<a class="chip" href="#sec-digital" data-sec="digital">رقمي <span class="cnum">13</span></a>
 <a class="chip" href="#sec-advertising" data-sec="advertising">إعلاني <span class="cnum">40</span></a>
 <a class="chip" href="#sec-campaigns" data-sec="campaigns">حملات إعلانية <span class="cnum">1</span></a>
 <a class="chip" href="#sec-catalogs" data-sec="catalogs">كتالوجات <span class="cnum">0</span></a>
@@ -908,6 +908,14 @@ footer{border-top:1px solid #1e1e21;padding:18px 0;font-size:12px;color:#8d7746}
   <img src="/reference/img/today-156-ad-stoneware-plates-exploded-street.jpg" alt="Six speckled stoneware plates floating and stacked on a wet cobbled street at night, one large plate standing on a small foot, glazed in sand, brown and teal, with lit windows and a teal spotlight behind." width="1080" height="1350" loading="lazy" decoding="async">
   <figcaption><span class="ren">Six speckled stoneware plates floating and stacked on a wet cobbled street at night, one large plate standing on a small foot, glazed in sand, brown and teal, with lit windows and a teal spotlight behind.</span><span class="rar" dir="rtl" lang="ar">ستة أطباق ستون وير منقّطة طايرة ومرصوصة في شارع حجر مبلول بالليل، طبق كبير واقف على قاعدة صغيرة، بألوان رملي وبني وأزرق مخضر، وخلفهم شبابيك مضيّئة وكشاف أزرق مخضر.</span></figcaption>
 </figure>
+<figure class="rfig" data-sec="digital">
+  <img src="/reference/img/today-157-luxury-car-exploded-parts.jpg" alt="A black luxury car taken apart into floating parts on black: body shell, roof, doors, bonnet, boot lid, chassis and battery platform, and the front axle with engine, suspension and two wheels below." width="896" height="1120" loading="lazy" decoding="async">
+  <figcaption><span class="ren">A black luxury car taken apart into floating parts on black: body shell, roof, doors, bonnet, boot lid, chassis and battery platform, and the front axle with engine, suspension and two wheels below.</span><span class="rar" dir="rtl" lang="ar">عربية فاخرة سودا مفككة لأجزاء طايرة على أسود: جسم وشاسيه وسقف وأبواب وكابوت وشنطة ومنصة بطارية، وتحتها المحور الأمامي بالموتور والتعليق وعجلتين.</span></figcaption>
+</figure>
+<figure class="rfig" data-sec="commercial">
+  <img src="/reference/img/today-158-three-suits-headless-mannequins.jpg" alt="Three headless mannequins in brown, navy and beige suits with white shirts and ties on brass stands, against a black backdrop with a thin gold light curve." width="1408" height="1760" loading="lazy" decoding="async">
+  <figcaption><span class="ren">Three headless mannequins in brown, navy and beige suits with white shirts and ties on brass stands, against a black backdrop with a thin gold light curve.</span><span class="rar" dir="rtl" lang="ar">ثلاث مانيكانات من غير رأس ببدل بني وكحلي وبيج وقمصان بيضاء وكرافتات على ستاندات نحاس، على خلفية سودا بخط نور ذهبي رفيع.</span></figcaption>
+</figure>
 </div>
 </section>
 <section id="archive">
@@ -931,6 +939,10 @@ footer{border-top:1px solid #1e1e21;padding:18px 0;font-size:12px;color:#8d7746}
         f.classList.toggle('hidesec',!m); if(m)vis++;
       });
       g.classList.toggle('hidesec',vis===0);
+    });
+    [].slice.call(document.querySelectorAll('section')).forEach(function(s){
+      var gs=[].slice.call(s.querySelectorAll('.rgrid,.agrid'));
+      if(gs.length){s.classList.toggle('hidesec',gs.every(function(g){return g.classList.contains('hidesec');}));}
     });
     [].slice.call(document.querySelectorAll('h2.th2,h3.th3')).forEach(function(h){
       var el=h.nextElementSibling,ok=false;
