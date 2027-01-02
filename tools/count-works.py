@@ -12,11 +12,17 @@ import glob, os, re
 SECTIONS = {'commercial/p': 'commercial', 'digital/p': 'digital',
             'advertising/p': 'advertising', 'original/p': 'original'}
 counts = {name: len(glob.glob(d + '/*.html')) for d, name in SECTIONS.items()}
-total = sum(counts.values())
+# works that live only in the root /p/ (graphics pieces, for example) count too
+sec_slugs = set()
+for d in SECTIONS:
+    sec_slugs.update(os.path.basename(f)[:-5] for f in glob.glob(d + '/*.html'))
+root_only = [f for f in glob.glob('p/*.html') if os.path.basename(f)[:-5] not in sec_slugs]
+total = sum(counts.values()) + len(root_only)
+print('root-only works:', len(root_only))
 print('section counts:', counts, 'total:', total)
 
 # old hand-typed figures -> the number that is true now
-MAP = {'5106': total, '5111': total, '1771': total, '1769': total,
+MAP = {'5099': total, '5106': total, '5111': total, '1771': total, '1769': total,
        '1142': counts['advertising'], '1187': counts['commercial'],
        '378': counts['advertising'], '713': counts['commercial'],
        '680': counts['digital']}
