@@ -39,10 +39,47 @@ h1{font-size:26px;margin:6px 0 4px}
 .tdeliver bdi{color:#c8a86b;font-weight:700}
 .tlinks{margin-top:18px;font-size:13.5px;color:#a49c8d}
 .tlinks a{color:#c8a86b}
-@media (max-width:560px){.grid,.grid.wide{column-count:1!important;column-gap:0}.wrap{padding-left:14px;padding-right:14px}}</style>
+
+/* --- type page: card grid, empty state, centered column --- */
+.wrap.tcol{max-width:820px}
+.tcol .lead{font-size:15px;opacity:.9;margin:0 0 18px}
+.tcol .ten{font-size:15.5px;line-height:1.75;color:#cfc8ba}
+.tcol .tar{font-size:16.5px;line-height:2.05;color:#e2dac8}
+.tcol .tuses li{font-size:14.5px}
+.tcol .tdeliver{font-size:14.5px;color:#bdb6a8}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin:26px 0 0}
+.grid:empty{margin:0}
+.grid:not(:empty) ~ .tmade{display:none}
+.tcta{margin:26px 0 0}
+.tcta .btn{display:inline-block;width:auto;padding:13px 24px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;background:#c8a86b;color:#151210;border:1px solid #c8a86b;font-weight:500}
+.tcta .btn:hover{background:#d8bb7d;border-color:#d8bb7d}
+.tlinks{margin:24px 0 0;font-size:14px;color:#bdb6a8}
+.tlinks a{color:#c8a86b;text-decoration:none;border-bottom:1px solid rgba(200,168,107,.45)}
+.twhat{margin:26px 0 0;border:1px solid #26262a;background:#111113;padding:16px 18px}
+.twhat p{margin:0 0 10px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#c8a86b}
+.twhat ul{list-style:none;margin:0;padding:0}
+.twhat li{font-size:14px;color:#ddd6c7;padding:6px 0;border-top:1px solid #1d1d20}
+.twhat li:first-child{border-top:0}
+.twhat li span{display:block;font-size:12.5px;color:#8f897e}
+figure.card{background:#0e0e10;border:1px solid #232326;margin:0;overflow:hidden;display:flex;flex-direction:column}
+figure.card .shot{display:block;overflow:hidden}
+figure.card .shot{position:relative;display:block;overflow:hidden;padding-top:125%}
+figure.card .shot img{position:absolute;left:0;top:0;display:block;width:100%!important;height:100%!important;object-fit:cover!important}
+.grid.wide16 figure.card .shot{padding-top:56.25%}
+figure.card figcaption{display:flex;flex-direction:column;flex:1 1 auto;padding:12px 12px 13px;border-top:1px solid #232326}
+figure.card .sellb{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#8d7746;margin-bottom:6px}
+figure.card .t{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:11.5px;letter-spacing:.14em;line-height:1.35;height:2.7em;text-transform:uppercase;color:#e8e2d5;margin:0 0 8px}
+figure.card .u{display:block;font-size:12.5px;line-height:1.45;color:#8f897e;margin:0 0 10px}
+figure.card .u .en{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;line-height:1.45;height:4.35em}
+figure.card .u .ar{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;direction:rtl;text-align:right;line-height:1.7;height:3.4em;margin-top:6px;color:#9a9488}
+figure.card .s{display:-webkit-box;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#6f6a61;line-height:1.5;height:3em;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2;margin:0 0 11px}
+figure.card .p{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #232326;padding-top:11px;margin-top:auto;height:2.6em}
+figure.card .p b{font-weight:500;font-size:15px;color:#c8a86b}
+figure.card .p a{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#cfc9bd;text-decoration:none;border-bottom:1px solid #8d7746;padding-bottom:2px}
+
+</style>
 <link rel="preload" href="/assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin><style>/* equal-height cards + clean line clamping */
 figure.card{display:flex;flex-direction:column}
-figure.card .shot img{width:100%!important;height:auto!important;aspect-ratio:4/5!important;object-fit:cover!important;display:block}
 figure.card figcaption{display:flex!important;flex-direction:column;flex:1 1 auto}
 figure.card .t{display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;overflow:hidden!important;line-height:1.35!important;height:2.7em!important;margin-bottom:8px}
 figure.card .u{display:block!important;overflow:visible!important}
@@ -54,7 +91,19 @@ figure.card .p{height:2.6em!important;margin-top:auto!important}
 </head><body><div class="wrap">
 <p class="nav"><a href="/">Maison Noir Studio</a> &middot; <a href="/commercial/">Commercial</a> &middot; <a href="/advertising/">Advertising</a> &middot; <a href="/digital/">Digital</a> &middot; <a href="/type/">Types</a></p>
 <h1>هايلايت · Highlight</h1>
-<p class="lead">2 work(s) · <a href="/type/">كل الأنواع</a></p>
+<p class="lead">1 work &middot; <a href="/type/">كل الأنواع</a></p>
+<div class="grid">
+<figure class="card" data-type="Highlight" data-sector="Graphic Design" data-sell="digital">
+  <a class="shot" href="/p/highlight-icons.html"><img src="/img/shard-2/img/thumbs/fmt-highlight-icons.webp" alt="Six black circular highlight icons with gold Arabic labels for new, offers, delivery, orders, questions and contact, laid out on a cream background." loading="lazy" decoding="async"></a>
+  <figcaption>
+    <span class="sellb" data-k="digital">ديجيتال &middot; Digital</span>
+    <span class="t">Highlight Icons</span>
+    <span class="u"><span class="en">Six black circular highlight icons with gold Arabic labels for new, offers, delivery, orders, questions and contact, laid out on a cream background.</span><span class="ar" dir="rtl" lang="ar">ستة أيقونات هايلايت دائرية سوداء بتسميات عربية ذهبية (جديد، عروض، توصيل، أوردر، أسئلة، تواصل) على خلفية كريمية.</span></span>
+    <span class="s">JPG &middot; 1080 &times; 1080 PX</span>
+    <span class="p"><b>$5</b><a class="det" href="/p/highlight-icons.html">Details</a><a href="mailto:boda2008.pod@gmail.com?subject=License%20request%20-%20Maison%20Noir%20Studio%20-%20Highlight%20Icons&amp;body=Hello%20Maison%20Noir%20Studio%2C%0A%0AI%20would%20like%20to%20request%20a%20licence%20for%20the%20following%20design.%0A%0AWork%3A%20Highlight%20Icons%0ASection%3A%20Digital%0ASector%3A%20Graphic%20Design%0ADesign%20page%3A%20https%3A%2F%2Frahhal-studio.github.io%2Fp%2Fhighlight-icons.html%0ASize%20%2F%20version%3A%20JPG%20%C2%B7%201080%20%C3%97%201080%20px%20%C2%B7%201%3A1%0A%0AIntended%20use%3A%0AClient%20name%20%2F%20company%3A%0AContact%20details%3A%0AOrder%20details%3A%0A%0AThank%20you.">License</a></span>
+  </figcaption>
+</figure>
+</div>
 <div class="grid wide">
         <figure class="card" data-type="Highlight" data-sector="Design &amp; Graphics" data-sell="commercial">
           <a class="shot" href="/p/highlight-line.html"><img src="/img/graphics/highlight-line.jpg" alt="Highlight Icons — Line Set" decoding="async" width="1080" height="1920"></a>
@@ -77,5 +126,5 @@ figure.card .p{height:2.6em!important;margin-top:auto!important}
           </figcaption>
         </figure>
       </div>
-<div class="tinfo"><p class="ten">A highlight cover is the small round tile that sits under a profile and has to be readable at thumbnail size. The mark is centred and the label sits outside the crop.</p><p class="tar" dir="rtl">غلاف الهايلايت هو المربع الدائري الصغير اللي بيقعد تحت البروفايل ولازم يتقرأ في حجم المصغّر. العلامة في النص واللابل بره القص.</p><ul class="tuses"><li><b>Round safe area</b><span>المساحة الدائرية الآمنة</span></li><li><b>Icon or mark</b><span>أيقونة أو علامة</span></li><li><b>Label placement</b><span>مكان اللابل</span></li></ul><p class="tdeliver">Delivered by email with a commercial license. <bdi dir="ltr">$5</bdi> per work.</p><p class="tdeliver" dir="rtl">بيتسلّم على الإيميل مع ترخيص تجاري. <bdi dir="ltr">$5</bdi> للعمل.</p><p class="tlinks">See the work in <a href="/commercial/">Commercial</a> &middot; <a href="/advertising/">Advertising</a> &middot; <a href="/digital/">Digital</a> &middot; <a href="/original/">Original</a>, or browse <a href="/type/">all types</a>.</p></div>
-</div></body></html>
+<div class="tinfo"><p class="ten">A highlight cover is the small round tile that sits under a profile and has to be readable at thumbnail size. The mark is centred and the label sits outside the crop.</p><p class="tar" dir="rtl">غلاف الهايلايت هو المربع الدائري الصغير اللي بيقعد تحت البروفايل ولازم يتقرأ في حجم المصغّر. العلامة في النص واللابل بره القص.</p><ul class="tuses"><li><b>Round safe area</b><span>المساحة الدائرية الآمنة</span></li><li><b>Icon or mark</b><span>أيقونة أو علامة</span></li><li><b>Label placement</b><span>مكان اللابل</span></li></ul><p class="tdeliver">Delivered by email with a commercial licence. <bdi dir="ltr">$5</bdi> per work.</p><p class="tdeliver" dir="rtl">بيتسلّم على الإيميل مع ترخيص تجاري. <bdi dir="ltr">$5</bdi> للعمل.</p><p class="tlinks">See the work in <a href="/commercial/">Commercial</a> &middot; <a href="/advertising/">Advertising</a> &middot; <a href="/digital/">Digital</a> &middot; <a href="/original/">Original</a>, or browse <a href="/type/">all types</a>.</p></div>
+</body></html>
