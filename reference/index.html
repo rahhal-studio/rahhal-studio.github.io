@@ -38,6 +38,21 @@ footer{border-top:1px solid #1e1e21;padding:18px 0;font-size:12px;color:#8d7746}
 @media(max-width:1000px){.agrid{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:700px){.agrid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:560px){.agrid{grid-template-columns:repeat(2,1fr)}}
+
+.hero{background:#0a0a0b;border:1px solid #1c1a15;padding:34px 20px 24px;margin:14px 0 10px;text-align:center}
+.hero-word{font-family:'Playfair Display',Georgia,serif;font-size:clamp(26px,5.4vw,58px);letter-spacing:.16em;color:#c9a75e;margin:0 0 8px;line-height:1.12;direction:ltr;font-weight:600}
+.hero-sub{font-size:12px;color:#8d7746;letter-spacing:.22em;text-transform:uppercase;direction:ltr;margin:0 0 22px}
+.hero-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.hero-grid figure{margin:0;border:1px solid #262218;background:#0f0f10}
+.hero-grid img{display:block;width:100%;height:auto}
+.hero-grid figcaption{font-size:12px;color:#c9c2b3;padding:9px 11px;text-align:left;direction:ltr}
+.rfig img{aspect-ratio:4/5;object-fit:cover}
+.rfig{display:flex;flex-direction:column}
+.rfig figcaption{flex:1}
+.ait img{aspect-ratio:4/5;object-fit:cover}
+.rfig.arch{opacity:.6;border-style:dashed}
+.rfig .rejmark{position:absolute;top:8px;left:8px;font-size:10.5px;padding:3px 7px;background:#241310;color:#d3907f;border:1px solid #4a2a22;border-radius:2px}
+
 </style>
 <link rel="preload" href="/assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin><style>
 .secnav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px;padding:10px 0;border-bottom:1px solid #1e1e21;position:sticky;top:0;background:#0b0b0c;z-index:9}
@@ -51,13 +66,21 @@ footer{border-top:1px solid #1e1e21;padding:18px 0;font-size:12px;color:#8d7746}
 </head>
 <body><div class="wrap">
 <p class="nav"><a href="/">Maison Noir Studio</a> &middot; <a href="/index.html">المعرض</a> &middot; <a href="/type/">الأنواع</a> &middot; <a href="/sector/">القطاعات</a></p>
+<section class="hero">
+<p class="hero-word">MAISON NOIR STUDIO</p>
+<p class="hero-sub">Miniature Worlds &middot; عوالم مجسّمة</p>
+<div class="hero-grid">
+<figure><img src="/reference/img/today-193-mn-leather-tote-mini-airport.jpg" alt="A tan leather tote standing on a blue airport floor along a yellow guide line, check-in desks behind." loading="eager" decoding="async"><figcaption>Miniature world: tan leather tote on a blue airport floor.</figcaption></figure>
+<figure><img src="/reference/img/today-194-mn-ceramic-vase-mini-park-diorama.jpg" alt="A cream ceramic vase in a cardboard-box park diorama with a fountain, topiary trees and wooden benches." loading="eager" decoding="async"><figcaption>Diorama: cream ceramic vase in a miniature park.</figcaption></figure>
+</div>
+</section>
 <h1>مرجع · Reference</h1>
 <p class="lead">أعمال من إنتاج Maison Noir Studio، مجمّعة هنا كمرجع للجودة: تشكيلات ألوان، تغليف، عرض على مانيكان، وقطع صغيرة على أسطح عاكسة.</p>
 <p class="lead" style="direction:ltr;text-align:left">Work produced by Maison Noir Studio, collected here as a quality reference: colour ranges, packaging, mannequin display and small pieces on reflective surfaces.</p>
 <nav class="secnav" id="secnav" aria-label="أقسام المرجع">
-<a class="chip on" href="#sec-all" data-sec="all">الكل <span class="cnum">267</span></a>
+<a class="chip on" href="#sec-all" data-sec="all">الكل <span class="cnum">273</span></a>
 <a class="chip" href="#sec-digital" data-sec="digital">رقمي <span class="cnum">23</span></a>
-<a class="chip" href="#sec-commercial" data-sec="commercial">تجاري <span class="cnum">184</span></a>
+<a class="chip" href="#sec-commercial" data-sec="commercial">تجاري <span class="cnum">190</span></a>
 <a class="chip" href="#sec-advertising" data-sec="advertising">إعلاني <span class="cnum">59</span></a>
 <a class="chip" href="#sec-campaigns" data-sec="campaigns">حملات إعلانية <span class="cnum">1</span></a>
 </nav>
@@ -1059,13 +1082,6 @@ footer{border-top:1px solid #1e1e21;padding:18px 0;font-size:12px;color:#8d7746}
 </figure>
 </div>
 </section>
-<section id="archive">
-<h2 class="th2">أرشيف التوليد · Generation archive</h2>
-<p class="lead">كل صورة اتولدت على أي خط، مقبولة أو مرفوضة، بسجلها هنا. اضغط على أي صورة تفتحها بالحجم الكامل.</p>
-<p class="lead" style="direction:ltr;text-align:left">Every generated image, accepted or rejected, archived here. Tap any image to open the full size.</p>
-<div class="agrid">
-<a class="ait" href="/reference/img/archive/leo-gold-colonnade-steps.jpg" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-gold-colonnade-steps.jpg" alt="Amber perfume bottle on travertine steps between gold columns." loading="lazy" decoding="async"><span class="badge ok">مقبولة</span><span class="acap">Amber perfume bottle on travertine steps between gold columns.</span><span class="acap ar" dir="rtl" lang="ar">زجاجة برفان عنبرية على درجات ترافرتين بين أعمدة ذهبية.</span></a><a class="ait" href="/reference/img/archive/leo-pastel-sky-arch.jpg" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-pastel-sky-arch.jpg" alt="White jar with a gold lid on a pale blue arch plinth." loading="lazy" decoding="async"><span class="badge ok">مقبولة</span><span class="acap">White jar with a gold lid on a pale blue arch plinth.</span><span class="acap ar" dir="rtl" lang="ar">برطمان أبيض بغطاء ذهبي على قاعدة زرقاء على شكل قوس.</span></a><a class="ait" href="/reference/img/archive/leo-officialprompt-rejected.jpg" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-officialprompt-rejected.jpg" alt="Turntable and speakers in a living room, not a stage." loading="lazy" decoding="async"><span class="badge rej">مرفوضة</span><span class="acap">Turntable and speakers in a living room, not a stage.</span><span class="acap ar" dir="rtl" lang="ar">تيرن تيبل وسبيكرات في غرفة معيشة، مش مسرح.</span></a><a class="ait" href="/reference/img/archive/leo-test-serum.png" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-test-serum.jpg" alt="Frosted serum bottle with a black dropper on a round plinth." loading="lazy" decoding="async"><span class="badge ok">مقبولة</span><span class="acap">Frosted serum bottle with a black dropper on a round plinth.</span><span class="acap ar" dir="rtl" lang="ar">زجاجة سيروم مطفية بقطارة سوداء على قاعدة دائرية.</span></a><a class="ait" href="/reference/img/archive/leo-test-sneaker.png" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-test-sneaker.jpg" alt="White leather sneaker on concrete blocks against dark blue." loading="lazy" decoding="async"><span class="badge ok">مقبولة</span><span class="acap">White leather sneaker on concrete blocks against dark blue.</span><span class="acap ar" dir="rtl" lang="ar">سنيكر جلد أبيض على بلوكات خرسانة على خلفية أزرق غامق.</span></a><a class="ait" href="/reference/img/archive/leo-test-vase.png" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-test-vase.jpg" alt="Terracotta vase on a cream block against deep red." loading="lazy" decoding="async"><span class="badge ok">مقبولة</span><span class="acap">Terracotta vase on a cream block against deep red.</span><span class="acap ar" dir="rtl" lang="ar">فازة تيراكوتا على بلوكة كريمية على خلفية حمراء غامقة.</span></a></div>
-</section>
 <footer>© 2026 Maison Noir Studio · <a href="/index.html" style="color:#8d7746;text-decoration:none">Back to the gallery</a></footer>
 </div><script>
 (function(){
@@ -1112,4 +1128,22 @@ footer{border-top:1px solid #1e1e21;padding:18px 0;font-size:12px;color:#8d7746}
   apply(h?h[1]:'all',false);
 })();
 </script>
-</body></html>
+</body></html><figure class="rfig" data-sec="commercial">
+  <a href="/reference/img/archive/leo-gold-colonnade-steps.jpg" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-gold-colonnade-steps.jpg" alt="Amber perfume bottle on travertine steps between gold columns." loading="lazy" decoding="async"></a>
+  <figcaption><span class="ren">Amber perfume bottle on travertine steps between gold columns.</span><span class="rar" dir="rtl" lang="ar">زجاجة برفان عنبرية على درجات ترافرتين بين أعمدة ذهبية.</span></figcaption>
+</figure><figure class="rfig" data-sec="commercial">
+  <a href="/reference/img/archive/leo-pastel-sky-arch.jpg" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-pastel-sky-arch.jpg" alt="White jar with a gold lid on a pale blue arch plinth." loading="lazy" decoding="async"></a>
+  <figcaption><span class="ren">White jar with a gold lid on a pale blue arch plinth.</span><span class="rar" dir="rtl" lang="ar">برطمان أبيض بغطاء ذهبي على قاعدة زرقاء على شكل قوس.</span></figcaption>
+</figure><figure class="rfig arch" data-sec="commercial"><span class="rejmark">مرفوضة</span>
+  <a href="/reference/img/archive/leo-officialprompt-rejected.jpg" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-officialprompt-rejected.jpg" alt="Turntable and speakers in a living room, not a stage." loading="lazy" decoding="async"></a>
+  <figcaption><span class="ren">Turntable and speakers in a living room, not a stage.</span><span class="rar" dir="rtl" lang="ar">تيرن تيبل وسبيكرات في غرفة معيشة، مش مسرح.</span></figcaption>
+</figure><figure class="rfig" data-sec="commercial">
+  <a href="/reference/img/archive/leo-test-serum.png" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-test-serum.jpg" alt="Frosted serum bottle with a black dropper on a round plinth." loading="lazy" decoding="async"></a>
+  <figcaption><span class="ren">Frosted serum bottle with a black dropper on a round plinth.</span><span class="rar" dir="rtl" lang="ar">زجاجة سيروم مطفية بقطارة سوداء على قاعدة دائرية.</span></figcaption>
+</figure><figure class="rfig" data-sec="commercial">
+  <a href="/reference/img/archive/leo-test-sneaker.png" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-test-sneaker.jpg" alt="White leather sneaker on concrete blocks against dark blue." loading="lazy" decoding="async"></a>
+  <figcaption><span class="ren">White leather sneaker on concrete blocks against dark blue.</span><span class="rar" dir="rtl" lang="ar">سنيكر جلد أبيض على بلوكات خرسانة على خلفية أزرق غامق.</span></figcaption>
+</figure><figure class="rfig" data-sec="commercial">
+  <a href="/reference/img/archive/leo-test-vase.png" target="_blank" rel="noopener"><img src="/reference/img/archive/thumbs/leo-test-vase.jpg" alt="Terracotta vase on a cream block against deep red." loading="lazy" decoding="async"></a>
+  <figcaption><span class="ren">Terracotta vase on a cream block against deep red.</span><span class="rar" dir="rtl" lang="ar">فازة تيراكوتا على بلوكة كريمية على خلفية حمراء غامقة.</span></figcaption>
+</figure>
